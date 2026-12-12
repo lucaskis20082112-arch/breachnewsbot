@@ -8,8 +8,9 @@ Discord (and/or Slack / ntfy).
 
 Modes
   * FREE mode  : local keyword filtering only (default if no ANTHROPIC_API_KEY)
-  * CLAUDE mode: keyword pre-filter, then Claude summarises the survivors
-                 (automatic when ANTHROPIC_API_KEY is set; use --no-ai to skip)
+  * AI review  : keyword pre-filter, then an AI keeps only confirmed Australian
+                 incidents: Claude if ANTHROPIC_API_KEY is set, otherwise free
+                 GitHub Models if GITHUB_TOKEN is set (use --no-ai to skip)
 
 Usage
   python au_breach_watcher.py --test       # send a test message to Discord
@@ -43,6 +44,8 @@ SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
 NTFY_TOPIC_URL = os.environ.get("NTFY_TOPIC_URL", "")  # e.g. https://ntfy.sh/my-secret-topic
 
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
+# Free AI review via GitHub Models (uses the GITHUB_TOKEN GitHub Actions provides)
+GH_MODEL = os.environ.get("GH_MODEL", "openai/gpt-4.1-mini")
 
 # State lives next to the script so Task Scheduler's working directory doesn't matter.
 BASE_DIR = Path(__file__).resolve().parent
@@ -206,18 +209,13 @@ def format_plain(cands: list) -> str:
     return "\n\n".join(blocks)
 
 
-def summarise_with_claude(cands: list):
-    """Returns summary text, or None if Claude says nothing is relevant.
-    Raises on API errors so the caller can fall back to plain formatting."""
-    from anthropic import Anthropic
-
-    client = Anthropic()
+def build_review_prompt(cands: list) -> str:
     listing = "\n\n---\n\n".join(
         f"Title: {c['title']}\nSource: {c['source']}\nPublished: {c['published']}\n"
         f"Snippet: {c['summary']}\nURL: {c['link']}"
         for c in cands
     )
-    prompt = (
+    return (
         "Below are recent news/advisory items. Keep ONLY items reporting an actual, "
         "confirmed data breach, cyber attack or ransomware incident affecting an "
         "Australian organisation or Australians. Drop general security news, opinion, "
@@ -227,14 +225,43 @@ def summarise_with_claude(cands: list):
         "**Organisation** - date\n"
         "What happened / what data was exposed (1-2 sentences, say 'not confirmed' if unknown)\n"
         "A link written exactly as [Read article](<URL>) using the item's URL\n\n"
+        "Separate incidents with a blank line. "
         "Do not invent details that are not in the items.\n\n" + listing
     )
+
+
+def summarise_with_claude(cands: list):
+    """Paid option (needs ANTHROPIC_API_KEY). Returns text, or None if nothing qualifies."""
+    from anthropic import Anthropic
+
+    client = Anthropic()
     resp = client.messages.create(
         model=CLAUDE_MODEL,
         max_tokens=1500,
-        messages=[{"role": "user", "content": prompt}],
+        messages=[{"role": "user", "content": build_review_prompt(cands)}],
     )
     text = resp.content[0].text.strip()
+    return None if text.startswith("NO_NEW_BREACHES") else text
+
+
+def review_with_github_models(cands: list):
+    """Free option: GitHub Models via the workflow's GITHUB_TOKEN (needs models: read)."""
+    r = requests.post(
+        "https://models.github.ai/inference/chat/completions",
+        headers={
+            "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "model": GH_MODEL,
+            "messages": [{"role": "user", "content": build_review_prompt(cands)}],
+            "temperature": 0,
+            "max_tokens": 1500,
+        },
+        timeout=60,
+    )
+    r.raise_for_status()
+    text = r.json()["choices"][0]["message"]["content"].strip()
     return None if text.startswith("NO_NEW_BREACHES") else text
 
 
@@ -350,17 +377,23 @@ def main() -> int:
 
     message = None
     if cands:
-        use_ai = (not args.no_ai) and bool(os.environ.get("ANTHROPIC_API_KEY"))
-        if use_ai:
+        reviewers = []
+        if not args.no_ai:
+            if os.environ.get("ANTHROPIC_API_KEY"):
+                reviewers.append(("Claude", summarise_with_claude))
+            if os.environ.get("GITHUB_TOKEN"):
+                reviewers.append(("GitHub Models (free AI)", review_with_github_models))
+        mode = None
+        for name, fn in reviewers:
             try:
-                message = summarise_with_claude(cands)
-                mode = "Claude"
+                message = fn(cands)
+                mode = name
+                break
             except Exception as e:
-                log(f"Claude summary failed ({e}); falling back to keyword mode.")
-                message, mode = format_plain(cands), "keyword (fallback)"
-        else:
+                log(f"{name} review failed ({e}); trying next option.")
+        if mode is None:
             message, mode = format_plain(cands), "keyword"
-        log(f"Summary mode: {mode}")
+        log(f"Review mode: {mode}")
 
     if args.dry_run:
         print("\n=== DRY RUN ===\n" + (message or "(nothing to report)"))

@@ -2,18 +2,20 @@ name: AU Breach Watcher
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/30 * * * *"      # alert checks, every 30 minutes
+    - cron: "0 22 * * 0"        # weekly digest, Monday ~9am Melbourne time
   workflow_dispatch:
     inputs:
       mode:
         description: "Run mode"
         type: choice
-        options: [normal, baseline, test]
+        options: [normal, baseline, test, digest]
         default: normal
 
 permissions:
   contents: write
   models: read
+  actions: read
 
 concurrency:
   group: breach-watcher
@@ -38,20 +40,35 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MODE: ${{ github.event.inputs.mode || 'normal' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * 0' && 'digest' || 'normal') }}
         run: |
           case "$MODE" in
             baseline) python au_breach_watcher.py --baseline ;;
             test)     python au_breach_watcher.py --test ;;
+            digest)   python au_breach_watcher.py --digest ;;
             *)        python au_breach_watcher.py ;;
           esac
 
-      - name: Save seen list
+      - name: Save state
         run: |
-          if [ -n "$(git status --porcelain seen_breaches.json)" ]; then
+          if [ -n "$(git status --porcelain)" ]; then
             git config user.name "breach-watcher"
             git config user.email "actions@users.noreply.github.com"
-            git add seen_breaches.json
-            git commit -m "Update seen list"
+            git add -A
+            git commit -m "Update watcher state"
             git push
+          fi
+
+      - name: Alert if the watcher failed
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          prev=$(gh run list --workflow "AU Breach Watcher" --status completed --limit 1 --json conclusion --jq '.[0].conclusion' 2>/dev/null || echo "")
+          if [ "$prev" != "failure" ] && [ -n "$DISCORD_WEBHOOK_URL" ]; then
+            curl -sS -H "Content-Type: application/json" \
+              -d "{\"content\":\"⚠️ **AU Breach Watcher failed.** Alerts may be paused until it is fixed.\\n$RUN_URL\",\"flags\":4,\"allowed_mentions\":{\"parse\":[]}}" \
+              "$DISCORD_WEBHOOK_URL" || true
           fi

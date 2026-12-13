@@ -37,6 +37,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -51,6 +52,8 @@ NTFY_TOPIC_URL = os.environ.get("NTFY_TOPIC_URL", "")
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 
+LOCAL_TZ = ZoneInfo(os.environ.get("WATCHER_TZ", "Australia/Melbourne"))
+
 BASE_DIR = Path(__file__).resolve().parent
 STATE_FILE = BASE_DIR / "seen_breaches.json"
 INCIDENTS_FILE = BASE_DIR / "incidents.json"   # history for dedup & weekly digest
@@ -64,7 +67,20 @@ INCIDENT_KEEP_DAYS = 60
 RECENT_CONTEXT_DAYS = 14
 MAX_ENTRIES_PER_FEED = 40
 HTTP_TIMEOUT = 20
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AUBreachWatcher/1.2)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AUBreachWatcher/1.3)"}
+
+
+def now_local() -> datetime:
+    return datetime.now(LOCAL_TZ)
+
+
+def format_local_time(dt: datetime | None, fallback: str = "") -> str:
+    """Format a datetime in Australian local time (AEST/AEDT) instead of GMT."""
+    if dt is None:
+        return fallback
+    local_dt = dt.astimezone(LOCAL_TZ)
+    hour = local_dt.strftime("%I").lstrip("0") or "12"
+    return f"{local_dt.day} {local_dt:%b %Y}, {hour}:{local_dt:%M %p %Z}"
 
 
 def gnews(query: str) -> str:
@@ -192,7 +208,6 @@ def is_recent(published_dt: datetime | None, max_age_minutes: int, now_utc: date
     if published_dt is None:
         return False
     age = now_utc - published_dt
-    # Allow up to 5 min future clock skew on publisher servers, but reject older than cutoff
     return timedelta(minutes=-5) <= age <= timedelta(minutes=max_age_minutes)
 
 
@@ -209,7 +224,7 @@ def is_candidate(item: dict) -> bool:
 # STATE
 # --------------------------------------------------------------------------
 def log(msg: str) -> None:
-    line = f"{datetime.now():%Y-%m-%d %H:%M:%S}  {msg}"
+    line = f"{now_local():%Y-%m-%d %H:%M:%S %Z}  {msg}"
     print(line)
     try:
         with open(LOG_FILE, "a", encoding="utf-8") as f:
@@ -249,7 +264,10 @@ def get_recent_incidents(days: int) -> list:
     recent = []
     for r in _load_json_list(INCIDENTS_FILE):
         try:
-            if datetime.fromisoformat(r["date"]) >= cutoff:
+            dt = datetime.fromisoformat(r["date"])
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            if dt >= cutoff:
                 recent.append(r)
         except (KeyError, ValueError, TypeError):
             continue
@@ -258,7 +276,7 @@ def get_recent_incidents(days: int) -> list:
 
 def record_incidents(message: str, structured_items: list | None = None) -> None:
     """Keep what we alerted on, for deduplication and the weekly digest."""
-    now = datetime.now(timezone.utc)
+    now = now_local()
     kept = get_recent_incidents(INCIDENT_KEEP_DAYS)
     kept.append({
         "date": now.isoformat(timespec="seconds"),
@@ -289,13 +307,14 @@ def fetch_items() -> list:
             title = clean(e.get("title", ""))
             if not raw_link or not title:
                 continue
+            pub_dt = parse_entry_time(e)
             items.append({
                 "source": name,
                 "title": title,
                 "summary": clean(e.get("summary", ""))[:600],
                 "link": canonical_url(raw_link),
-                "published": e.get("published", ""),
-                "published_dt": parse_entry_time(e),
+                "published": format_local_time(pub_dt, e.get("published", "")),
+                "published_dt": pub_dt,
                 "assume_au": assume_au,
             })
     return items
@@ -306,7 +325,7 @@ def fetch_items() -> list:
 # --------------------------------------------------------------------------
 def build_review_prompt(cands: list, recent_incidents: list) -> str:
     listing = "\n\n---\n\n".join(
-        f"Title: {c['title']}\nSource: {c['source']}\nPublished: {c['published']}\n"
+        f"Title: {c['title']}\nSource: {c['source']}\nPublished (Australian Time): {c['published']}\n"
         f"Snippet: {c['summary']}\nURL: {c['link']}" for c in cands
     )
 
@@ -338,9 +357,10 @@ def build_review_prompt(cands: list, recent_incidents: list) -> str:
         "victim count revealed, ransom note/leak confirmed) and set is_update=true.\n"
         "5. Set is_priority=true if the incident involves health, financial, government, or "
         "identity data, critical infrastructure, or roughly 10,000+ affected people.\n"
-        "6. Do not invent facts not present in the snippets.\n\n"
+        "6. Use the Australian local date/time provided (never GMT/UTC) for the date field.\n"
+        "7. Do not invent facts not present in the snippets.\n\n"
         "Return ONLY valid JSON with this exact schema (no markdown fences):\n"
-        '{"incidents": [{"org": "Organisation Name", "date": "date or Today", '
+        '{"incidents": [{"org": "Organisation Name", "date": "Australian local date/time", '
         '"summary": "1-2 concise sentences on what happened and what data was exposed", '
         '"url": "best URL from the candidates", "is_priority": false, "is_update": false}]}\n'
         'If nothing new qualifies, return: {"incidents": []}\n\n'
@@ -543,9 +563,9 @@ def run_digest(args) -> int:
         "Below are alerts posted over the past week about Australian data breaches and "
         "cyber incidents (may contain duplicates; 🔴 marks high-priority ones). Write a "
         "concise weekly digest: first a section 'Major' with the 🔴 incidents, then "
-        "'Other'. Merge duplicates, one or two lines per incident, and keep each "
-        "[Read article](<URL>) link exactly as written. Do not invent anything. End "
-        "with a one-line count.\n\n"
+        "'Other'. Merge duplicates, one or two lines per incident, keep dates in Australian "
+        "local time, and keep each [Read article](<URL>) link exactly as written. Do not "
+        "invent anything. End with a one-line count.\n\n"
         + raw
     )
     message = None

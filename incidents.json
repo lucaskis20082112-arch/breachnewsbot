@@ -106,5 +106,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T02:01:00+11:00",
+  "text": "🔴 **Data breach at Australia Post exposes millions of records and prompts government investigation - Digital Watch Observatory**\nGoogle News: AU breaches - 14 Dec 2026, 1:49 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMie0FVX3lxTE9SWGZzUnppQ2lic1NaWVpJeU0yY0hGN2pjemFNbWhZZF9RX05rZm9OQWNQUnp4VlEya3I2RDVHdXNHUXFETjBlTXp2dHhfVEgtSUp2LXFSNThpd3lqNHRyYk9BY2pJU3A5TVppS09fZWpLbHVLRGJzWlBsRQ?oc=5>)\n\n**RYAN KO: Cyber attacks are inevitable, that doesn’t mean we give up - The Nightly**\nGoogle News: AU breaches - 14 Dec 2026, 1:32 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMirgFBVV95cUxPeG5CLUZqTVRoblA5aElXVEtRTEp3TjA4WVRObDZkUDV3bzByRlcyWmRBTFQ4WVFVRXhXakhZY2ZWanA2dGhteWdiZnYyZ2YzRGpNQkJvZ2phbGV6WXp2aGoyd3VscVZ1NWFRdGRlT1ZSMHJwV25vdEs4bVY1UTM0TXZWT2dZV0ZoVkN3YW50RDRRYmxzaHMyN1huOVJMRGwwSEFNNG96SmJsWlE0WlE?oc=5>)",
+  "items": [
+   {
+    "org": "Data breach at Australia Post exposes millions of records and prompts government investigation - Digital Watch Observatory",
+    "date": "14 Dec 2026, 1:49 AM AEDT",
+    "summary": "Data breach at Australia Post exposes millions of records and prompts government investigation Digital Watch Observatory",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SWGZzUnppQ2lic1NaWVpJeU0yY0hGN2pjemFNbWhZZF9RX05rZm9OQWNQUnp4VlEya3I2RDVHdXNHUXFETjBlTXp2dHhfVEgtSUp2LXFSNThpd3lqNHRyYk9BY2pJU3A5TVppS09fZWpLbHVLRGJzWlBsRQ?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "RYAN KO: Cyber attacks are inevitable, that doesn’t mean we give up - The Nightly",
+    "date": "14 Dec 2026, 1:32 AM AEDT",
+    "summary": "RYAN KO: Cyber attacks are inevitable, that doesn’t mean we give up The Nightly",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeG5CLUZqTVRoblA5aElXVEtRTEp3TjA4WVRObDZkUDV3bzByRlcyWmRBTFQ4WVFVRXhXakhZY2ZWanA2dGhteWdiZnYyZ2YzRGpNQkJvZ2phbGV6WXp2aGoyd3VscVZ1NWFRdGRlT1ZSMHJwV25vdEs4bVY1UTM0TXZWT2dZV0ZoVkN3YW50RDRRYmxzaHMyN1huOVJMRGwwSEFNNG96SmJsWlE0WlE?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

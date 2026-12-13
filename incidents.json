@@ -266,5 +266,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T08:30:53+11:00",
+  "text": "🔴 **Regional Australia Bank investigates cyberattack and potential data breach - Beinsure**\nGoogle News: AU breaches - 14 Dec 2026, 8:22 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5>)\n\n**Woolworths cyber attack forces emergency rule changes to stop pre Christmas shortages - 9Now**\nGoogle News: AU breaches - 14 Dec 2026, 8:05 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkJCMkdMT2EwbUljRU8zaVMtWnkyd1FKcHM1V3U3RHRxVm1abDBkazhaN0hXSUNIT29DNXFlQ1FiWHBxTHRLR0JRLVc3SmRIb1NUUHBSUUdZNzJkckJaSXNWbHFzcURFZ0NWbWJXMkMtLWVQeWVEXy1Kd3FsTVZSd3hWLXhIQ3pGWkZtTg?oc=5>)",
+  "items": [
+   {
+    "org": "Regional Australia Bank investigates cyberattack and potential data breach - Beinsure",
+    "date": "14 Dec 2026, 8:22 AM AEDT",
+    "summary": "Regional Australia Bank investigates cyberattack and potential data breach Beinsure",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Woolworths cyber attack forces emergency rule changes to stop pre Christmas shortages - 9Now",
+    "date": "14 Dec 2026, 8:05 AM AEDT",
+    "summary": "Woolworths cyber attack forces emergency rule changes to stop pre Christmas shortages 9Now",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkJCMkdMT2EwbUljRU8zaVMtWnkyd1FKcHM1V3U3RHRxVm1abDBkazhaN0hXSUNIT29DNXFlQ1FiWHBxTHRLR0JRLVc3SmRIb1NUUHBSUUdZNzJkckJaSXNWbHFzcURFZ0NWbWJXMkMtLWVQeWVEXy1Kd3FsTVZSd3hWLXhIQ3pGWkZtTg?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

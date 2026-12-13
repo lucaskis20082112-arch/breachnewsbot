@@ -70,5 +70,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-13T23:01:03+11:00",
+  "text": "🔴 **Tas government system targeted in cyber attack - The Mercury**\nGoogle News: AU breaches - 13 Dec 2026, 10:57 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAJBVV95cUxQT09iUFY1TGpOQ3dvTFUwVWVsVlBqNE4xMGhFLWFKU0NZY0hWZk5xeEtqakdFSk9mV29iUU1pMno3SW9oQWZWTG9vRjBXMWMtY3VyMW5mN1Z2cGZ0MVE5ZUdkcjh2YTlzVUhzMi03YVVWT1JIWDVXUl90cVlfbm8wS0w4VHFnZXpJV1R1cEpNdnF2b0pXcGlyQUJHQXBvSF9SRzV0UklRbm9mT3Fsc0I5MG9fS2RsQVFFS01vbGo4TGkxMGRRRWZpanVSRWM0THNzTEdtYnc3MWlEOGxmNG9hdzljczFjZmRWOW9wNWZsbHIyTWU0UGVFWmlVUHV6UVozT2F1YjZFdjVQNHA1?oc=5>)\n\n🔴 **AI Hacker Breaches 81 US Government Servers in 13 Hours - Demokratis.co.id**\nGoogle News: AU cyber incident - 13 Dec 2026, 10:37 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMic0FVX3lxTFBKYzNrM0x3dUJRN1RaWDVucld6UWJlOWMwWjNHemNpS0RoSU5aNENIcEVydFV0Sk9ySXFJZGZQLTVmT05IejYwVUxDQTY5TUE3dVdEVHJueFJ5QldEUVE3MXhBQjd3TE44c1M4ekp6c0o0bTg?oc=5>)",
+  "items": [
+   {
+    "org": "Tas government system targeted in cyber attack - The Mercury",
+    "date": "13 Dec 2026, 10:57 PM AEDT",
+    "summary": "Tas government system targeted in cyber attack The Mercury",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQT09iUFY1TGpOQ3dvTFUwVWVsVlBqNE4xMGhFLWFKU0NZY0hWZk5xeEtqakdFSk9mV29iUU1pMno3SW9oQWZWTG9vRjBXMWMtY3VyMW5mN1Z2cGZ0MVE5ZUdkcjh2YTlzVUhzMi03YVVWT1JIWDVXUl90cVlfbm8wS0w4VHFnZXpJV1R1cEpNdnF2b0pXcGlyQUJHQXBvSF9SRzV0UklRbm9mT3Fsc0I5MG9fS2RsQVFFS01vbGo4TGkxMGRRRWZpanVSRWM0THNzTEdtYnc3MWlEOGxmNG9hdzljczFjZmRWOW9wNWZsbHIyTWU0UGVFWmlVUHV6UVozT2F1YjZFdjVQNHA1?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "AI Hacker Breaches 81 US Government Servers in 13 Hours - Demokratis.co.id",
+    "date": "13 Dec 2026, 10:37 PM AEDT",
+    "summary": "AI Hacker Breaches 81 US Government Servers in 13 Hours Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKYzNrM0x3dUJRN1RaWDVucld6UWJlOWMwWjNHemNpS0RoSU5aNENIcEVydFV0Sk9ySXFJZGZQLTVmT05IejYwVUxDQTY5TUE3dVdEVHJueFJ5QldEUVE3MXhBQjd3TE44c1M4ekp6c0o0bTg?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

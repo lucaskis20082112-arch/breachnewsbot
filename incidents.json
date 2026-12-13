@@ -170,5 +170,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T06:30:56+11:00",
+  "text": "**Woolworths issues refunds as cyberattack causes online shopping outage - Ticker News**\nGoogle News: AU breaches - 14 Dec 2026, 6:25 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlNqYmY3dW1sTUQwOHU3bndDNndyNUhLZVo0SFRJUEpIVFFLWEVZYXJUdjhOWFRmd1VxMG8tRlAwV0dnb1AwR2gyOGg3U3ozSV9nY2tPMTBMUTgzQ1d3eFk3RF8yNUF0TDFBS2ItY21DZnVpdWFJUHBUQjYwUmhJSTlMclVXVXg4WHVJckVsb0ZfZk9EUmllaFRMd0hTOHJKdjRQbnln?oc=5>)\n\n**Social Security Administration Cuts Off Connections to State Unemployment Systems Amid Cyberattacks - Howl.Link**\nGoogle News: AU breaches - 14 Dec 2026, 6:11 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkdlZYWFZVTlBJTElkSFJ1cUJ6QUlkUmVGd2kxQ1FsYUNoaWsxNUNNQ0tVSW5EN2Z1V3pR?oc=5>)\n\n**Cash orders surge 10% as cyberattacks disrupt banks and Woolworths - Ticker News**\nGoogle News: AU breaches - 14 Dec 2026, 6:26 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDVzdTdTUGdWYURYZnRWZGxhV2wwQTdseVJEV0tHcXJ6UTREbzV4X3QwRGpXRXVuTHZwb3JlUWZ0bjBaV25EQWhJR09GOExPcmkxNi1oMHM5TDNLVFdPRWFSMnpMd25TbkRNdUxvNXBFSmtvYVhheDRiN0dpeHE4b3R3?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths issues refunds as cyberattack causes online shopping outage - Ticker News",
+    "date": "14 Dec 2026, 6:25 AM AEDT",
+    "summary": "Woolworths issues refunds as cyberattack causes online shopping outage Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlNqYmY3dW1sTUQwOHU3bndDNndyNUhLZVo0SFRJUEpIVFFLWEVZYXJUdjhOWFRmd1VxMG8tRlAwV0dnb1AwR2gyOGg3U3ozSV9nY2tPMTBMUTgzQ1d3eFk3RF8yNUF0TDFBS2ItY21DZnVpdWFJUHBUQjYwUmhJSTlMclVXVXg4WHVJckVsb0ZfZk9EUmllaFRMd0hTOHJKdjRQbnln?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Social Security Administration Cuts Off Connections to State Unemployment Systems Amid Cyberattacks - Howl.Link",
+    "date": "14 Dec 2026, 6:11 AM AEDT",
+    "summary": "Social Security Administration Cuts Off Connections to State Unemployment Systems Amid Cyberattacks Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkdlZYWFZVTlBJTElkSFJ1cUJ6QUlkUmVGd2kxQ1FsYUNoaWsxNUNNQ0tVSW5EN2Z1V3pR?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Cash orders surge 10% as cyberattacks disrupt banks and Woolworths - Ticker News",
+    "date": "14 Dec 2026, 6:26 AM AEDT",
+    "summary": "Cash orders surge 10% as cyberattacks disrupt banks and Woolworths Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDVzdTdTUGdWYURYZnRWZGxhV2wwQTdseVJEV0tHcXJ6UTREbzV4X3QwRGpXRXVuTHZwb3JlUWZ0bjBaV25EQWhJR09GOExPcmkxNi1oMHM5TDNLVFdPRWFSMnpMd25TbkRNdUxvNXBFSmtvYVhheDRiN0dpeHE4b3R3?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

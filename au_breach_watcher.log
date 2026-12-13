@@ -15,3 +15,10 @@
 2026-12-13 07:30:49  2 look like Australian breach/cyber incidents.
 2026-12-13 07:30:49  GitHub Models (free AI) failed (Expecting value: line 1 column 1 (char 0)); trying next option.
 2026-12-13 07:30:49  Review mode: keyword
+2026-12-13 08:00:58  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-13 08:00:59  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-13 08:00:59  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A3d&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-13 08:01:01  Fetched 135 items, 3 new.
+2026-12-13 08:01:01  1 look like Australian breach/cyber incidents.
+2026-12-13 08:01:01  GitHub Models (free AI) failed (Expecting value: line 1 column 1 (char 0)); trying next option.
+2026-12-13 08:01:01  Review mode: keyword

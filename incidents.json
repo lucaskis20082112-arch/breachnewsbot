@@ -200,5 +200,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T07:01:00+11:00",
+  "text": "🔴 **Regional Australia Bank is investigating a cyber security incident and potential data breach - Banking Day**\nGoogle News: AU breaches - 14 Dec 2026, 6:53 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlZOXzVhY1AzdkpuamkxVHZfbWdQYnczc3VUNk5PRkhzYkdValFySjhESmUzSjZpMnRtMWVxZFVPMmlCc3dJOG9Ccm5uOXk2bHBfaXBveGZPS1EzUk5YMHJrUWxqRVRFd2FKSlF6emxfWjFBcUJ0YlBUcWdxRGh4SWJmTkRZUUJFV0FlYkhUTXpZNkQxNTJSd0pZcTNaVVBFMnIzWDFKVDZIbzI2UXZGaG9XUk82bjFOaXc4?oc=5>)\n\n**Morocco arrests suspected KAZU operator over ManageMyHealth breach - iTnews**\nGoogle News: AU breaches - 14 Dec 2026, 6:48 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWJfQm5pNWliN2x1MkVPN09HZGVpc3k1V0dFNmdlUklVSklRbmREZkE0VUl4MWRkMW4wbmxwVUJyT1J5WndOblVRX3VuSFlnWFJWSGNqMC1RS3dzX1RBaWVYZEpQR3VWMjBxSGVYS2d1WUk2WXItRF9BQnpJcW1rQkszWWtqeVk5MGN4SUZLalVqZXZBM2VNZm4zcTlXY21MeWpBU0xGaw?oc=5>)",
+  "items": [
+   {
+    "org": "Regional Australia Bank is investigating a cyber security incident and potential data breach - Banking Day",
+    "date": "14 Dec 2026, 6:53 AM AEDT",
+    "summary": "Regional Australia Bank is investigating a cyber security incident and potential data breach Banking Day",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlZOXzVhY1AzdkpuamkxVHZfbWdQYnczc3VUNk5PRkhzYkdValFySjhESmUzSjZpMnRtMWVxZFVPMmlCc3dJOG9Ccm5uOXk2bHBfaXBveGZPS1EzUk5YMHJrUWxqRVRFd2FKSlF6emxfWjFBcUJ0YlBUcWdxRGh4SWJmTkRZUUJFV0FlYkhUTXpZNkQxNTJSd0pZcTNaVVBFMnIzWDFKVDZIbzI2UXZGaG9XUk82bjFOaXc4?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Morocco arrests suspected KAZU operator over ManageMyHealth breach - iTnews",
+    "date": "14 Dec 2026, 6:48 AM AEDT",
+    "summary": "Morocco arrests suspected KAZU operator over ManageMyHealth breach iTnews",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWJfQm5pNWliN2x1MkVPN09HZGVpc3k1V0dFNmdlUklVSklRbmREZkE0VUl4MWRkMW4wbmxwVUJyT1J5WndOblVRX3VuSFlnWFJWSGNqMC1RS3dzX1RBaWVYZEpQR3VWMjBxSGVYS2d1WUk2WXItRF9BQnpJcW1rQkszWWtqeVk5MGN4SUZLalVqZXZBM2VNZm4zcTlXY21MeWpBU0xGaw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

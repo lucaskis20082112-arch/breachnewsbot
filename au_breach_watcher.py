@@ -3,9 +3,10 @@
 Australian Cyber Breach Watcher
 -------------------------------
 Checks news/advisory feeds for Australian data breaches, cyber attacks and
-ransomware incidents, remembers what it has already seen AND what incidents it
-has already reported, and notifies you on Discord (and/or Slack / ntfy) ONLY
-when a new incident or material update occurs.
+ransomware incidents published within the last 35 minutes (tuned for a
+30-minute scheduler interval), remembers what it has already seen and
+reported, and notifies you on Discord (and/or Slack / ntfy) ONLY when a
+genuinely new incident or material update occurs.
 
 AI review (optional, automatic):
 1. Claude          if ANTHROPIC_API_KEY is set (claude-haiku-5-5)
@@ -16,14 +17,16 @@ Big incidents (health / financial / government / identity data, or very large
 numbers of people) get a red dot. All posts go out quietly without pinging.
 
 Usage
-  python au_breach_watcher.py --test       # send a test message
-  python au_breach_watcher.py --baseline   # mark everything now in feeds as seen
-  python au_breach_watcher.py              # normal run (silent unless new breach)
-  python au_breach_watcher.py --dry-run    # show what would be sent, change nothing
-  python au_breach_watcher.py --digest     # post the weekly digest (silent if empty)
+  python au_breach_watcher.py --test          # send a test message
+  python au_breach_watcher.py --baseline      # mark everything now in feeds as seen
+  python au_breach_watcher.py                 # normal run (<= 35 min old only)
+  python au_breach_watcher.py --max-age 60    # override age limit in minutes
+  python au_breach_watcher.py --dry-run       # show what would be sent, change nothing
+  python au_breach_watcher.py --digest        # post the weekly digest (silent if empty)
 """
 
 import argparse
+import calendar
 import html
 import json
 import os
@@ -31,6 +34,7 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlencode, urlparse, urlunparse
 
@@ -52,6 +56,7 @@ STATE_FILE = BASE_DIR / "seen_breaches.json"
 INCIDENTS_FILE = BASE_DIR / "incidents.json"   # history for dedup & weekly digest
 LOG_FILE = BASE_DIR / "au_breach_watcher.log"
 
+DEFAULT_MAX_AGE_MINUTES = 35
 MAX_CANDIDATES_PER_RUN = 25
 MAX_SEEN_KEPT = 6000
 MAX_INCIDENTS_KEPT = 300
@@ -59,7 +64,7 @@ INCIDENT_KEEP_DAYS = 60
 RECENT_CONTEXT_DAYS = 14
 MAX_ENTRIES_PER_FEED = 40
 HTTP_TIMEOUT = 20
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AUBreachWatcher/1.1)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AUBreachWatcher/1.2)"}
 
 
 def gnews(query: str) -> str:
@@ -68,23 +73,23 @@ def gnews(query: str) -> str:
             + "&hl=en-AU&gl=AU&ceid=AU:en")
 
 
-# (name, url, assume_australian)
+# (name, url, assume_australian) — using when:1h for freshest Google News results
 FEEDS = [
     ("Google News: AU breaches",
-     gnews('("data breach" OR ransomware OR "cyber attack" OR hacked) Australia when:2d'), True),
+     gnews('("data breach" OR ransomware OR "cyber attack" OR hacked) Australia when:1h'), True),
     ("Google News: AU cyber incident",
-     gnews('Australian company "cyber incident" OR "data breach" OR "ransomware" when:2d'), True),
+     gnews('Australian company "cyber incident" OR "data breach" OR "ransomware" when:1h'), True),
     ("OAIC / notifiable breaches",
-     gnews('OAIC ("data breach" OR "notifiable data breach") when:3d'), True),
+     gnews('OAIC ("data breach" OR "notifiable data breach") when:1h'), True),
     ("Cyber Daily",
-     gnews('site:cyberdaily.au (breach OR ransomware OR "cyber attack") when:2d'), True),
+     gnews('site:cyberdaily.au (breach OR ransomware OR "cyber attack") when:1h'), True),
     ("Cyber Security Connect",
-     gnews('site:cybersecurityconnect.com.au (breach OR ransomware OR attack) when:2d'), True),
+     gnews('site:cybersecurityconnect.com.au (breach OR ransomware OR attack) when:1h'), True),
     ("cyber.gov.au",
-     gnews('site:cyber.gov.au (alert OR advisory OR breach OR ransomware) when:7d'), True),
+     gnews('site:cyber.gov.au (alert OR advisory OR breach OR ransomware) when:1h'), True),
     ("Govt / councils / hospitals",
      gnews('(council OR "state government" OR department OR hospital OR university) '
-           'Australia ("data breach" OR "cyber incident" OR ransomware) when:3d'), True),
+           'Australia ("data breach" OR "cyber incident" OR ransomware) when:1h'), True),
     ("ITnews", "https://www.itnews.com.au/RSS/rss.ashx", True),
     ("ABC News (top)", "https://www.abc.net.au/news/feed/51120/rss.xml", False),
 ]
@@ -158,6 +163,37 @@ def is_similar_title(a_tokens: set, b_tokens: set, threshold: float = 0.65) -> b
     inter = len(a_tokens & b_tokens)
     union = len(a_tokens | b_tokens)
     return (inter / union) >= threshold
+
+
+def parse_entry_time(entry) -> datetime | None:
+    """Extract UTC publication datetime from a feedparser entry."""
+    for attr in ("published_parsed", "updated_parsed"):
+        parsed = entry.get(attr)
+        if parsed:
+            try:
+                ts = calendar.timegm(parsed)
+                return datetime.fromtimestamp(ts, tz=timezone.utc)
+            except (TypeError, ValueError, OverflowError):
+                pass
+
+    for attr in ("published", "updated"):
+        raw = entry.get(attr, "")
+        if raw:
+            try:
+                dt = parsedate_to_datetime(raw)
+                return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+            except (TypeError, ValueError):
+                pass
+    return None
+
+
+def is_recent(published_dt: datetime | None, max_age_minutes: int, now_utc: datetime) -> bool:
+    """Return True only if published_dt is valid and within max_age_minutes."""
+    if published_dt is None:
+        return False
+    age = now_utc - published_dt
+    # Allow up to 5 min future clock skew on publisher servers, but reject older than cutoff
+    return timedelta(minutes=-5) <= age <= timedelta(minutes=max_age_minutes)
 
 
 def is_candidate(item: dict) -> bool:
@@ -259,6 +295,7 @@ def fetch_items() -> list:
                 "summary": clean(e.get("summary", ""))[:600],
                 "link": canonical_url(raw_link),
                 "published": e.get("published", ""),
+                "published_dt": parse_entry_time(e),
                 "assume_au": assume_au,
             })
     return items
@@ -511,7 +548,6 @@ def run_digest(args) -> int:
         "with a one-line count.\n\n"
         + raw
     )
-    # Digest expects plain Markdown rather than JSON
     message = None
     if not args.no_ai:
         if os.environ.get("ANTHROPIC_API_KEY"):
@@ -554,6 +590,8 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-ai", action="store_true")
     ap.add_argument("--digest", action="store_true")
+    ap.add_argument("--max-age", type=int, default=DEFAULT_MAX_AGE_MINUTES,
+                    help="Only post articles published within this many minutes (default: 35)")
     args = ap.parse_args()
 
     if args.test:
@@ -573,34 +611,42 @@ def main() -> int:
         log("No items fetched from any feed (network down?). Nothing saved.")
         return 1
 
+    now_utc = datetime.now(timezone.utc)
     new_items, new_keys = [], []
     batch_titles, batch_token_sets = set(), []
+    skipped_stale = 0
 
     for it in items:
         tkey = "t:" + norm_title(it["title"])
         if it["link"] in seen or tkey in seen or tkey in batch_titles:
             continue
 
+        # Record all unseen items in seen_breaches so stale items aren't re-evaluated
+        new_keys.extend([it["link"], tkey])
+
+        # Enforce publication window (default 35m to cover a 30m scheduler with buffer)
+        if not is_recent(it["published_dt"], args.max_age, now_utc):
+            skipped_stale += 1
+            continue
+
         # Collapse near-identical headlines across outlets within the same batch
         toks = title_tokens(it["title"])
         if any(is_similar_title(toks, prev) for prev in batch_token_sets):
-            new_keys.extend([it["link"], tkey])
             continue
 
         batch_titles.add(tkey)
         batch_token_sets.append(toks)
         new_items.append(it)
-        new_keys.extend([it["link"], tkey])
 
-    log(f"Fetched {len(items)} items, {len(new_items)} new.")
+    log(f"Fetched {len(items)} items; {len(new_items)} within {args.max_age}m ({skipped_stale} older skipped).")
 
     if args.baseline:
         save_seen(seen_list + new_keys)
-        log(f"Baseline saved ({len(new_items)} items marked as seen).")
+        log(f"Baseline saved ({len(new_keys) // 2} items marked as seen).")
         return 0
 
     cands = [i for i in new_items if is_candidate(i)][:MAX_CANDIDATES_PER_RUN]
-    log(f"{len(cands)} look like Australian breach/cyber incidents.")
+    log(f"{len(cands)} look like fresh Australian breach/cyber incidents.")
 
     message = None
     structured_items = []
@@ -622,7 +668,7 @@ def main() -> int:
         log(f"Review mode: {mode} -> {len(structured_items)} new incident(s) to post.")
 
     if args.dry_run:
-        print("\n=== DRY RUN ===\n" + (message or "(nothing new to report)"))
+        print("\n=== DRY RUN ===\n" + (message or "(nothing new within time window)"))
         return 0
 
     if message:
@@ -632,7 +678,7 @@ def main() -> int:
             return 1
         record_incidents(message, structured_items)
     else:
-        log("Nothing new to report; staying silent.")
+        log("Nothing new within time window; staying silent.")
 
     save_seen(seen_list + new_keys)
     return 0

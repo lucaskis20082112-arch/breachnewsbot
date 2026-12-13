@@ -128,5 +128,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T04:01:02+11:00",
+  "text": "**Cyberattacks tipped to increase over Christmas holidays - https://aapnews.aap.com.au/**\nGoogle News: AU cyber incident - 14 Dec 2026, 3:30 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUtaQzRSZ0FFU0dkS0tpbzVBdEIza1c4bTNLakoxVkxYQlF5ampYbnNxSVN0cjBmZDE1OGdFeTUyOV9XN2xTZ3FXS3Zlc2QydVRyTWY3Q01Fc3VXZVJVT3ptRjhab2U1WC1nTDN0TmVVeVJTZlZUZHFwUGxVQkU1Mi05TGh4X1V6c0toNUJWWFc?oc=5>)",
+  "items": [
+   {
+    "org": "Cyberattacks tipped to increase over Christmas holidays - https://aapnews.aap.com.au/",
+    "date": "14 Dec 2026, 3:30 AM AEDT",
+    "summary": "Cyberattacks tipped to increase over Christmas holidays https://aapnews.aap.com.au/",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUtaQzRSZ0FFU0dkS0tpbzVBdEIza1c4bTNLakoxVkxYQlF5ampYbnNxSVN0cjBmZDE1OGdFeTUyOV9XN2xTZ3FXS3Zlc2QydVRyTWY3Q01Fc3VXZVJVT3ptRjhab2U1WC1nTDN0TmVVeVJTZlZUZHFwUGxVQkU1Mi05TGh4X1V6c0toNUJWWFc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

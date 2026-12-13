@@ -332,5 +332,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T10:01:03+11:00",
+  "text": "**Now David Jones among major retailers hacked - Inside Retail Australia**\nGoogle News: AU breaches - 14 Dec 2026, 9:50 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3U2SUJzRnNZU2NyN3hFSFZabTAyd281clpFYUw5c2NKa2RLbXE0eTg2b1hWaFRjaGwxSHVSeDB2TGt2Qk55X2docEpDRHRqa3d0bWNQS3BlRkMyV0dmTkVISE5zN0JCaVYzcXI2N2tjRmR3dVV4Y1k5WXhtM3FwbVpVMHB6LTRXUWo5dWRSM1U?oc=5>)\n\n**Asia-Pacific AI Cyberattacks Disrupt Checkouts, Cancel IPOs - JournalArta**\nGoogle News: AU breaches - 14 Dec 2026, 9:39 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkhZb3ZUYXlOaV85UWRMSnN2QktOeVFhRWsxYk1yTzdZeFdqQWhVa0dFcG9fY1dRaE5IcWRFUmJsTUZMdUVaT05fbFdLUVVjRGRfS3FCMVVUenJQTFM4a25aZjNBRHFkamNGVTVsWWd4Q2FfVG5HajJrX2w1V25CcmppREdFc0xCTC1ndTVGbU5TTXNHZnRYUUkyWXBKbG1NaXNR?oc=5>)\n\n**Australian Finance Group contains BrokerEngine cyber incident - grafa.com**\nGoogle News: AU cyber incident - 14 Dec 2026, 9:40 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDBGQTNEWlJjcjZ0eTlXZU1iM3hYUmpFM0VMel9QcmJiQnlhTFN4YWl3OWdxLWhQT1VtWGRHRGtUUzBKZUFWVFpVZTlxNGRkSHpycUtOZHowU05zOE1QTHVGQmFqOTFUZ0xURjJMRE5sdEt5RnViMUFLTnVCUGFQdFloZFNHODFMS3pwTEhhdEk0cmlLNlZhMTVn?oc=5>)",
+  "items": [
+   {
+    "org": "Now David Jones among major retailers hacked - Inside Retail Australia",
+    "date": "14 Dec 2026, 9:50 AM AEDT",
+    "summary": "Now David Jones among major retailers hacked Inside Retail Australia",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3U2SUJzRnNZU2NyN3hFSFZabTAyd281clpFYUw5c2NKa2RLbXE0eTg2b1hWaFRjaGwxSHVSeDB2TGt2Qk55X2docEpDRHRqa3d0bWNQS3BlRkMyV0dmTkVISE5zN0JCaVYzcXI2N2tjRmR3dVV4Y1k5WXhtM3FwbVpVMHB6LTRXUWo5dWRSM1U?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Asia-Pacific AI Cyberattacks Disrupt Checkouts, Cancel IPOs - JournalArta",
+    "date": "14 Dec 2026, 9:39 AM AEDT",
+    "summary": "Asia-Pacific AI Cyberattacks Disrupt Checkouts, Cancel IPOs JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkhZb3ZUYXlOaV85UWRMSnN2QktOeVFhRWsxYk1yTzdZeFdqQWhVa0dFcG9fY1dRaE5IcWRFUmJsTUZMdUVaT05fbFdLUVVjRGRfS3FCMVVUenJQTFM4a25aZjNBRHFkamNGVTVsWWd4Q2FfVG5HajJrX2w1V25CcmppREdFc0xCTC1ndTVGbU5TTXNHZnRYUUkyWXBKbG1NaXNR?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australian Finance Group contains BrokerEngine cyber incident - grafa.com",
+    "date": "14 Dec 2026, 9:40 AM AEDT",
+    "summary": "Australian Finance Group contains BrokerEngine cyber incident grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDBGQTNEWlJjcjZ0eTlXZU1iM3hYUmpFM0VMel9QcmJiQnlhTFN4YWl3OWdxLWhQT1VtWGRHRGtUUzBKZUFWVFpVZTlxNGRkSHpycUtOZHowU05zOE1QTHVGQmFqOTFUZ0xURjJMRE5sdEt5RnViMUFLTnVCUGFQdFloZFNHODFMS3pwTEhhdEk0cmlLNlZhMTVn?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -1160,5 +1160,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T02:01:06+11:00",
+  "text": "🔴 **Police and crime agency deal blow to ransomware network that extorted millions - Police Oracle**\nGoogle News: AU breaches - 15 Dec 2026, 1:32 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1dKMVUyNE80M2pvNjk4aThLWWVkeDJPRDRKNWx4anFTdEhzLU52WHpfMFJZRXpXVE05eFh0Y2dfSkVkYmFUVE1oVnVrMDJEcjdvRHkwRERVMThGM3NMM2o1WTVrYVJReGhMU1VpQUZyalJ3bVpHUDFSSzlwelJIaHZiakdLNDV0RzNkZ1BOMTk5NVZueWNQWnZUMWpEQjJMOUUxa2t5SzI3d2ZkS19sTG9rWVJrbG40VHpja29pcTdBZw?oc=5>)",
+  "items": [
+   {
+    "org": "Police and crime agency deal blow to ransomware network that extorted millions - Police Oracle",
+    "date": "15 Dec 2026, 1:32 AM AEDT",
+    "summary": "Police and crime agency deal blow to ransomware network that extorted millions Police Oracle",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1dKMVUyNE80M2pvNjk4aThLWWVkeDJPRDRKNWx4anFTdEhzLU52WHpfMFJZRXpXVE05eFh0Y2dfSkVkYmFUVE1oVnVrMDJEcjdvRHkwRERVMThGM3NMM2o1WTVrYVJReGhMU1VpQUZyalJ3bVpHUDFSSzlwelJIaHZiakdLNDV0RzNkZ1BOMTk5NVZueWNQWnZUMWpEQjJMOUUxa2t5SzI3d2ZkS19sTG9rWVJrbG40VHpja29pcTdBZw?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

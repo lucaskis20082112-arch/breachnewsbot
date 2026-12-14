@@ -1086,5 +1086,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T00:30:54+11:00",
+  "text": "**AJ Bell latest firm hit by suspected cyber attack - BBC**\nGoogle News: AU breaches - 15 Dec 2026, 12:05 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WOHpILVZaZ3hzeUVNNWxZRTZLSEJScS1iNnV6SEtkeDI3Mkh3MDVRUmtaUU8tWDRKclBSQUJyeG5fdG5LemtxNmNmbjdRcVI5ckVOREdOeU1CZ2c?oc=5>)\n\n**Australia's PM Puts AI Giants On Notice As Cyberattacks Strike Every Six Minutes - Longbridge**\nGoogle News: AU breaches - 15 Dec 2026, 12:10 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2LU41TXJQdU42TEpHdFE3Z3NqZ28zY0o5MXlQbnJLbzdCN2hfOUlzanFhbVI3ZFFFdHpYTHh1LWpTaGJpQ09EZzZMZ3FOS0F0Qmc?oc=5>)\n\n🔴 **Bitcoin Well Inc. (TSXV:BTCW) Updates on Cyber Incident as Ledn Collateral Sales Cut Loan Balance to About USD 0.8 Million - kalkine.ca**\nGoogle News: AU cyber incident - 15 Dec 2026, 12:05 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQjI5Yy1WUTNBNHZPZEFUSWJTOGpybGl4V25MaUpqb3M4VEpSaTJ2R21yYkp6SkV6anA2NkNkazdhVmhGdm1adDY3RU5pazFvRFhZemROc0prX0lFMXE5WmEzRmNVQ0NlQWZHVWJLZEZad0dIdzA4NmFfeW5BVl9VV0E5Mk5ZdXh4bXFDVXJra25fODB3TFFXUVJ5NS1iUVBBaG1Ob0Y3Z0RMNERkakVIZ2IyUDRqM1ZDR19yM3FCWUxmNHFQT1RXencyVWFkSmdFTnF5VnhpMFp2R3hyc3Y3VndxOFdpUQ?oc=5>)",
+  "items": [
+   {
+    "org": "AJ Bell latest firm hit by suspected cyber attack - BBC",
+    "date": "15 Dec 2026, 12:05 AM AEDT",
+    "summary": "AJ Bell latest firm hit by suspected cyber attack BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WOHpILVZaZ3hzeUVNNWxZRTZLSEJScS1iNnV6SEtkeDI3Mkh3MDVRUmtaUU8tWDRKclBSQUJyeG5fdG5LemtxNmNmbjdRcVI5ckVOREdOeU1CZ2c?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia's PM Puts AI Giants On Notice As Cyberattacks Strike Every Six Minutes - Longbridge",
+    "date": "15 Dec 2026, 12:10 AM AEDT",
+    "summary": "Australia's PM Puts AI Giants On Notice As Cyberattacks Strike Every Six Minutes Longbridge",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2LU41TXJQdU42TEpHdFE3Z3NqZ28zY0o5MXlQbnJLbzdCN2hfOUlzanFhbVI3ZFFFdHpYTHh1LWpTaGJpQ09EZzZMZ3FOS0F0Qmc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Bitcoin Well Inc. (TSXV:BTCW) Updates on Cyber Incident as Ledn Collateral Sales Cut Loan Balance to About USD 0.8 Million - kalkine.ca",
+    "date": "15 Dec 2026, 12:05 AM AEDT",
+    "summary": "Bitcoin Well Inc. (TSXV:BTCW) Updates on Cyber Incident as Ledn Collateral Sales Cut Loan Balance to About USD 0.8 Million kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQjI5Yy1WUTNBNHZPZEFUSWJTOGpybGl4V25MaUpqb3M4VEpSaTJ2R21yYkp6SkV6anA2NkNkazdhVmhGdm1adDY3RU5pazFvRFhZemROc0prX0lFMXE5WmEzRmNVQ0NlQWZHVWJLZEZad0dIdzA4NmFfeW5BVl9VV0E5Mk5ZdXh4bXFDVXJra25fODB3TFFXUVJ5NS1iUVBBaG1Ob0Y3Z0RMNERkakVIZ2IyUDRqM1ZDR19yM3FCWUxmNHFQT1RXencyVWFkSmdFTnF5VnhpMFp2R3hyc3Y3VndxOFdpUQ?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

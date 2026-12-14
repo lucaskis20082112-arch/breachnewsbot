@@ -1116,5 +1116,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T01:01:07+11:00",
+  "text": "**Deloitte breach exposes US employee payroll data - Pasquale Pillitteri**\nGoogle News: AU breaches - 15 Dec 2026, 12:58 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2k5aEdqX1BFdDVNLXNWY2k1bjRMVzVkSGx0cGxfRDBIYTg2eHVkR1BKaXZobWVDWGRZbFFrOHMyWG1ESE1PNmFKdXg3d0ZiNDFySkU1ZEtlcEN3eUFGZzJUUmo3eGdzdW5ZLUJnUC02TWYwOG1uVGR5TUFRbG41d0F1djJKYlNnUDN3Yg?oc=5>)\n\n**Meta Says WhatsApp, Instagram And Facebook Outage Was Not A Cyberattack — Says Internal Technical Issue Resolved - TradingView**\nGoogle News: AU breaches - 15 Dec 2026, 12:49 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTWllLTVPM25rV2ltSVhybDNOVVZYdGpzSUdhYjE5dDdHT1hlYkVZclJVdERPZ1g5bTRWem9XNGtfUlJvQk14T2RJYnpNdkdldld0LU02cjhpbVAtekdBd042S25kMUxDNnNpNGJLalJmYWdUVk5ILXl5YldhMXlTYlpNd05WSjRrZkRUcXNZWm9wVzRXdE9NZVV1ME5JUDE1bVowUVN3TncybXh1ZXZtODRndlVNQTh3YUpjZkVnN0E3UXZKR1llZGJEc3FwLXdqaVVBM2lTd1lTY0Q0VVNpTnBiZDdWaXNScG52ZXdUaUdDY1BPN3Jld3BZcUhRTFU?oc=5>)\n\n**New Look Suspends Online Orders After Cyber Incident - Demokratis.co.id**\nGoogle News: AU cyber incident - 15 Dec 2026, 12:36 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMic0FVX3lxTE9kZS1lNWZERmU0Sk1YVldWbWdXLTBEWC1vUk1qRlB1WUczdEZNcG91WDA4ZmdjbVZ0Y2tvcjlzTzNCUGJ0SzB1TkVMWXVQZGlHYjdjU0dvOHpXRU5vcW90cXFIVlhjWTFpXzFtSWlmSVh5ZFE?oc=5>)",
+  "items": [
+   {
+    "org": "Deloitte breach exposes US employee payroll data - Pasquale Pillitteri",
+    "date": "15 Dec 2026, 12:58 AM AEDT",
+    "summary": "Deloitte breach exposes US employee payroll data Pasquale Pillitteri",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2k5aEdqX1BFdDVNLXNWY2k1bjRMVzVkSGx0cGxfRDBIYTg2eHVkR1BKaXZobWVDWGRZbFFrOHMyWG1ESE1PNmFKdXg3d0ZiNDFySkU1ZEtlcEN3eUFGZzJUUmo3eGdzdW5ZLUJnUC02TWYwOG1uVGR5TUFRbG41d0F1djJKYlNnUDN3Yg?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Meta Says WhatsApp, Instagram And Facebook Outage Was Not A Cyberattack — Says Internal Technical Issue Resolved - TradingView",
+    "date": "15 Dec 2026, 12:49 AM AEDT",
+    "summary": "Meta Says WhatsApp, Instagram And Facebook Outage Was Not A Cyberattack — Says Internal Technical Issue Resolved TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTWllLTVPM25rV2ltSVhybDNOVVZYdGpzSUdhYjE5dDdHT1hlYkVZclJVdERPZ1g5bTRWem9XNGtfUlJvQk14T2RJYnpNdkdldld0LU02cjhpbVAtekdBd042S25kMUxDNnNpNGJLalJmYWdUVk5ILXl5YldhMXlTYlpNd05WSjRrZkRUcXNZWm9wVzRXdE9NZVV1ME5JUDE1bVowUVN3TncybXh1ZXZtODRndlVNQTh3YUpjZkVnN0E3UXZKR1llZGJEc3FwLXdqaVVBM2lTd1lTY0Q0VVNpTnBiZDdWaXNScG52ZXdUaUdDY1BPN3Jld3BZcUhRTFU?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "New Look Suspends Online Orders After Cyber Incident - Demokratis.co.id",
+    "date": "15 Dec 2026, 12:36 AM AEDT",
+    "summary": "New Look Suspends Online Orders After Cyber Incident Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kZS1lNWZERmU0Sk1YVldWbWdXLTBEWC1vUk1qRlB1WUczdEZNcG91WDA4ZmdjbVZ0Y2tvcjlzTzNCUGJ0SzB1TkVMWXVQZGlHYjdjU0dvOHpXRU5vcW90cXFIVlhjWTFpXzFtSWlmSVh5ZFE?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

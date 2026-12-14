@@ -1408,5 +1408,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T09:01:01+11:00",
+  "text": "**Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack - Invezz**\nGoogle News: AU breaches - 15 Dec 2026, 8:58 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTVmS3BZRG9nUlJvVjZabnRZcUw5V21aWVZpVk05Y0h0RjJMTzRic3lGYXh0ckdDajQ1bEhKSlBCbmZ2TDFUYWdnYm1SMmM4MlJxVE5XWkctOTRWdWhMY1JmZXp0aVZfTzRVMGVjXzg4VW5FMXR1em94VTY4LXBGeUlER2ZhQk94THppVV9OZFhtZnpNWFRtbmhOcENzWHVkTkxZd0hzbzF4M18tekVQaGtuWUMyZw?oc=5>)\n\n**Shopping giant says took $117-M sales hit since hacking - Daily Tribune**\nGoogle News: AU breaches - 15 Dec 2026, 8:47 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1o4bTBydmtaQi1SVkZJeVJUTzZRTUJtcHFIMmdzQVR2NWNQMHlhNHZXYlA4S2U1UC13dXpHQ3NzTVlGY3JDelc2LUpGOWYteTBNRm5xQkg3d3RJUlE0ZU4weTFJRG9rUXJoVUNCOUxtZHQ1TVRnVndxb0xSZDUteng1Z0ltUVI5SEtHYUFqX0pudw?oc=5>)",
+  "items": [
+   {
+    "org": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack - Invezz",
+    "date": "15 Dec 2026, 8:58 AM AEDT",
+    "summary": "Evening digest: Microsoft, Meta report outages, AJ Bell struck with cyberattack Invezz",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTVmS3BZRG9nUlJvVjZabnRZcUw5V21aWVZpVk05Y0h0RjJMTzRic3lGYXh0ckdDajQ1bEhKSlBCbmZ2TDFUYWdnYm1SMmM4MlJxVE5XWkctOTRWdWhMY1JmZXp0aVZfTzRVMGVjXzg4VW5FMXR1em94VTY4LXBGeUlER2ZhQk94THppVV9OZFhtZnpNWFRtbmhOcENzWHVkTkxZd0hzbzF4M18tekVQaGtuWUMyZw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Shopping giant says took $117-M sales hit since hacking - Daily Tribune",
+    "date": "15 Dec 2026, 8:47 AM AEDT",
+    "summary": "Shopping giant says took $117-M sales hit since hacking Daily Tribune",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1o4bTBydmtaQi1SVkZJeVJUTzZRTUJtcHFIMmdzQVR2NWNQMHlhNHZXYlA4S2U1UC13dXpHQ3NzTVlGY3JDelc2LUpGOWYteTBNRm5xQkg3d3RJUlE0ZU4weTFJRG9rUXJoVUNCOUxtZHQ1TVRnVndxb0xSZDUteng1Z0ltUVI5SEtHYUFqX0pudw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

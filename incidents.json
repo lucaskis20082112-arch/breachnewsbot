@@ -484,5 +484,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T12:01:03+11:00",
+  "text": "**Company owned by Australian energy giant Origin hit by cyberattack - Nine.com.au**\nGoogle News: AU breaches - 14 Dec 2026, 11:32 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisgFBVV95cUxNNEZOLXRoczJwNERRNkVKNzZnUF9WVUVUeGRBWk9taEZMX3hUbW9RbnpKeFpkdHh0dGNjSlNFakY1cWVCb1JOSTVoQjZpUGNrdmJTbTVoemdoUjlMaDRRWl9WZk1ZR3NLS3F6dTY4V0RXREk5My00SzZCZkdsQ19Pb1NGa0xyNDFnRG1TNk5oQ1ZSNzlPZzg0dzRxMVJLemozd0hVampUOTRidktVUUhKakNB?oc=5>)",
+  "items": [
+   {
+    "org": "Company owned by Australian energy giant Origin hit by cyberattack - Nine.com.au",
+    "date": "14 Dec 2026, 11:32 AM AEDT",
+    "summary": "Company owned by Australian energy giant Origin hit by cyberattack Nine.com.au",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNEZOLXRoczJwNERRNkVKNzZnUF9WVUVUeGRBWk9taEZMX3hUbW9RbnpKeFpkdHh0dGNjSlNFakY1cWVCb1JOSTVoQjZpUGNrdmJTbTVoemdoUjlMaDRRWl9WZk1ZR3NLS3F6dTY4V0RXREk5My00SzZCZkdsQ19Pb1NGa0xyNDFnRG1TNk5oQ1ZSNzlPZzg0dzRxMVJLemozd0hVampUOTRidktVUUhKakNB?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

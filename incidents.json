@@ -716,5 +716,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T16:01:04+11:00",
+  "text": "**The latest Aussie organisations hacked - Yahoo News Australia**\nGoogle News: AU breaches - 14 Dec 2026, 3:28 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMieEFVX3lxTE1USmNaWXBGTW9FdHpTdDNXcXRTQnlmYTVseUNjYk9QZ19XTmhWdDdhYXhjMEN6bGVjNWMyRTlKdW9idk85S3g0NnZ4MDRvM0hQTTI2b24zbTZZZnJxaUhtS0dpV2ZhcEZRaFpJVlhZOUowUG1ncmRvXw?oc=5>)\n\n**Who hacked Woolworths? A country, criminals, or both? - SMH.com.au**\nGoogle News: AU breaches - 14 Dec 2026, 3:45 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHJnY3AyNXZNZTVQUHJfX3FpcGdJTEpiRDhma0F1ZDJrQnhJWGswamQzZ19TZ3ZKQjFzWWx0S0c2RTdkYzRvcjgzdUM1aGNYZm8wNy12U1Q1NDlQdTIwRDVMcHF2aGhvZjBUSGVHOUZIcXNvb1V2TDVJdEoxRUxjNmhYYWJPOS1KajFLcGRMWUhVTFhMYlpnakpQd0ljYU5YNEtzY3BiZkI2bEVxQjh6WF9n?oc=5>)",
+  "items": [
+   {
+    "org": "The latest Aussie organisations hacked - Yahoo News Australia",
+    "date": "14 Dec 2026, 3:28 PM AEDT",
+    "summary": "The latest Aussie organisations hacked Yahoo News Australia",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1USmNaWXBGTW9FdHpTdDNXcXRTQnlmYTVseUNjYk9QZ19XTmhWdDdhYXhjMEN6bGVjNWMyRTlKdW9idk85S3g0NnZ4MDRvM0hQTTI2b24zbTZZZnJxaUhtS0dpV2ZhcEZRaFpJVlhZOUowUG1ncmRvXw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Who hacked Woolworths? A country, criminals, or both? - SMH.com.au",
+    "date": "14 Dec 2026, 3:45 PM AEDT",
+    "summary": "Who hacked Woolworths? A country, criminals, or both? SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHJnY3AyNXZNZTVQUHJfX3FpcGdJTEpiRDhma0F1ZDJrQnhJWGswamQzZ19TZ3ZKQjFzWWx0S0c2RTdkYzRvcjgzdUM1aGNYZm8wNy12U1Q1NDlQdTIwRDVMcHF2aGhvZjBUSGVHOUZIcXNvb1V2TDVJdEoxRUxjNmhYYWJPOS1KajFLcGRMWUhVTFhMYlpnakpQd0ljYU5YNEtzY3BiZkI2bEVxQjh6WF9n?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

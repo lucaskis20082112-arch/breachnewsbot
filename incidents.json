@@ -1050,5 +1050,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T23:01:10+11:00",
+  "text": "**Bunnings reports another customer data breach in Australia and New Zealand - Crypto Briefing**\nGoogle News: AU breaches - 14 Dec 2026, 10:48 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMifkFVX3lxTE03cnZWWjNXdFlkSGV1dVJDbV9VR3dNWUd3dkFMSzE5R1dCakJRUklHc3duMHUwazZuTW1jaVQ0M2lGdzBOZlMwOEhhM2M0WnFHeFBMemVOLUo4LTV0WkRlTHJfMkVHel9rUEtBZThRb1RkYnRMZDI1cGhlV0RHUQ?oc=5>)\n\n**International Law Enforcement Dismantles Kazu Ransomware Operation - Infosecurity Magazine**\nGoogle News: AU breaches - 14 Dec 2026, 10:35 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUZTSU9XU3llZzdSNkt6LVRqTW1jOExuSTh4cnJrQ3NLRjVCZ0o1M2FEOXk3MEwweVpZR1ZNRnlJc09JLTlINkx4NmwtQTFHSVlkRVFyYjNLZ3JnSmJtUkY5MkdUem1Jc1pKd0RfbW9COG9GdmJJMThBcEF4RHV6VQ?oc=5>)",
+  "items": [
+   {
+    "org": "Bunnings reports another customer data breach in Australia and New Zealand - Crypto Briefing",
+    "date": "14 Dec 2026, 10:48 PM AEDT",
+    "summary": "Bunnings reports another customer data breach in Australia and New Zealand Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03cnZWWjNXdFlkSGV1dVJDbV9VR3dNWUd3dkFMSzE5R1dCakJRUklHc3duMHUwazZuTW1jaVQ0M2lGdzBOZlMwOEhhM2M0WnFHeFBMemVOLUo4LTV0WkRlTHJfMkVHel9rUEtBZThRb1RkYnRMZDI1cGhlV0RHUQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "International Law Enforcement Dismantles Kazu Ransomware Operation - Infosecurity Magazine",
+    "date": "14 Dec 2026, 10:35 PM AEDT",
+    "summary": "International Law Enforcement Dismantles Kazu Ransomware Operation Infosecurity Magazine",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUZTSU9XU3llZzdSNkt6LVRqTW1jOExuSTh4cnJrQ3NLRjVCZ0o1M2FEOXk3MEwweVpZR1ZNRnlJc09JLTlINkx4NmwtQTFHSVlkRVFyYjNLZ3JnSmJtUkY5MkdUem1Jc1pKd0RfbW9COG9GdmJJMThBcEF4RHV6VQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

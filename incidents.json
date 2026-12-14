@@ -752,5 +752,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T17:01:06+11:00",
+  "text": "🔴 **Australian Shares Close Flat; Woolworths Group Flags AU$180 Million Sales Hit From Cyberattacks - Yahoo Finance Australia**\nGoogle News: AU breaches - 14 Dec 2026, 4:40 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0JqTjl4QkVMZnhqLVVMZ2JESjRLVXRfMFlrYWNoRDU5ZkF4NFJxMTMwekRJSTVaT2VZbHE3OC02V0dNWHFyYlpfRkdxQll5Vy1wbXpabHJIZHQwSzU5ZzltUUxZaWFrNDByLVl6c1lFRVA2dDhHVElnTDExSE91M0tRUDR2dmltTGJvQ19GUU14QQ?oc=5>)\n\n**Cyber attack strikes blow to crucial Tassie legal service - The Mercury**\nGoogle News: AU breaches - 14 Dec 2026, 4:48 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikgJBVV95cUxPc2V0VFdRMlptdEdZNWs1WlV2RFFwQ283XzBhOVZSWVVVTm5NTFZZZUFXRWtxU1kzSGNQTlNPUlNkTWE4dnB0bGk4TTRRSjBndnFRRzR5OTl4UTJtX3ZkRlB2a1AwQTZWSk9lcnFoalNvVE1vckotc2hjREZYMkI0bUtoM2ZNYUQ0RlM2dl9PNFVSTTdoZGNIcFdNMlo5bUFzNlhZNmZXcDJXRHRyVkJhOUlaYlVZN2VjQ2xxdzBYNGExWXFCRjJGZjJDVHMyNU0zdE5EU29jdTZuQ3NDRndiY280cnNDb1NfUmhKYlpleUtoTjJDOUNCck1QX3Z1amozQjZZdHNnYjNzOHZOVUNycS1R?oc=5>)",
+  "items": [
+   {
+    "org": "Australian Shares Close Flat; Woolworths Group Flags AU$180 Million Sales Hit From Cyberattacks - Yahoo Finance Australia",
+    "date": "14 Dec 2026, 4:40 PM AEDT",
+    "summary": "Australian Shares Close Flat; Woolworths Group Flags AU$180 Million Sales Hit From Cyberattacks Yahoo Finance Australia",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0JqTjl4QkVMZnhqLVVMZ2JESjRLVXRfMFlrYWNoRDU5ZkF4NFJxMTMwekRJSTVaT2VZbHE3OC02V0dNWHFyYlpfRkdxQll5Vy1wbXpabHJIZHQwSzU5ZzltUUxZaWFrNDByLVl6c1lFRVA2dDhHVElnTDExSE91M0tRUDR2dmltTGJvQ19GUU14QQ?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Cyber attack strikes blow to crucial Tassie legal service - The Mercury",
+    "date": "14 Dec 2026, 4:48 PM AEDT",
+    "summary": "Cyber attack strikes blow to crucial Tassie legal service The Mercury",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPc2V0VFdRMlptdEdZNWs1WlV2RFFwQ283XzBhOVZSWVVVTm5NTFZZZUFXRWtxU1kzSGNQTlNPUlNkTWE4dnB0bGk4TTRRSjBndnFRRzR5OTl4UTJtX3ZkRlB2a1AwQTZWSk9lcnFoalNvVE1vckotc2hjREZYMkI0bUtoM2ZNYUQ0RlM2dl9PNFVSTTdoZGNIcFdNMlo5bUFzNlhZNmZXcDJXRHRyVkJhOUlaYlVZN2VjQ2xxdzBYNGExWXFCRjJGZjJDVHMyNU0zdE5EU29jdTZuQ3NDRndiY280cnNDb1NfUmhKYlpleUtoTjJDOUNCck1QX3Z1amozQjZZdHNnYjNzOHZOVUNycS1R?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

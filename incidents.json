@@ -1014,5 +1014,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T22:01:07+11:00",
+  "text": "**Woolworths cyber attack forces Tasmanian farms to store produce - Dosya Haber**\nGoogle News: AU breaches - 14 Dec 2026, 9:50 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkJUXzRNa3pFUzIxdEwwR3RJOGlYQ3FxR3JmQU1jaHk5QVBjQ2hmSmt1dUg2MWNrNDdQRmNLcWwzUW13dnhvWXZWaUpjZjBfNWtIWmdlWjRSMF9mb2h3RzNmR3doWWxxMFFRMFVPdXBmdVlWX2VPRUZ5RTJoVGRVcGtQVFNNMnlFWjFaWTBDQ2ZleHBidDh1dzZyVGlBb3BvSTJVRGNTeWlPZw?oc=5>)\n\n**New Look halts online orders after cyber incident before Christmas - Business Matters**\nGoogle News: AU cyber incident - 14 Dec 2026, 9:33 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMid0FVX3lxTE03VTlxZ2E4ZTBfVzNzVDNkMzVua19Va0QwZUJoaDZZYk1xQ21mUkZhazVLVGVmRVFOdlp3M3B6eW1tLU90UzJmc0tfWWNUM3ZYbTB2czdVREQxdTBFODRFVzRhd09IdUFjZzZQTnFZUHZCbjdPM2ZZ?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths cyber attack forces Tasmanian farms to store produce - Dosya Haber",
+    "date": "14 Dec 2026, 9:50 PM AEDT",
+    "summary": "Woolworths cyber attack forces Tasmanian farms to store produce Dosya Haber",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkJUXzRNa3pFUzIxdEwwR3RJOGlYQ3FxR3JmQU1jaHk5QVBjQ2hmSmt1dUg2MWNrNDdQRmNLcWwzUW13dnhvWXZWaUpjZjBfNWtIWmdlWjRSMF9mb2h3RzNmR3doWWxxMFFRMFVPdXBmdVlWX2VPRUZ5RTJoVGRVcGtQVFNNMnlFWjFaWTBDQ2ZleHBidDh1dzZyVGlBb3BvSTJVRGNTeWlPZw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "New Look halts online orders after cyber incident before Christmas - Business Matters",
+    "date": "14 Dec 2026, 9:33 PM AEDT",
+    "summary": "New Look halts online orders after cyber incident before Christmas Business Matters",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03VTlxZ2E4ZTBfVzNzVDNkMzVua19Va0QwZUJoaDZZYk1xQ21mUkZhazVLVGVmRVFOdlp3M3B6eW1tLU90UzJmc0tfWWNUM3ZYbTB2czdVREQxdTBFODRFVzRhd09IdUFjZzZQTnFZUHZCbjdPM2ZZ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

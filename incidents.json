@@ -1430,5 +1430,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T09:30:52+11:00",
+  "text": "**What hackers will do with your data after Australia’s wave of cyber attacks - SmartCompany**\nGoogle News: AU breaches - 15 Dec 2026, 8:59 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSU5KVjM1TXZ0dFNmbWVMeThSdWEwTE5ndWhZUThCTTZLbE11aE5HTkdhaUM2Smh1bGRsTVdkaFpCYWJWeDYwc29tOWJTUFhOaXRXX3MybzE0VkJubFBoRW1lR2c1cGhvQnB2RDRTa1AwaDFiSVlmMGRfc1RPVkp4TEtTZXVQUTZaRXdwVk1ENTNYemkweURxLURVQWxyYU45QkJEMnhuVmtnWl9nNUpXOVlLT2lSUEE0cEhB?oc=5>)\n\n**AI safety becomes big business as ethical hackers race to outpace cyber threats - Ticker News**\nGoogle News: AU breaches - 15 Dec 2026, 9:27 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE0tbzdWRmRBV2Y4NXBaa3lvQUdoR3JVbHpjSjdibGJOUGF3MWNpLUhRYllnRnBFVEZwYUc1VWZkd3VOYmdBOHVud2xvcUxUSk43NEdNNENYaC16YmNwRVVEcGpTS3I2Zk5pb09Tb0tNdkV5b0k1cHZST3lQYnZfWU1RNkllQ09xS2l1UDA1cjRsQm5vX3V6N0NEQWhoS3N3emVLaQ?oc=5>)",
+  "items": [
+   {
+    "org": "What hackers will do with your data after Australia’s wave of cyber attacks - SmartCompany",
+    "date": "15 Dec 2026, 8:59 AM AEDT",
+    "summary": "What hackers will do with your data after Australia’s wave of cyber attacks SmartCompany",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSU5KVjM1TXZ0dFNmbWVMeThSdWEwTE5ndWhZUThCTTZLbE11aE5HTkdhaUM2Smh1bGRsTVdkaFpCYWJWeDYwc29tOWJTUFhOaXRXX3MybzE0VkJubFBoRW1lR2c1cGhvQnB2RDRTa1AwaDFiSVlmMGRfc1RPVkp4TEtTZXVQUTZaRXdwVk1ENTNYemkweURxLURVQWxyYU45QkJEMnhuVmtnWl9nNUpXOVlLT2lSUEE0cEhB?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "AI safety becomes big business as ethical hackers race to outpace cyber threats - Ticker News",
+    "date": "15 Dec 2026, 9:27 AM AEDT",
+    "summary": "AI safety becomes big business as ethical hackers race to outpace cyber threats Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE0tbzdWRmRBV2Y4NXBaa3lvQUdoR3JVbHpjSjdibGJOUGF3MWNpLUhRYllnRnBFVEZwYUc1VWZkd3VOYmdBOHVud2xvcUxUSk43NEdNNENYaC16YmNwRVVEcGpTS3I2Zk5pb09Tb0tNdkV5b0k1cHZST3lQYnZfWU1RNkllQ09xS2l1UDA1cjRsQm5vX3V6N0NEQWhoS3N3emVLaQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -1452,5 +1452,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T10:01:07+11:00",
+  "text": "**Complete list: Who’s been hacked and what was stolen - The West Australian**\nGoogle News: AU breaches - 15 Dec 2026, 9:49 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFMzZEdZdFRPeXRhWkl6ZU0xY0JUUlBDYmdoQjcweXltM3pUckFxcmlDamd6cUVJdHh4RDVleUVnMkctQkFrMWVyRldrUTU4a1VDNGpLN2E0Q3BobVVEVnhSMXNLZ0F6dlhyRDVIdWprdEVJVTVIRkZzMEdQX2R4MXd3ajhYcl9hZVE0Tk45VmtqdkRHWnJwQ2ROdDBCZldHYlVMUFl1dG9xZTRSak9rQy1xWDNxdXNjREc2dWMteWRRRmRIX0Rya3l5ZV9YR3VDdTE2NWl3?oc=5>)\n\n🔴 **Sensitive health information accessed in another Australian data breach - Daily Mail**\nGoogle News: AU breaches - 15 Dec 2026, 9:42 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkRpa2JnT01HV2RxQXJKcWxEc1ZfaUFNa1U3SXVMaGV3a1o1N2RTMWxXNXNZTE5PdERQT3pBUm81VU50SWpYdUdhWlgwV1BZTFFVcDJ4VER5YUxrZVJUX2xQbDJWU0dGT01icWlUdUJKN2RYSmI4LTNUMU1xVVlHQnFUNjBSbkxfQ3AwQg?oc=5>)\n\n🔴 **Australia Post data listed for US$15,000 after customer breach - JournalArta**\nGoogle News: AU breaches - 15 Dec 2026, 9:52 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWhpNGc1MjR4cTRxRlRFcWRxSzU1c2kxbUo4Q0duZmt1U0dlcFZLOE9OaUI4d3hXYWpzZEdJOTAyZ0Ftc0JrQjN0SjVfblFGTG12ZHEtOE54WjllV2pyUFN6S1FDN2VSUU1HMXo3RnlKR1BsRTFDT19GeGhDa3U2ekcyeVFWVVJGUVY4a3gtcWZPZVZEeTdoSHN3c0JlMWtm?oc=5>)",
+  "items": [
+   {
+    "org": "Complete list: Who’s been hacked and what was stolen - The West Australian",
+    "date": "15 Dec 2026, 9:49 AM AEDT",
+    "summary": "Complete list: Who’s been hacked and what was stolen The West Australian",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFMzZEdZdFRPeXRhWkl6ZU0xY0JUUlBDYmdoQjcweXltM3pUckFxcmlDamd6cUVJdHh4RDVleUVnMkctQkFrMWVyRldrUTU4a1VDNGpLN2E0Q3BobVVEVnhSMXNLZ0F6dlhyRDVIdWprdEVJVTVIRkZzMEdQX2R4MXd3ajhYcl9hZVE0Tk45VmtqdkRHWnJwQ2ROdDBCZldHYlVMUFl1dG9xZTRSak9rQy1xWDNxdXNjREc2dWMteWRRRmRIX0Rya3l5ZV9YR3VDdTE2NWl3?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Sensitive health information accessed in another Australian data breach - Daily Mail",
+    "date": "15 Dec 2026, 9:42 AM AEDT",
+    "summary": "Sensitive health information accessed in another Australian data breach Daily Mail",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkRpa2JnT01HV2RxQXJKcWxEc1ZfaUFNa1U3SXVMaGV3a1o1N2RTMWxXNXNZTE5PdERQT3pBUm81VU50SWpYdUdhWlgwV1BZTFFVcDJ4VER5YUxrZVJUX2xQbDJWU0dGT01icWlUdUJKN2RYSmI4LTNUMU1xVVlHQnFUNjBSbkxfQ3AwQg?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Australia Post data listed for US$15,000 after customer breach - JournalArta",
+    "date": "15 Dec 2026, 9:52 AM AEDT",
+    "summary": "Australia Post data listed for US$15,000 after customer breach JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWhpNGc1MjR4cTRxRlRFcWRxSzU1c2kxbUo4Q0duZmt1U0dlcFZLOE9OaUI4d3hXYWpzZEdJOTAyZ0Ftc0JrQjN0SjVfblFGTG12ZHEtOE54WjllV2pyUFN6S1FDN2VSUU1HMXo3RnlKR1BsRTFDT19GeGhDa3U2ekcyeVFWVVJGUVY4a3gtcWZPZVZEeTdoSHN3c0JlMWtm?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

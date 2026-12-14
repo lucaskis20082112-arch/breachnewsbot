@@ -1232,5 +1232,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T04:01:07+11:00",
+  "text": "**Hackers have your data - this is what happens next - https://aapnews.aap.com.au/**\nGoogle News: AU breaches - 15 Dec 2026, 3:30 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMihwFBVV95cUxOREY2NmdUX2xUa00xSUdQZGNaNFpIUms0SWlTYV9jSS14QjFfcTFxbjZsRi1yVmJhb3JVOFBEWlp5QkxnR2thc1RwdVRVNUFHVm55ZzgyUVlITDhSYmt1UUItZW9JZ2lTbXIwNmJNd2xJS0hEdkQ0SThrU1BqREVCSnJDbzhpc1E?oc=5>)",
+  "items": [
+   {
+    "org": "Hackers have your data - this is what happens next - https://aapnews.aap.com.au/",
+    "date": "15 Dec 2026, 3:30 AM AEDT",
+    "summary": "Hackers have your data - this is what happens next https://aapnews.aap.com.au/",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOREY2NmdUX2xUa00xSUdQZGNaNFpIUms0SWlTYV9jSS14QjFfcTFxbjZsRi1yVmJhb3JVOFBEWlp5QkxnR2thc1RwdVRVNUFHVm55ZzgyUVlITDhSYmt1UUItZW9JZ2lTbXIwNmJNd2xJS0hEdkQ0SThrU1BqREVCSnJDbzhpc1E?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

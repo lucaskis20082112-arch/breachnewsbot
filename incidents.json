@@ -1386,5 +1386,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T08:30:56+11:00",
+  "text": "🔴 **Why financial institutions are facing a surge in cyberattacks - Latest news from Azerbaijan**\nGoogle News: AU breaches - 15 Dec 2026, 8:00 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1pfdk5hcTFkMzhpRmk2UktKaDdpaGFSWXJkdlJrb3dacjFnU1J2Vkl4akpwNDFnUjBnb3ZOZTZ4R0RmQk9QSG9YdjJvLV9MTUFkQzVjenNheU84a0FnanhadWhrMmFNS2sxcm54dlVsVTJIUWFLU042c2VSZUdUYW80QUx4Mng1bFE?oc=5>)\n\n🔴 **Cyberattacks Disrupt Financial Firms as AI Risks Grow - Demokratis.co.id**\nGoogle News: AU cyber incident - 15 Dec 2026, 8:07 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMia0FVX3lxTE1KWFRLWWNSdkU2aEJZM1NfazZYNFhKYnA4REFIT1ZqZkJFSXEzTkVqeXA0RUhhbVItSEY1MXMxUHhreFpsa3cyalFrZzBiRDBGaHo4bWtlMGVsSVNmeWhIRU1IWU9xcHgxMFNF?oc=5>)",
+  "items": [
+   {
+    "org": "Why financial institutions are facing a surge in cyberattacks - Latest news from Azerbaijan",
+    "date": "15 Dec 2026, 8:00 AM AEDT",
+    "summary": "Why financial institutions are facing a surge in cyberattacks Latest news from Azerbaijan",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1pfdk5hcTFkMzhpRmk2UktKaDdpaGFSWXJkdlJrb3dacjFnU1J2Vkl4akpwNDFnUjBnb3ZOZTZ4R0RmQk9QSG9YdjJvLV9MTUFkQzVjenNheU84a0FnanhadWhrMmFNS2sxcm54dlVsVTJIUWFLU042c2VSZUdUYW80QUx4Mng1bFE?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Cyberattacks Disrupt Financial Firms as AI Risks Grow - Demokratis.co.id",
+    "date": "15 Dec 2026, 8:07 AM AEDT",
+    "summary": "Cyberattacks Disrupt Financial Firms as AI Risks Grow Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KWFRLWWNSdkU2aEJZM1NfazZYNFhKYnA4REFIT1ZqZkJFSXEzTkVqeXA0RUhhbVItSEY1MXMxUHhreFpsa3cyalFrZzBiRDBGaHo4bWtlMGVsSVNmeWhIRU1IWU9xcHgxMFNF?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

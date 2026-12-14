@@ -642,5 +642,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-14T14:30:55+11:00",
+  "text": "**Australia's Wesfarmers flags further customer data breach at Bunnings - Reuters**\nGoogle News: AU breaches - 14 Dec 2026, 2:15 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNraWRoNHdKUGpXNE11XzY0RVJudnN3RnFpWVFBNjdYZHVjRnI4N1FjblBCczZrWHhGTWF4VkZpT2YwUjBKUGJkY2dnZHZ2T2d4UzFpXzZNUHNHY3Z5SU5YRXNaeEpBaHhDQnBhY2hPNzd3VDhhYVU3M0FnQ0xHM1NQSEdlY19JVjNnRzh1NnR5SXo4akFKelN5aURPS3BZekFoUW1JSUdUb0dTankzeFVpSV9KajRnNWc?oc=5>)\n\n**'Run' on cash after crippling Woolworths cyberattack: Armaguard - Daily Mail**\nGoogle News: AU breaches - 14 Dec 2026, 1:58 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXUweThJMEpKYjl0ZUhaZkI4c3ZpVC1neFRIb2tTQW51aHBpakNIUnRIUzJ0UWZ3cGk1VzkySHI0LUdUeE9ZLVB4TXJOelQ0N3NtUjJzNnpfV2dXSFh4UjVzNlNaTGJoeTQ2amFpX2dua196a0F4czhiSnMyQ2JFMjdOSDdCTHp4amxIMVFhc1JUcUpZcDRnbzZpenpuME5aZXNpSUJmTEhFYkg5ZUlqeFFjdUY3UVFSMXZzSC1yQQ?oc=5>)\n\n**Bunnings confirms further data breach affecting Kiwi customers - 1News**\nGoogle News: AU cyber incident - 14 Dec 2026, 2:09 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinwFBVV95cUxOTU1Uc1Z1ZzRMcnZZV0twOV94ZlNzVzFjVFR1cmR2ZFBKeHBHeUR4Z3Z0Vm96bHJSdVk2YlVUNm51R3htbTA1Zzh3UmxRdWFpVk9DMVJQN3JEd1k3TUJjZEcxdkVDZFo0UXg4Q3h3cG5nbml3RU9GSlVzM3BKSmY1aHQ4Rmk5V2xmcVZrT1U1UnNKdThZMy0xbUdzbV9MT3c?oc=5>)",
+  "items": [
+   {
+    "org": "Australia's Wesfarmers flags further customer data breach at Bunnings - Reuters",
+    "date": "14 Dec 2026, 2:15 PM AEDT",
+    "summary": "Australia's Wesfarmers flags further customer data breach at Bunnings Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNraWRoNHdKUGpXNE11XzY0RVJudnN3RnFpWVFBNjdYZHVjRnI4N1FjblBCczZrWHhGTWF4VkZpT2YwUjBKUGJkY2dnZHZ2T2d4UzFpXzZNUHNHY3Z5SU5YRXNaeEpBaHhDQnBhY2hPNzd3VDhhYVU3M0FnQ0xHM1NQSEdlY19JVjNnRzh1NnR5SXo4akFKelN5aURPS3BZekFoUW1JSUdUb0dTankzeFVpSV9KajRnNWc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "'Run' on cash after crippling Woolworths cyberattack: Armaguard - Daily Mail",
+    "date": "14 Dec 2026, 1:58 PM AEDT",
+    "summary": "'Run' on cash after crippling Woolworths cyberattack: Armaguard Daily Mail",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXUweThJMEpKYjl0ZUhaZkI4c3ZpVC1neFRIb2tTQW51aHBpakNIUnRIUzJ0UWZ3cGk1VzkySHI0LUdUeE9ZLVB4TXJOelQ0N3NtUjJzNnpfV2dXSFh4UjVzNlNaTGJoeTQ2amFpX2dua196a0F4czhiSnMyQ2JFMjdOSDdCTHp4amxIMVFhc1JUcUpZcDRnbzZpenpuME5aZXNpSUJmTEhFYkg5ZUlqeFFjdUY3UVFSMXZzSC1yQQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Bunnings confirms further data breach affecting Kiwi customers - 1News",
+    "date": "14 Dec 2026, 2:09 PM AEDT",
+    "summary": "Bunnings confirms further data breach affecting Kiwi customers 1News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTU1Uc1Z1ZzRMcnZZV0twOV94ZlNzVzFjVFR1cmR2ZFBKeHBHeUR4Z3Z0Vm96bHJSdVk2YlVUNm51R3htbTA1Zzh3UmxRdWFpVk9DMVJQN3JEd1k3TUJjZEcxdkVDZFo0UXg4Q3h3cG5nbml3RU9GSlVzM3BKSmY1aHQ4Rmk5V2xmcVZrT1U1UnNKdThZMy0xbUdzbV9MT3c?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

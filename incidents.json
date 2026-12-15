@@ -1836,5 +1836,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T19:30:52+11:00",
+  "text": "🔴 **Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 15 Dec 2026, 6:59 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3N1Zy1zNTlQaUdQX2tOLTloME55X0ZoOV9BLUFBaklMYVNtdE9QWDZrZVVvY1hrWXlqaGFjanB4TjNUR1FxNm9kcVNhZ3ppSWcyMUtJVk9WaUVSaF9qaGtLc2J4YzVzTGdLaUhrWFd5ZFRwMk44ZEtfR0loMWxDTnVucGRqYVFtU1Q3SWVMWFhrS3RNM0c4OXB6NVZNMklla1hkMFVXTzdOcmJBNU9SZg?oc=5>)\n\n**State's justice system targeted in latest cyberattacks - Yahoo News Australia**\nGoogle News: AU breaches - 15 Dec 2026, 6:59 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDViV3cyc1BIak81c2tVVHdMZno0eHlGbGQtaURCemt1SjA4TTBLc0pnOEduZ0hkUy1tQ1VMZTVSdUVHRUNuYXZFZGFranBvYklhbXRyTW9XRk9xdXVzdHZkeVdzdm5yY3N1N2lZRzhaNlVHTG9mQVNXSW1qUE9GM0IzNWM?oc=5>)",
+  "items": [
+   {
+    "org": "Legal Aid NSW, NSW Police website latest victims of cyber attacks - ABC News & Headlines – Australian Broadcasting Corporation",
+    "date": "15 Dec 2026, 6:59 PM AEDT",
+    "summary": "Legal Aid NSW, NSW Police website latest victims of cyber attacks ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3N1Zy1zNTlQaUdQX2tOLTloME55X0ZoOV9BLUFBaklMYVNtdE9QWDZrZVVvY1hrWXlqaGFjanB4TjNUR1FxNm9kcVNhZ3ppSWcyMUtJVk9WaUVSaF9qaGtLc2J4YzVzTGdLaUhrWFd5ZFRwMk44ZEtfR0loMWxDTnVucGRqYVFtU1Q3SWVMWFhrS3RNM0c4OXB6NVZNMklla1hkMFVXTzdOcmJBNU9SZg?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "State's justice system targeted in latest cyberattacks - Yahoo News Australia",
+    "date": "15 Dec 2026, 6:59 PM AEDT",
+    "summary": "State's justice system targeted in latest cyberattacks Yahoo News Australia",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDViV3cyc1BIak81c2tVVHdMZno0eHlGbGQtaURCemt1SjA4TTBLc0pnOEduZ0hkUy1tQ1VMZTVSdUVHRUNuYXZFZGFranBvYklhbXRyTW9XRk9xdXVzdHZkeVdzdm5yY3N1N2lZRzhaNlVHTG9mQVNXSW1qUE9GM0IzNWM?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

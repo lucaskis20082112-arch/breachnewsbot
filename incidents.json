@@ -2036,5 +2036,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T23:30:54+11:00",
+  "text": "🔴 **Woolworths reports $180 million sales loss as cyberattacks keep online shopping offline - Howl.Link**\nGoogle News: AU breaches - 15 Dec 2026, 11:26 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZY2t0Mmo2VF9Ydm9rZkE2Yy00WkJTVlo0bTBKVEJZYmNLZGU3ZVVZZGMxYTFyWDVKUC13?oc=5>)\n\n**MetLife reveals data breach as cyber hacks surge - The Star**\nGoogle News: AU breaches - 15 Dec 2026, 11:05 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVVNZk5JbkhsQlQ0OThyTjRaOFdqZndlcmp2cVkzZ1VuUXBra0U4aFRZNTFxMTBTN1k1eldhN0otYUhhNW56TnFUZ0NNU0FHUGdpWXFkU1dqZTlxZTJxUlpEWmRJR0h4dlgzdUFoNy1uMm9NMVpzYTJkWk1OZkxUbndIcHhIVHd1X29ud3UyRFo1alpMUjdWSzRGb25yYTVnUHRF?oc=5>)\n\n🔴 **Australian grocery chain hit by cyberattack, incurs losses of $116 million - Inshorts**\nGoogle News: AU breaches - 15 Dec 2026, 10:58 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb0oxT002X0Fvd2hCa3JEU19pYUdQVGtPak5hT2dLcTdDUG01LTgxYjJvS05HRXNKcm5HYjUtTmV0NzN6Y1Njcllvd0N3TnJreWVUSk9sSmZpRDBqdUZuR1NVeVZHR1gxcURuYW5yWnIxejN6ZnZEUWdMWGc3NDEydGU5SHROSHVhajZJaWpraE9JLWdGZkdzUzF2R1F2d0FRUEJsUTdLaEM0b21wTjg0bWJZcVZnYzUw?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths reports $180 million sales loss as cyberattacks keep online shopping offline - Howl.Link",
+    "date": "15 Dec 2026, 11:26 PM AEDT",
+    "summary": "Woolworths reports $180 million sales loss as cyberattacks keep online shopping offline Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZY2t0Mmo2VF9Ydm9rZkE2Yy00WkJTVlo0bTBKVEJZYmNLZGU3ZVVZZGMxYTFyWDVKUC13?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "MetLife reveals data breach as cyber hacks surge - The Star",
+    "date": "15 Dec 2026, 11:05 PM AEDT",
+    "summary": "MetLife reveals data breach as cyber hacks surge The Star",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVVNZk5JbkhsQlQ0OThyTjRaOFdqZndlcmp2cVkzZ1VuUXBra0U4aFRZNTFxMTBTN1k1eldhN0otYUhhNW56TnFUZ0NNU0FHUGdpWXFkU1dqZTlxZTJxUlpEWmRJR0h4dlgzdUFoNy1uMm9NMVpzYTJkWk1OZkxUbndIcHhIVHd1X29ud3UyRFo1alpMUjdWSzRGb25yYTVnUHRF?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australian grocery chain hit by cyberattack, incurs losses of $116 million - Inshorts",
+    "date": "15 Dec 2026, 10:58 PM AEDT",
+    "summary": "Australian grocery chain hit by cyberattack, incurs losses of $116 million Inshorts",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb0oxT002X0Fvd2hCa3JEU19pYUdQVGtPak5hT2dLcTdDUG01LTgxYjJvS05HRXNKcm5HYjUtTmV0NzN6Y1Njcllvd0N3TnJreWVUSk9sSmZpRDBqdUZuR1NVeVZHR1gxcURuYW5yWnIxejN6ZnZEUWdMWGc3NDEydGU5SHROSHVhajZJaWpraE9JLWdGZkdzUzF2R1F2d0FRUEJsUTdLaEM0b21wTjg0bWJZcVZnYzUw?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

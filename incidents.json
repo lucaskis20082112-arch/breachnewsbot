@@ -2014,5 +2014,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T23:01:05+11:00",
+  "text": "**News - Preparing for a future without ransomware payments - teiss**\nGoogle News: AU breaches - 15 Dec 2026, 10:49 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkpzNHMyaDdUaHNoaFd1TldWd0ZyRjFjQ2dCZXE4UkVkby0zdDhiZnNLM19rOHhIS2FjSTNVeGd3NWtSd1prSmNxRmV1RHZCNzlWZG1RcWxGZHVHYTlNUkdJZzA1c0lJRXR4OTNScHZONzFOTmM1S3JidEczZWdDUGxWcUVPbURPMFE0NEln?oc=5>)\n\n**Barnes and Noble Discloses Customer Data Breach Through Yotpo - Demokratis.co.id**\nGoogle News: AU cyber incident - 15 Dec 2026, 10:57 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiakFVX3lxTE5lSDI4c19IRms4NV82dVIyZm5HZHlueWo5bVgyMTZLV1NSODYtMmZFVkdkajU4c0EyMnVBTWRkV21lSjhRQWxHVGZXMXhaVjFLUWw1UlBTQ3FZemMwUVljS3k0U1M0V2huR2c?oc=5>)",
+  "items": [
+   {
+    "org": "News - Preparing for a future without ransomware payments - teiss",
+    "date": "15 Dec 2026, 10:49 PM AEDT",
+    "summary": "News - Preparing for a future without ransomware payments teiss",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkpzNHMyaDdUaHNoaFd1TldWd0ZyRjFjQ2dCZXE4UkVkby0zdDhiZnNLM19rOHhIS2FjSTNVeGd3NWtSd1prSmNxRmV1RHZCNzlWZG1RcWxGZHVHYTlNUkdJZzA1c0lJRXR4OTNScHZONzFOTmM1S3JidEczZWdDUGxWcUVPbURPMFE0NEln?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Barnes and Noble Discloses Customer Data Breach Through Yotpo - Demokratis.co.id",
+    "date": "15 Dec 2026, 10:57 PM AEDT",
+    "summary": "Barnes and Noble Discloses Customer Data Breach Through Yotpo Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lSDI4c19IRms4NV82dVIyZm5HZHlueWo5bVgyMTZLV1NSODYtMmZFVkdkajU4c0EyMnVBTWRkV21lSjhRQWxHVGZXMXhaVjFLUWw1UlBTQ3FZemMwUVljS3k0U1M0V2huR2c?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

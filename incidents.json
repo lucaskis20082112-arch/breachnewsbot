@@ -2266,5 +2266,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T07:01:02+11:00",
+  "text": "🔴 **Who is behind the Woolworths cyber attack? Government points to criminal gangs, but no one is named - Nacionale**\nGoogle News: AU breaches - 16 Dec 2026, 6:52 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFpkbVVjVm9PblhfRlVLU3Blc3h2TDhEcklzVFdrMW0zM0EzYXJQYndENmtmRTlLV1N1V2V1eG53R0JiWGtpMjhVSFRBLXJ4LWRBbms5blIzd19vY2F1VE1DdU1zOU1qaklvNDNxSXBBTFVHVzFhdno1cTRueFdGYTVoNFBfenNmZmRHaFRpSEFfdkFZLXpqd3VpZEh5RmFkTC00cWZrSkdwQzlmVENFaktOWHhJX3NLRHJCVEtB?oc=5>)\n\n**Sainsbury’s cyber attack exposes customer details - Ticker News**\nGoogle News: AU breaches - 16 Dec 2026, 6:39 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVlpWG96UGxqUVF1SUlzQ3JaQTRfMnpzNExJYzJwa2pPMXNVTU9idlhNTVhyZnB1VDNxOXh6RHp1SHBoMzdRaXJCVXZaVGl2V0o4Ny1yTm5VRWZ0NGtNdXlwdDFnMEhybUxROHpfN1lER0ZLQnE3NklUWjNCLXFLdlRicw?oc=5>)\n\n**MetLife confirms data breach as cyberattacks on US life insurers increase - Beinsure**\nGoogle News: AU breaches - 16 Dec 2026, 6:42 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGUtMk1jZ3BFV1h3Z2p5YV9rcWtzMk1lQ3lMSjFqRFZEZFhySnRudGhXS3NabE9LbUZ5VHlYQ1VEeVFXRzJZS0xMOFpnMVNUQmVOODVQeHB6a0dLNmpod21aYVBMUWRaX0MzLTR1UDltN2I2VFV1bDJIc0dDanNWMTh5YkZxRU5EOEtGeHFUWmE3SEQ5OHdsUXFBSUw1NUlkRXc?oc=5>)",
+  "items": [
+   {
+    "org": "Who is behind the Woolworths cyber attack? Government points to criminal gangs, but no one is named - Nacionale",
+    "date": "16 Dec 2026, 6:52 AM AEDT",
+    "summary": "Who is behind the Woolworths cyber attack? Government points to criminal gangs, but no one is named Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFpkbVVjVm9PblhfRlVLU3Blc3h2TDhEcklzVFdrMW0zM0EzYXJQYndENmtmRTlLV1N1V2V1eG53R0JiWGtpMjhVSFRBLXJ4LWRBbms5blIzd19vY2F1VE1DdU1zOU1qaklvNDNxSXBBTFVHVzFhdno1cTRueFdGYTVoNFBfenNmZmRHaFRpSEFfdkFZLXpqd3VpZEh5RmFkTC00cWZrSkdwQzlmVENFaktOWHhJX3NLRHJCVEtB?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Sainsbury’s cyber attack exposes customer details - Ticker News",
+    "date": "16 Dec 2026, 6:39 AM AEDT",
+    "summary": "Sainsbury’s cyber attack exposes customer details Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVlpWG96UGxqUVF1SUlzQ3JaQTRfMnpzNExJYzJwa2pPMXNVTU9idlhNTVhyZnB1VDNxOXh6RHp1SHBoMzdRaXJCVXZaVGl2V0o4Ny1yTm5VRWZ0NGtNdXlwdDFnMEhybUxROHpfN1lER0ZLQnE3NklUWjNCLXFLdlRicw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "MetLife confirms data breach as cyberattacks on US life insurers increase - Beinsure",
+    "date": "16 Dec 2026, 6:42 AM AEDT",
+    "summary": "MetLife confirms data breach as cyberattacks on US life insurers increase Beinsure",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGUtMk1jZ3BFV1h3Z2p5YV9rcWtzMk1lQ3lMSjFqRFZEZFhySnRudGhXS3NabE9LbUZ5VHlYQ1VEeVFXRzJZS0xMOFpnMVNUQmVOODVQeHB6a0dLNmpod21aYVBMUWRaX0MzLTR1UDltN2I2VFV1bDJIc0dDanNWMTh5YkZxRU5EOEtGeHFUWmE3SEQ5OHdsUXFBSUw1NUlkRXc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

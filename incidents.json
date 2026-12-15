@@ -1606,5 +1606,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T15:01:04+11:00",
+  "text": "**Black Dog Institute data breach reaches other major charities through - The Aussie Corporate**\nGoogle News: AU breaches - 15 Dec 2026, 2:29 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGt5bm5UcG8zN1dBSHdMeTB2VG9CeDNRa2pTeDFQQ0hYR0cxWnhQRjVvbWtPSTJ3MEc4YmY0NHlBVlFJUnYxRkdDeHFkUThhUkxRTUtEcUFFamJ0OXI5bHhIM2tVNEZjNDNRLU14TzRkYzd1Y1ZsVjVaYmEzeUw5N0E0NGhhOHYz?oc=5>)\n\n🔴 **Australia cyberassault escalates with hack on power giant Origin Energy, fertility clinic data leak - The Straits Times**\nGoogle News: AU breaches - 15 Dec 2026, 2:42 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamV4MVJ5TjlIbHdlSXExcnpjeWlaT3MzVDgyLURNYk9QckFkd05OeFhBbEJGZFRrUmdoOWFmaXR6V2JUN0lPRFVSdEl6cmVSWFZjY1RhX0xmWXN4WFJoU1NuOE1mNGFCdlV6WHRmdVBlS0JRSmg0UTRUaDlLNEtfV1ZQOE9Hc3NnS1RhcEo2M3BHNWh4Z2ZHUFAtYXR0bzJhRTlDY2hzb0ZRU1RPTThPRTNEWTZTWmJ5WVlLbUZiNzlVRnNIZW1hUmJZcEF3RHVpQjl6djlaUHI5bGlB?oc=5>)",
+  "items": [
+   {
+    "org": "Black Dog Institute data breach reaches other major charities through - The Aussie Corporate",
+    "date": "15 Dec 2026, 2:29 PM AEDT",
+    "summary": "Black Dog Institute data breach reaches other major charities through The Aussie Corporate",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGt5bm5UcG8zN1dBSHdMeTB2VG9CeDNRa2pTeDFQQ0hYR0cxWnhQRjVvbWtPSTJ3MEc4YmY0NHlBVlFJUnYxRkdDeHFkUThhUkxRTUtEcUFFamJ0OXI5bHhIM2tVNEZjNDNRLU14TzRkYzd1Y1ZsVjVaYmEzeUw5N0E0NGhhOHYz?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia cyberassault escalates with hack on power giant Origin Energy, fertility clinic data leak - The Straits Times",
+    "date": "15 Dec 2026, 2:42 PM AEDT",
+    "summary": "Australia cyberassault escalates with hack on power giant Origin Energy, fertility clinic data leak The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamV4MVJ5TjlIbHdlSXExcnpjeWlaT3MzVDgyLURNYk9QckFkd05OeFhBbEJGZFRrUmdoOWFmaXR6V2JUN0lPRFVSdEl6cmVSWFZjY1RhX0xmWXN4WFJoU1NuOE1mNGFCdlV6WHRmdVBlS0JRSmg0UTRUaDlLNEtfV1ZQOE9Hc3NnS1RhcEo2M3BHNWh4Z2ZHUFAtYXR0bzJhRTlDY2hzb0ZRU1RPTThPRTNEWTZTWmJ5WVlLbUZiNzlVRnNIZW1hUmJZcEF3RHVpQjl6djlaUHI5bGlB?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

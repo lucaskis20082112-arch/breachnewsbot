@@ -1902,5 +1902,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-15T21:13:13+11:00",
+  "text": "🔴 **The financial industry is reeling from a wave of AI-powered cyberattacks. - Vietnam.vn**\nGoogle News: AU breaches - 15 Dec 2026, 9:08 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxPclVoWmJ6OERnZU1fd2llSUtDRzJwTXdCbktIN01lNExaSXNLR0xub21xVWJHLS1NZHctUDFFLU9fbnVWTUFEWVl3dFVHREQ2YTJWRVRpcmpVRDZ4Z0JUaElCLXpnOHg0ejlrRDA3TmtzZHdwUjUzQWtQbW1YX1BzSEc1S3NQWi1kNnB2RVh1Mmc0MV8wNTZVWXJ5MU8?oc=5>)\n\n**Almost half of Singapore businesses experienced cyber incident past year, AI making attacks difficult to spot - QBE survey - TNGlobal**\nGoogle News: AU cyber incident - 15 Dec 2026, 8:50 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYTdVR2dENWthMWtIbEZvQkREYXVjXzNJRmdFTDhyMGZvY0tBZ1N3Y3cyVnNabWZzbjhTSnhLUFkwa3NWRExPLWxUdE52c3BBVjFfU3NyMlV1N1BKZDlEbkNDV2Y3YXhmVFdDN01YeG5tTzF6a2Zqb0l3TGNfZFRJY3Myd05Vb2VmekVScEFWOVhHNHRWQWVrQXp5RTdVV0l1YmZ0TjhpMVc1MDg4NC1IUVUzQjlZMWV5OW5hbHJOdExSTlA3QkFLTzAyellMQlJyZjU4WVdoTE5YcXVHWTIzTzFFa3BtZl81b3VV?oc=5>)",
+  "items": [
+   {
+    "org": "The financial industry is reeling from a wave of AI-powered cyberattacks. - Vietnam.vn",
+    "date": "15 Dec 2026, 9:08 PM AEDT",
+    "summary": "The financial industry is reeling from a wave of AI-powered cyberattacks. Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclVoWmJ6OERnZU1fd2llSUtDRzJwTXdCbktIN01lNExaSXNLR0xub21xVWJHLS1NZHctUDFFLU9fbnVWTUFEWVl3dFVHREQ2YTJWRVRpcmpVRDZ4Z0JUaElCLXpnOHg0ejlrRDA3TmtzZHdwUjUzQWtQbW1YX1BzSEc1S3NQWi1kNnB2RVh1Mmc0MV8wNTZVWXJ5MU8?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Almost half of Singapore businesses experienced cyber incident past year, AI making attacks difficult to spot - QBE survey - TNGlobal",
+    "date": "15 Dec 2026, 8:50 PM AEDT",
+    "summary": "Almost half of Singapore businesses experienced cyber incident past year, AI making attacks difficult to spot - QBE survey TNGlobal",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYTdVR2dENWthMWtIbEZvQkREYXVjXzNJRmdFTDhyMGZvY0tBZ1N3Y3cyVnNabWZzbjhTSnhLUFkwa3NWRExPLWxUdE52c3BBVjFfU3NyMlV1N1BKZDlEbkNDV2Y3YXhmVFdDN01YeG5tTzF6a2Zqb0l3TGNfZFRJY3Myd05Vb2VmekVScEFWOVhHNHRWQWVrQXp5RTdVV0l1YmZ0TjhpMVc1MDg4NC1IUVUzQjlZMWV5OW5hbHJOdExSTlA3QkFLTzAyellMQlJyZjU4WVdoTE5YcXVHWTIzTzFFa3BtZl81b3VV?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

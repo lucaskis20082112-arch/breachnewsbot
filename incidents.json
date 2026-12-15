@@ -2184,5 +2184,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T04:01:05+11:00",
+  "text": "**Sainsbury’s cyber attack exposes Christmas food orders to data breach risks - Beinsure**\nGoogle News: AU breaches - 16 Dec 2026, 3:52 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxNNm9GenB0NGloMVRZY2JFeVdsS2NsQmFUNUI0cnlVVVNBcFZKbGdnb09UdGlqMjljclZKSjZBeXdvQ2JSMGN0WW9YcDVtUU1IcDJGZEJMa2tUU2pEYWhVczlvSDQ5NkZteGdsRWE2eFU5clA5ZGZDWE5xSTJNN2hmMVNWRVpnQnNlU1pTR0EzNXlMLXpYUnVEd0R3SGo4SllVMUNv?oc=5>)\n\n**Mondo Convenienza data breach, customers' names, phones and emails copied - Pasquale Pillitteri**\nGoogle News: AU cyber incident - 16 Dec 2026, 3:28 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWpPOWUxekhTZ3lqS0FJVGxIT194azgxdEdNWXFSOVlkOTE5YV90UjBLVGlicEswX3VEWTBKZGNZU1BsWFRFOEd3cTkwTnlnaFQ5SDdDbFpjWWtJeU5rN0hiSWFQcF9jd1hONEd4Z180WXpKTERfVzhHMkJjdWtCUWFVcjVoN195bVBGQUtaWC01ZTNxM3FZN2hn?oc=5>)",
+  "items": [
+   {
+    "org": "Sainsbury’s cyber attack exposes Christmas food orders to data breach risks - Beinsure",
+    "date": "16 Dec 2026, 3:52 AM AEDT",
+    "summary": "Sainsbury’s cyber attack exposes Christmas food orders to data breach risks Beinsure",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNm9GenB0NGloMVRZY2JFeVdsS2NsQmFUNUI0cnlVVVNBcFZKbGdnb09UdGlqMjljclZKSjZBeXdvQ2JSMGN0WW9YcDVtUU1IcDJGZEJMa2tUU2pEYWhVczlvSDQ5NkZteGdsRWE2eFU5clA5ZGZDWE5xSTJNN2hmMVNWRVpnQnNlU1pTR0EzNXlMLXpYUnVEd0R3SGo4SllVMUNv?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Mondo Convenienza data breach, customers' names, phones and emails copied - Pasquale Pillitteri",
+    "date": "16 Dec 2026, 3:28 AM AEDT",
+    "summary": "Mondo Convenienza data breach, customers' names, phones and emails copied Pasquale Pillitteri",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWpPOWUxekhTZ3lqS0FJVGxIT194azgxdEdNWXFSOVlkOTE5YV90UjBLVGlicEswX3VEWTBKZGNZU1BsWFRFOEd3cTkwTnlnaFQ5SDdDbFpjWWtJeU5rN0hiSWFQcF9jd1hONEd4Z180WXpKTERfVzhHMkJjdWtCUWFVcjVoN195bVBGQUtaWC01ZTNxM3FZN2hn?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

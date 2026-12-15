@@ -2332,5 +2332,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T09:01:04+11:00",
+  "text": "**Why is Woolworths taking so long to recover from the cyber attack? What experts say - Nacionale**\nGoogle News: AU breaches - 16 Dec 2026, 8:30 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMirgFBVV95cUxONEI4Q21HUWVqLUVLMVF3SXF2cU9kWExhTjFMa0xCRkJJb19yaGhtWUhFUUtYYklEME1TZnJlZVZvLVBXSkFJdThjMVpEd1d3Nmh1TEdCbTVfdEdFU0Vvem8tWG0wZkdwY1JzLUtDM24wZm45a3hLd0UyUW1uNzBIZVhMQzlFSXQ0Z0Zfb0VoeENMQ0Z1R01lVktMT1VWNjNZb21VczhGTGoyYndXQ2c?oc=5>)\n\n🔴 **Electrostim pays $100,000 after ransomware breach affecting 542,990 people - PPC Land**\nGoogle News: AU cyber incident - 16 Dec 2026, 8:50 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMilgFBVV95cUxOanhYZzVrdkNvaHUtWHRITUJmanhSb2FHRzBwOTRJeE4tOUFqOVRuTUpLX012bmFyV2RFOWl3TEVMSWg2QktzWnNPS21WNGJWMGhfWWlXd216dlhoNmpnUnpwUkw0dXFZcWp3TUZzSDNBLTJvekVqV2g5NHhSM1VlaS1LSV9xeUZiVE5NQWZRRFhTUXFFMFE?oc=5>)",
+  "items": [
+   {
+    "org": "Why is Woolworths taking so long to recover from the cyber attack? What experts say - Nacionale",
+    "date": "16 Dec 2026, 8:30 AM AEDT",
+    "summary": "Why is Woolworths taking so long to recover from the cyber attack? What experts say Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEI4Q21HUWVqLUVLMVF3SXF2cU9kWExhTjFMa0xCRkJJb19yaGhtWUhFUUtYYklEME1TZnJlZVZvLVBXSkFJdThjMVpEd1d3Nmh1TEdCbTVfdEdFU0Vvem8tWG0wZkdwY1JzLUtDM24wZm45a3hLd0UyUW1uNzBIZVhMQzlFSXQ0Z0Zfb0VoeENMQ0Z1R01lVktMT1VWNjNZb21VczhGTGoyYndXQ2c?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Electrostim pays $100,000 after ransomware breach affecting 542,990 people - PPC Land",
+    "date": "16 Dec 2026, 8:50 AM AEDT",
+    "summary": "Electrostim pays $100,000 after ransomware breach affecting 542,990 people PPC Land",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanhYZzVrdkNvaHUtWHRITUJmanhSb2FHRzBwOTRJeE4tOUFqOVRuTUpLX012bmFyV2RFOWl3TEVMSWg2QktzWnNPS21WNGJWMGhfWWlXd216dlhoNmpnUnpwUkw0dXFZcWp3TUZzSDNBLTJvekVqV2g5NHhSM1VlaS1LSV9xeUZiVE5NQWZRRFhTUXFFMFE?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

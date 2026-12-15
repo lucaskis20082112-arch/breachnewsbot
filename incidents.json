@@ -2398,5 +2398,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T10:30:56+11:00",
+  "text": "**Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more - SmartCompany**\nGoogle News: AU breaches - 16 Dec 2026, 10:11 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5>)\n\n**Trend Micro discloses partner portal data breach following NemesIIS attacks - MLQ.ai**\nGoogle News: AU cyber incident - 16 Dec 2026, 10:19 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxOVTlFSXA0clVWN1BBY2tVSEEyYTdKNFh5R182RGtCdWg5NkFNM2MzM18taGJZcWlUSFVXWXFxYVJLbUFsUTd2Rlg3UzhrLTVmYnhYYnNiYWtTVk56RDRqcTV1Ym1URm1WWDUzUi13dUYya2F4WEttWWp5ZW1Ld0xLWTVMNEt5SkFPZ0d5cVhSandmb1M1U0FyX2lxN3Y?oc=5>)",
+  "items": [
+   {
+    "org": "Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more - SmartCompany",
+    "date": "16 Dec 2026, 10:11 AM AEDT",
+    "summary": "Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more SmartCompany",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmhPU1hxQktWRE9uMEExcmRiY2RaaXhDUl9mMjRYUWxQbEM5M09ReGE2bEVrZFFTc2c5VERhS1l0Z1FaLTZEQ3luM21GdllBWDRsTUJDU1NTdXhQSjBDWGxwSnA3cmxPc1VCVjNfaFlMSzVJSWJsbnlHZmlpaTFXTmFXcGJUaGkyMTh6VHNnS3lCTDc2T2lLUGhRalR4YXg3dVAzMUdlME5DNFlScWUzamJlLWxwZUs0UF9hbS1uTjBKY1FZdnU4?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Trend Micro discloses partner portal data breach following NemesIIS attacks - MLQ.ai",
+    "date": "16 Dec 2026, 10:19 AM AEDT",
+    "summary": "Trend Micro discloses partner portal data breach following NemesIIS attacks MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVTlFSXA0clVWN1BBY2tVSEEyYTdKNFh5R182RGtCdWg5NkFNM2MzM18taGJZcWlUSFVXWXFxYVJLbUFsUTd2Rlg3UzhrLTVmYnhYYnNiYWtTVk56RDRqcTV1Ym1URm1WWDUzUi13dUYya2F4WEttWWp5ZW1Ld0xLWTVMNEt5SkFPZ0d5cVhSandmb1M1U0FyX2lxN3Y?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

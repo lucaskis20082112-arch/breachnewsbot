@@ -3278,5 +3278,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T10:01:15+11:00",
+  "text": "**4ZZZ Hit With Suspected Data Breach - themusic.com.au**\nGoogle News: AU breaches - 17 Dec 2026, 9:44 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1phWTE5N1ZHNllTZHNNeUgwS0JidEFQTlk0TmVQTXhTQmI2SFQyS3hhdnBkVFFSNDBOTGxLZDZDOUQ0dHBGcFVUNGZqVXZuM1ZZWWdIUzNxckR1VWdLcjdTVnJ6Zmk0M1FQMUJULWN5YjVhR1BUbmtLMFRPaE5kZHVrRThHUERwVElsM05hXy1qZGc?oc=5>)",
+  "items": [
+   {
+    "org": "4ZZZ Hit With Suspected Data Breach - themusic.com.au",
+    "date": "17 Dec 2026, 9:44 AM AEDT",
+    "summary": "4ZZZ Hit With Suspected Data Breach themusic.com.au",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1phWTE5N1ZHNllTZHNNeUgwS0JidEFQTlk0TmVQTXhTQmI2SFQyS3hhdnBkVFFSNDBOTGxLZDZDOUQ0dHBGcFVUNGZqVXZuM1ZZWWdIUzNxckR1VWdLcjdTVnJ6Zmk0M1FQMUJULWN5YjVhR1BUbmtLMFRPaE5kZHVrRThHUERwVElsM05hXy1qZGc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

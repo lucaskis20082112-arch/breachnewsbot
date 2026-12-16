@@ -2730,5 +2730,43 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T17:01:07+11:00",
+  "text": "**Australia's cyber attack crisis deepens - 7NEWS**\nGoogle News: AU breaches - 16 Dec 2026, 4:52 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjdyakhIMUdnbW1aVHRuTVpMVnZFdlc4OHVabTJXVUlIei1YZWUzdmpBMTlRdmdEWTdHX2VPOEp0QXVXLXpJMFNsajQxamtpalltZHB1cHpkaXJENHNUT201M0wwWEp6MUdrc0l3NGJzMnpFMVdBUjE5U0ZFTEF1b0xjbXMtQlJXM1BnYWtjWG8?oc=5>)\n\n**Woolworths cyber attack a wake up for food security - Beef Central**\nGoogle News: AU breaches - 16 Dec 2026, 4:53 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGdEbjNQQmdKakRySWhCNzhGMElIX1c1SUVFODhtVjlTVk9Xc2sxM1owa1B6VmkxME1wU2RxSTVmNGZtNnJ0dGNGa3pTUWlPYlQ2d205TE16OGxZX0UwelBWZHRWbXJUR1ZsSldkZThUaGJmcmVHaXRLdlg2U3BYSmUyQld1bHdqTVFpckpR?oc=5>)\n\n**Ingham’s slump blamed on cyber attack - Benalla Ensign**\nGoogle News: AU breaches - 16 Dec 2026, 4:45 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGVOUzZUX21BTTNUR05ISGs5YWUtZGFOT0RnOW9USWU0OUwyQksyV1Y0ZTc4UU5iYVR0OHBjSFR1VmluamlWdGhPVmkxdnd3VUtZYkVPTkVNZS1ST2VJLUlEWGVjSVhEOE5UbGhMb2k2enhQRUlQZS0yTW4waEQ0U2Q3dnJtNTU0?oc=5>)\n\n**Which retailers are hit by the Yotpo data breach? Rip Curl, Kathmandu, Decjuba and more - Nacionale**\nGoogle News: AU breaches - 16 Dec 2026, 4:33 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG94SmdvMGswUUxvOThoM0MwTVV6NG5YTG16ZWI0ei1wOVVKZGxRdi1TU1BfNnloR2JBN1dWekpYbHM1bHFjallnU3h0WmdHVG9jbW55RmZteUFJbVlWbHJqQTFLOHVTSzBkeThoRWhoYmIyUmE3RkpvSmxBeklyaG5nLXNidFE3SFVKOUo5VFdtaWwwU0toSU1aSXFYUUpPMUpNWElJV0JUT1kxbVctLXNvT1hsVUFPUXc?oc=5>)",
+  "items": [
+   {
+    "org": "Australia's cyber attack crisis deepens - 7NEWS",
+    "date": "16 Dec 2026, 4:52 PM AEDT",
+    "summary": "Australia's cyber attack crisis deepens 7NEWS",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjdyakhIMUdnbW1aVHRuTVpMVnZFdlc4OHVabTJXVUlIei1YZWUzdmpBMTlRdmdEWTdHX2VPOEp0QXVXLXpJMFNsajQxamtpalltZHB1cHpkaXJENHNUT201M0wwWEp6MUdrc0l3NGJzMnpFMVdBUjE5U0ZFTEF1b0xjbXMtQlJXM1BnYWtjWG8?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Woolworths cyber attack a wake up for food security - Beef Central",
+    "date": "16 Dec 2026, 4:53 PM AEDT",
+    "summary": "Woolworths cyber attack a wake up for food security Beef Central",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGdEbjNQQmdKakRySWhCNzhGMElIX1c1SUVFODhtVjlTVk9Xc2sxM1owa1B6VmkxME1wU2RxSTVmNGZtNnJ0dGNGa3pTUWlPYlQ2d205TE16OGxZX0UwelBWZHRWbXJUR1ZsSldkZThUaGJmcmVHaXRLdlg2U3BYSmUyQld1bHdqTVFpckpR?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Ingham’s slump blamed on cyber attack - Benalla Ensign",
+    "date": "16 Dec 2026, 4:45 PM AEDT",
+    "summary": "Ingham’s slump blamed on cyber attack Benalla Ensign",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGVOUzZUX21BTTNUR05ISGs5YWUtZGFOT0RnOW9USWU0OUwyQksyV1Y0ZTc4UU5iYVR0OHBjSFR1VmluamlWdGhPVmkxdnd3VUtZYkVPTkVNZS1ST2VJLUlEWGVjSVhEOE5UbGhMb2k2enhQRUlQZS0yTW4waEQ0U2Q3dnJtNTU0?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Which retailers are hit by the Yotpo data breach? Rip Curl, Kathmandu, Decjuba and more - Nacionale",
+    "date": "16 Dec 2026, 4:33 PM AEDT",
+    "summary": "Which retailers are hit by the Yotpo data breach? Rip Curl, Kathmandu, Decjuba and more Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG94SmdvMGswUUxvOThoM0MwTVV6NG5YTG16ZWI0ei1wOVVKZGxRdi1TU1BfNnloR2JBN1dWekpYbHM1bHFjallnU3h0WmdHVG9jbW55RmZteUFJbVlWbHJqQTFLOHVTSzBkeThoRWhoYmIyUmE3RkpvSmxBeklyaG5nLXNidFE3SFVKOUo5VFdtaWwwU0toSU1aSXFYUUpPMUpNWElJV0JUT1kxbVctLXNvT1hsVUFPUXc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

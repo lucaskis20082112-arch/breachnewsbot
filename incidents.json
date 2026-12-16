@@ -3086,5 +3086,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T01:31:00+11:00",
+  "text": "**City lottery players hit by personal data breach - Yahoo News Australia**\nGoogle News: AU cyber incident - 17 Dec 2026, 1:02 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVTg5SXIwSkhITUttelN3OU1qNXZyajZSM3M0U2xGNVZQb2VUN1NDa3dQZ0NaVW92YjAyeHJNTkxJUG8tMlNNczRsNWdNamFqZ1J0dnJtZGYwYTVFak1Fc2pWNmJaa212TEtseVo2ZXpSeHMteWFOMGRXR0xyd2s?oc=5>)\n\n**EVE Online Confirms Data Breach Exposing Player Identities - Demokratis.co.id**\nGoogle News: AU cyber incident - 17 Dec 2026, 1:08 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HallKTWd5ZVlnOFhCUmk4OGZXVjlJdTNPNm9kWlRNc2NjeHA4Smxld3JNODQyWld1Tzd4X3h5ZWVYampoY29QbEs0cWdwWERHd1c2c2FwUjY1OXc0ZVpXNmI0d0hYeXRz?oc=5>)",
+  "items": [
+   {
+    "org": "City lottery players hit by personal data breach - Yahoo News Australia",
+    "date": "17 Dec 2026, 1:02 AM AEDT",
+    "summary": "City lottery players hit by personal data breach Yahoo News Australia",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVTg5SXIwSkhITUttelN3OU1qNXZyajZSM3M0U2xGNVZQb2VUN1NDa3dQZ0NaVW92YjAyeHJNTkxJUG8tMlNNczRsNWdNamFqZ1J0dnJtZGYwYTVFak1Fc2pWNmJaa212TEtseVo2ZXpSeHMteWFOMGRXR0xyd2s?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "EVE Online Confirms Data Breach Exposing Player Identities - Demokratis.co.id",
+    "date": "17 Dec 2026, 1:08 AM AEDT",
+    "summary": "EVE Online Confirms Data Breach Exposing Player Identities Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HallKTWd5ZVlnOFhCUmk4OGZXVjlJdTNPNm9kWlRNc2NjeHA4Smxld3JNODQyWld1Tzd4X3h5ZWVYampoY29QbEs0cWdwWERHd1c2c2FwUjY1OXc0ZVpXNmI0d0hYeXRz?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -3166,5 +3166,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T05:01:07+11:00",
+  "text": "**MetLife’s SEC Data Breach Notice Spawns Several Class Actions - Bloomberg Law News**\nGoogle News: AU breaches - 17 Dec 2026, 4:28 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpMUHdlcUVOdjhVNzBQcGt1RmlEVzFEUEUxOWpJY3RqX0Z4bEZTTzVja1pLemRUT3AxQmRNNHJmcS1HREZ0MUVFY1N4clZfSHotc3U1MHpXRTZfU0RMWUx2LXJOR2poY3J5cUswT2J3S1V0WUxrMXloRnBnN1JNMHF2cmRnN3NYY05nVUFkcXlsSTlkZk5qclNieWZyZw?oc=5>)\n\n**Woolworths Secures Court Order as Cyberattack Disrupts Services - BeritaJejaring.co.id**\nGoogle News: AU breaches - 17 Dec 2026, 4:30 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMidEFVX3lxTE5wMmpCSS04WmRuaWV1RnYwcncyTjdYUTZXNlRnMGtUUjFyaU45MjlOSFYtbnpjdWZUZmpOelRhOUM3SnRjNEpmc281N0J1QjRjSi04X2VFXzJEclRvZEd3T3dDc0dMRXpUbmVmeGx4eE1Kd21s?oc=5>)",
+  "items": [
+   {
+    "org": "MetLife’s SEC Data Breach Notice Spawns Several Class Actions - Bloomberg Law News",
+    "date": "17 Dec 2026, 4:28 AM AEDT",
+    "summary": "MetLife’s SEC Data Breach Notice Spawns Several Class Actions Bloomberg Law News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpMUHdlcUVOdjhVNzBQcGt1RmlEVzFEUEUxOWpJY3RqX0Z4bEZTTzVja1pLemRUT3AxQmRNNHJmcS1HREZ0MUVFY1N4clZfSHotc3U1MHpXRTZfU0RMWUx2LXJOR2poY3J5cUswT2J3S1V0WUxrMXloRnBnN1JNMHF2cmRnN3NYY05nVUFkcXlsSTlkZk5qclNieWZyZw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Woolworths Secures Court Order as Cyberattack Disrupts Services - BeritaJejaring.co.id",
+    "date": "17 Dec 2026, 4:30 AM AEDT",
+    "summary": "Woolworths Secures Court Order as Cyberattack Disrupts Services BeritaJejaring.co.id",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wMmpCSS04WmRuaWV1RnYwcncyTjdYUTZXNlRnMGtUUjFyaU45MjlOSFYtbnpjdWZUZmpOelRhOUM3SnRjNEpmc281N0J1QjRjSi04X2VFXzJEclRvZEd3T3dDc0dMRXpUbmVmeGx4eE1Kd21s?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

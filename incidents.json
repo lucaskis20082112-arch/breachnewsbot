@@ -3042,5 +3042,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T00:30:56+11:00",
+  "text": "🔴 **NSW Government rocked by 3 data breaches in days as 500,000 inmate records stolen - The Daily Telegraph**\nGoogle News: AU breaches - 17 Dec 2026, 12:04 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbERaRWptSXlXNkNPM1hkV0pRbmlWVXc5RW8yODZHLXo0ZW83QjJqdkJiRDdaSGg2NGxMY3U3cWk5WFFLRHVLc0w4WWVHQ2R2bHlDRDQxWG5ianlVSzc1MzkxS2p0V3F5bmxDY05VN2k5a0ZIOUtrc3ZaRGNXNVF0UVZOSVVLLUhZTnZxSmZ3bkxSTmZpYmdLdFRkM3VPckFHbWZraTZNT191UUQ4ZkVOc0R2UmNfelBvcnBzdnFlMU8yWkNPRElTbVJETVhmcXBZUkFsYWdTaS14OS0wYWVjaDNYdmF6Q1VNS0ZZeVdUSTdDOE5pMWFYWFpR?oc=5>)\n\n**Woolworths Cyberattack Disrupts Australian Farmers - BeritaJejaring.co.id**\nGoogle News: AU cyber incident - 17 Dec 2026, 12:25 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMid0FVX3lxTE5KVmVsNC1DQkowWHlOV09aSkF2RV84LVlUejdJa05hMzgydUdIOENZNW9KVGQzOG82LUVSWkc5bjZXbndncDVrSmZlcnNJZ0J5SmZHdjBDUy1BVERmdjRjS01VS1JjajRPUjZ1dks2Slp6VkN4dUdV?oc=5>)",
+  "items": [
+   {
+    "org": "NSW Government rocked by 3 data breaches in days as 500,000 inmate records stolen - The Daily Telegraph",
+    "date": "17 Dec 2026, 12:04 AM AEDT",
+    "summary": "NSW Government rocked by 3 data breaches in days as 500,000 inmate records stolen The Daily Telegraph",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbERaRWptSXlXNkNPM1hkV0pRbmlWVXc5RW8yODZHLXo0ZW83QjJqdkJiRDdaSGg2NGxMY3U3cWk5WFFLRHVLc0w4WWVHQ2R2bHlDRDQxWG5ianlVSzc1MzkxS2p0V3F5bmxDY05VN2k5a0ZIOUtrc3ZaRGNXNVF0UVZOSVVLLUhZTnZxSmZ3bkxSTmZpYmdLdFRkM3VPckFHbWZraTZNT191UUQ4ZkVOc0R2UmNfelBvcnBzdnFlMU8yWkNPRElTbVJETVhmcXBZUkFsYWdTaS14OS0wYWVjaDNYdmF6Q1VNS0ZZeVdUSTdDOE5pMWFYWFpR?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Woolworths Cyberattack Disrupts Australian Farmers - BeritaJejaring.co.id",
+    "date": "17 Dec 2026, 12:25 AM AEDT",
+    "summary": "Woolworths Cyberattack Disrupts Australian Farmers BeritaJejaring.co.id",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KVmVsNC1DQkowWHlOV09aSkF2RV84LVlUejdJa05hMzgydUdIOENZNW9KVGQzOG82LUVSWkc5bjZXbndncDVrSmZlcnNJZ0J5SmZHdjBDUy1BVERmdjRjS01VS1JjajRPUjZ1dks2Slp6VkN4dUdV?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -2486,5 +2486,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T12:30:56+11:00",
+  "text": "**Criminal gang links probed in Woolworths data breach - Retailbiz**\nGoogle News: AU breaches - 16 Dec 2026, 12:07 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3dMT0ZBdTIwMEpiY3JjSzhjek5qYW9lZFpmZDFmRXlVQTNINDNRTzNsaGtMNU9xSFlPWVdWOHkwYXhPaGVKOTE3UkRnT3FEbWxiSWN0b3JwbGFxRVVDOFVWUGw1STR0UTZOMmVtdjRRU0hsTjh2ZW9LeG5sWUFjWlhPajRnYmhUN21WY2FVSE5XWjh5QjhMOFF3?oc=5>)\n\n🔴 **NSW Police confirms third-party data breach impacting “insurance matters” - Cyber Daily**\nCyber Daily - 16 Dec 2026, 12:16 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFJoaHV6OU9VNU1QY0N4STNaR0RMbVZuVXJnWE1MVkdtMXBoXzVuYWdDcGtGcjFXYVM4VWxjdW9NaGNDOHJyQjNxQnAzTk1sWGd3SWU0cHpvMFd3cjJ6WE00U2Z1dnVTQXpRdzdYc21jUHdocHkxT1ktMmhIX2ludnJoZ21sRFFNN1NZX3E1Vy0xVzlWaU1wZXJGNzJ1SlhYVFlNRkxYZjlPVTdEVHc2SndB?oc=5>)",
+  "items": [
+   {
+    "org": "Criminal gang links probed in Woolworths data breach - Retailbiz",
+    "date": "16 Dec 2026, 12:07 PM AEDT",
+    "summary": "Criminal gang links probed in Woolworths data breach Retailbiz",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3dMT0ZBdTIwMEpiY3JjSzhjek5qYW9lZFpmZDFmRXlVQTNINDNRTzNsaGtMNU9xSFlPWVdWOHkwYXhPaGVKOTE3UkRnT3FEbWxiSWN0b3JwbGFxRVVDOFVWUGw1STR0UTZOMmVtdjRRU0hsTjh2ZW9LeG5sWUFjWlhPajRnYmhUN21WY2FVSE5XWjh5QjhMOFF3?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "NSW Police confirms third-party data breach impacting “insurance matters” - Cyber Daily",
+    "date": "16 Dec 2026, 12:16 PM AEDT",
+    "summary": "NSW Police confirms third-party data breach impacting “insurance matters” Cyber Daily",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFJoaHV6OU9VNU1QY0N4STNaR0RMbVZuVXJnWE1MVkdtMXBoXzVuYWdDcGtGcjFXYVM4VWxjdW9NaGNDOHJyQjNxQnAzTk1sWGd3SWU0cHpvMFd3cjJ6WE00U2Z1dnVTQXpRdzdYc21jUHdocHkxT1ktMmhIX2ludnJoZ21sRFFNN1NZX3E1Vy0xVzlWaU1wZXJGNzJ1SlhYVFlNRkxYZjlPVTdEVHc2SndB?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

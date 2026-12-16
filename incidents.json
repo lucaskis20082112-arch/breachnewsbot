@@ -2990,5 +2990,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T23:30:51+11:00",
+  "text": "**Woolworths says hacked websites will remain offline until next year - Hiru News**\nGoogle News: AU breaches - 16 Dec 2026, 11:03 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGZYSDNKMWpSV0pqemwtU1dVTDA3MnhlQll4ZXBoRzBScjRQU2pkcDhuaVdCdU9vX0oxT29OWjFfUEpMSjRtWnJnUnVsdzlNdnFqeGthRVQ1d0Uzdm8yam05bHBEdnFheFR0WWpDckxXTkNZMXZYNnQtdFF0ZU95SVVOTUFRMTJMVFJwTHZwcEgwT2RqR1FDWU1RcHQ3MFZJZHdOUmFzaFY?oc=5>)\n\n**UK Food Supply \"Alarmingly Exposed\": MPs Warn Britain Has No Plan for Cyber Attacks and Extreme Weather - www.mltzm.com**\nGoogle News: AU breaches - 16 Dec 2026, 10:57 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE1UZTkxTy04UzBKeWU5eExlZFhQV1dZUHlpamxSZExrdFE4UkFXWXNTSi03WE9aQnNpTEFtZW1pd0tOUGdG?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths says hacked websites will remain offline until next year - Hiru News",
+    "date": "16 Dec 2026, 11:03 PM AEDT",
+    "summary": "Woolworths says hacked websites will remain offline until next year Hiru News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGZYSDNKMWpSV0pqemwtU1dVTDA3MnhlQll4ZXBoRzBScjRQU2pkcDhuaVdCdU9vX0oxT29OWjFfUEpMSjRtWnJnUnVsdzlNdnFqeGthRVQ1d0Uzdm8yam05bHBEdnFheFR0WWpDckxXTkNZMXZYNnQtdFF0ZU95SVVOTUFRMTJMVFJwTHZwcEgwT2RqR1FDWU1RcHQ3MFZJZHdOUmFzaFY?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "UK Food Supply \"Alarmingly Exposed\": MPs Warn Britain Has No Plan for Cyber Attacks and Extreme Weather - www.mltzm.com",
+    "date": "16 Dec 2026, 10:57 PM AEDT",
+    "summary": "UK Food Supply \"Alarmingly Exposed\": MPs Warn Britain Has No Plan for Cyber Attacks and Extreme Weather www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UZTkxTy04UzBKeWU5eExlZFhQV1dZUHlpamxSZExrdFE4UkFXWXNTSi03WE9aQnNpTEFtZW1pd0tOUGdG?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

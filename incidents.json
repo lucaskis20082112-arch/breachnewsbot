@@ -2574,5 +2574,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T14:30:51+11:00",
+  "text": "**Rip Curl owner KMD Brands flags customer data breach - Capital Brief**\nGoogle News: AU breaches - 16 Dec 2026, 1:58 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnc4cVNrdXBYTWpkN0lOYTVQTXlscEtybm1pdzcwc1hCTTJZSnR6VW1RNDlFMTRpUVJCVDlQU3BsN2Y0ZVNUVWo3R0psT3BRQnhWZVZwWVlKVTVuUVB4Q093WGdfZDloSHl3TV96TjNsTzR4N1hQWmhqX24tTVV2OGUwZlhmOXdYNXZfY0ViN2tJRG02Rm1vSmtwU2dwenYwWktKWndDdUp5VDVHeDN0Y3dPWVFoTTU5dDBPVDE5QUp3dTY3WW9j?oc=5>)\n\n**Origin Energy probes second cyber incident - grafa.com**\nGoogle News: AU cyber incident - 16 Dec 2026, 2:10 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0p3dThRNzN0SzlPclVFSlpPaU9tOVpTYWtVclRoZDJXdVItZHZwWTRONllxYlh4a1hOb29Kcm5yaFd4ZlltX25FOE51VG1RQzFWRmdMYWZmNFB3QUs1d0xXMlg0Q0JwNk5ndFlNd1hFZ19FLTNla28zTnpJVGhlMA?oc=5>)",
+  "items": [
+   {
+    "org": "Rip Curl owner KMD Brands flags customer data breach - Capital Brief",
+    "date": "16 Dec 2026, 1:58 PM AEDT",
+    "summary": "Rip Curl owner KMD Brands flags customer data breach Capital Brief",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnc4cVNrdXBYTWpkN0lOYTVQTXlscEtybm1pdzcwc1hCTTJZSnR6VW1RNDlFMTRpUVJCVDlQU3BsN2Y0ZVNUVWo3R0psT3BRQnhWZVZwWVlKVTVuUVB4Q093WGdfZDloSHl3TV96TjNsTzR4N1hQWmhqX24tTVV2OGUwZlhmOXdYNXZfY0ViN2tJRG02Rm1vSmtwU2dwenYwWktKWndDdUp5VDVHeDN0Y3dPWVFoTTU5dDBPVDE5QUp3dTY3WW9j?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Origin Energy probes second cyber incident - grafa.com",
+    "date": "16 Dec 2026, 2:10 PM AEDT",
+    "summary": "Origin Energy probes second cyber incident grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0p3dThRNzN0SzlPclVFSlpPaU9tOVpTYWtVclRoZDJXdVItZHZwWTRONllxYlh4a1hOb29Kcm5yaFd4ZlltX25FOE51VG1RQzFWRmdMYWZmNFB3QUs1d0xXMlg0Q0JwNk5ndFlNd1hFZ19FLTNla28zTnpJVGhlMA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

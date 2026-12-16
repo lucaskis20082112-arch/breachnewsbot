@@ -2968,5 +2968,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T22:30:54+11:00",
+  "text": "**Woolworths Cyber Attack: Online Shopping to Stay Offline Until the New Year, CEO Confirms - www.mltzm.com**\nGoogle News: AU breaches - 16 Dec 2026, 10:25 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE00LXBkSWloWDRBckZIU21HWEUxb1VSZkVMcnctUVJydVFVb2tSSjRpODN4VzJ3Y3RsLWNESWt4bXdka1FT?oc=5>)\n\n**Cyberattacks Disrupt Retailers and Expose Customer Data - Demokratis.co.id**\nGoogle News: AU cyber incident - 16 Dec 2026, 10:02 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMickFVX3lxTE9lc3p2SzhxdmtDZEN1Zk9Qc0dDMU1BZUN3bW1tbnctS1ZFSHl5VkJOaHVCQ3E2WlNUWS00dHhnTE5JdUdaQjBCdWtXRHk3aEpGelE5UW1JN1BMYm1MS2psRVdqVGsybzFqWW9ONV9WdGhDQQ?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths Cyber Attack: Online Shopping to Stay Offline Until the New Year, CEO Confirms - www.mltzm.com",
+    "date": "16 Dec 2026, 10:25 PM AEDT",
+    "summary": "Woolworths Cyber Attack: Online Shopping to Stay Offline Until the New Year, CEO Confirms www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00LXBkSWloWDRBckZIU21HWEUxb1VSZkVMcnctUVJydVFVb2tSSjRpODN4VzJ3Y3RsLWNESWt4bXdka1FT?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Cyberattacks Disrupt Retailers and Expose Customer Data - Demokratis.co.id",
+    "date": "16 Dec 2026, 10:02 PM AEDT",
+    "summary": "Cyberattacks Disrupt Retailers and Expose Customer Data Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lc3p2SzhxdmtDZEN1Zk9Qc0dDMU1BZUN3bW1tbnctS1ZFSHl5VkJOaHVCQ3E2WlNUWS00dHhnTE5JdUdaQjBCdWtXRHk3aEpGelE5UW1JN1BMYm1MS2psRVdqVGsybzFqWW9ONV9WdGhDQQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

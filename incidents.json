@@ -2552,5 +2552,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T14:01:02+11:00",
+  "text": "🔴 **Police blame 'unsophisticated' hackers for spate of NSW attacks - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 16 Dec 2026, 1:26 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0Zybzg4SDBvUmEtVnVuWFRhNm1pM3NGc01WZ0xWYk55OGhtV3ZmTTAyaUZ6T1hIN29BTnRZUkRMY3JzejVLMXBGUWg1MDNudmJHWGtCMDRBS1U0cFNCVnpmcFFuUWdnaC1hTE1XLTJiazJZNzNZX0xsQ2psaDlTUEx5SS1xdWJveWJkeFlGOFA3YlN0ckkxdm51SF8?oc=5>)\n\n🔴 **Exclusive: Cabrini Health investigating cyber incident following 2027 Dataleaks hack claims - Cyber Daily**\nGoogle News: AU cyber incident - 16 Dec 2026, 1:42 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiywFBVV95cUxQSkRwMnYxRFY1dm84M2M3RGVkT0liZkwxUUxveURmWTY4el95Wl9SeDNCU243b2VFRUhOZ2x5amtKUVNXbEZfejlBazFJQ3RfMFAzai1DM1RsRWlpR0o4MkdveXJxM1FxeTg3TlFzXzA5MVJFNWlfejA4WGw5dUpEYml0X1VKNmZEYXpOUXNTWExLRE9qb1NfMTY0X3R1S3lMTmJlMXlXWTF4dTNyakU3SmI0M25RQ2tEaW9HWUZpMDZVTW1YRllQM1FhSQ?oc=5>)",
+  "items": [
+   {
+    "org": "Police blame 'unsophisticated' hackers for spate of NSW attacks - ABC News & Headlines – Australian Broadcasting Corporation",
+    "date": "16 Dec 2026, 1:26 PM AEDT",
+    "summary": "Police blame 'unsophisticated' hackers for spate of NSW attacks ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0Zybzg4SDBvUmEtVnVuWFRhNm1pM3NGc01WZ0xWYk55OGhtV3ZmTTAyaUZ6T1hIN29BTnRZUkRMY3JzejVLMXBGUWg1MDNudmJHWGtCMDRBS1U0cFNCVnpmcFFuUWdnaC1hTE1XLTJiazJZNzNZX0xsQ2psaDlTUEx5SS1xdWJveWJkeFlGOFA3YlN0ckkxdm51SF8?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Exclusive: Cabrini Health investigating cyber incident following 2027 Dataleaks hack claims - Cyber Daily",
+    "date": "16 Dec 2026, 1:42 PM AEDT",
+    "summary": "Exclusive: Cabrini Health investigating cyber incident following 2027 Dataleaks hack claims Cyber Daily",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSkRwMnYxRFY1dm84M2M3RGVkT0liZkwxUUxveURmWTY4el95Wl9SeDNCU243b2VFRUhOZ2x5amtKUVNXbEZfejlBazFJQ3RfMFAzai1DM1RsRWlpR0o4MkdveXJxM1FxeTg3TlFzXzA5MVJFNWlfejA4WGw5dUpEYml0X1VKNmZEYXpOUXNTWExLRE9qb1NfMTY0X3R1S3lMTmJlMXlXWTF4dTNyakU3SmI0M25RQ2tEaW9HWUZpMDZVTW1YRllQM1FhSQ?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

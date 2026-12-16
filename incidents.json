@@ -3012,5 +3012,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T00:01:08+11:00",
+  "text": "**Universal Store Data Breach: 5 Days, 0 Victim Counts - shattered.io**\nGoogle News: AU breaches - 16 Dec 2026, 11:51 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERzZnp2czBTTVRZcWlES05PVWR4LVhNTWh5cE5tc29EVVZHUmpDa1YweWJLMkhPaThNQ1dpWXlkWFVNOU52c1FaMkRmdWxGYXVXRDNGZEl2QklqYTBSTjFxMGhIZ0Y2U2FxMVVKc3Vaa0xpYWVINS1OTkJUVENaeUMxcVE5YVhtRzUyQ0NB?oc=5>)\n\n**Trend Micro Hacked via NemesIIS Vulnerability - SecurityWeek**\nGoogle News: AU breaches - 16 Dec 2026, 11:30 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5>)\n\n**Australia Cyber Attacks: Full List of Companies Hit as Albanese Calls National Cabinet on AI Hacking - www.mltzm.com**\nGoogle News: AU breaches - 16 Dec 2026, 11:34 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE1mbktKNnFSNjNPY2N5QTA1X3R3bnhJS3JrVW5nM19nMTVhWi1yR1lVa3RWeUNVbFdiekdRVDZiTmpnT0RI?oc=5>)",
+  "items": [
+   {
+    "org": "Universal Store Data Breach: 5 Days, 0 Victim Counts - shattered.io",
+    "date": "16 Dec 2026, 11:51 PM AEDT",
+    "summary": "Universal Store Data Breach: 5 Days, 0 Victim Counts shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERzZnp2czBTTVRZcWlES05PVWR4LVhNTWh5cE5tc29EVVZHUmpDa1YweWJLMkhPaThNQ1dpWXlkWFVNOU52c1FaMkRmdWxGYXVXRDNGZEl2QklqYTBSTjFxMGhIZ0Y2U2FxMVVKc3Vaa0xpYWVINS1OTkJUVENaeUMxcVE5YVhtRzUyQ0NB?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Trend Micro Hacked via NemesIIS Vulnerability - SecurityWeek",
+    "date": "16 Dec 2026, 11:30 PM AEDT",
+    "summary": "Trend Micro Hacked via NemesIIS Vulnerability SecurityWeek",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia Cyber Attacks: Full List of Companies Hit as Albanese Calls National Cabinet on AI Hacking - www.mltzm.com",
+    "date": "16 Dec 2026, 11:34 PM AEDT",
+    "summary": "Australia Cyber Attacks: Full List of Companies Hit as Albanese Calls National Cabinet on AI Hacking www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mbktKNnFSNjNPY2N5QTA1X3R3bnhJS3JrVW5nM19nMTVhWi1yR1lVa3RWeUNVbFdiekdRVDZiTmpnT0RI?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

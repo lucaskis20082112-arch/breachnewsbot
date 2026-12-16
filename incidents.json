@@ -2836,5 +2836,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T19:01:05+11:00",
+  "text": "**Australian retail giant Woolworths says hacked websites will be down until next year - BBC**\nGoogle News: AU breaches - 16 Dec 2026, 6:42 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hb1ZHZFpkUnBqdmtwNndKV2xnNDhab2tyR18tRkc0TnMzc2FKZkFHLUxLZjNDOWZSZzhOVzlhSHg3YUxjaFpfX1hyQ0prbWMxVmhnRDQxRGFvWnRpSWc?oc=5>)\n\n**Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027 - France 24**\nGoogle News: AU breaches - 16 Dec 2026, 6:52 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzNfa1NzUUF0NmdBd3NNTklaZGJmMUk0Wk9CRGMzMkpjVGo4eUdrQnBMRHBSTFJjWE96RE9GR0ZDMjFybjBZMHVTU2hFODFMSk0xb2M0Q0JVbGl4c01kNGFtd1pQMkVTUWZkM0laaDBIbWljcnNUY0k5WkpiZUNydlhJQS1YdDVxc3YwRDY0NHdvWkVfUWt4OXpYUUN0LW5LaXFxUGlsR1BoRklTazVBRi1fTVZrYTd4X2dGcjZYeUR2X0ppb3I2V0w0M2paeWM?oc=5>)\n\n**Australia's hacking crisis a sign of AI future to come - KMVU FOX 26 Medford**\nGoogle News: AU breaches - 16 Dec 2026, 6:50 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbFJSbTRadDFYM3ZQLWphbjJ1YldOMUIwa3pWUFotU3pJLS1oNWtrQlVfQm16cWU1a2daWEZMSVpqcTh4VkxjOWtIdTBDUi1NcXNna0RhMHEzYWs2V3hBbVpvNkdTSDhObXA2QmtxYTdYWVV2NXBtak11X0dJRHB6SE4xOGZuckNBUnJUY0NDdlI1bnVDeTJNMm1TTW1ndXZKV0RWWW92Vk1XeTZHVGxDbWdidFlPZm05YkFNQkFIRlNiRVpGWlNDZGNfZHRlQWtHWGRINnpUUFZGbW1teVBB?oc=5>)",
+  "items": [
+   {
+    "org": "Australian retail giant Woolworths says hacked websites will be down until next year - BBC",
+    "date": "16 Dec 2026, 6:42 PM AEDT",
+    "summary": "Australian retail giant Woolworths says hacked websites will be down until next year BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hb1ZHZFpkUnBqdmtwNndKV2xnNDhab2tyR18tRkc0TnMzc2FKZkFHLUxLZjNDOWZSZzhOVzlhSHg3YUxjaFpfX1hyQ0prbWMxVmhnRDQxRGFvWnRpSWc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027 - France 24",
+    "date": "16 Dec 2026, 6:52 PM AEDT",
+    "summary": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027 France 24",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzNfa1NzUUF0NmdBd3NNTklaZGJmMUk0Wk9CRGMzMkpjVGo4eUdrQnBMRHBSTFJjWE96RE9GR0ZDMjFybjBZMHVTU2hFODFMSk0xb2M0Q0JVbGl4c01kNGFtd1pQMkVTUWZkM0laaDBIbWljcnNUY0k5WkpiZUNydlhJQS1YdDVxc3YwRDY0NHdvWkVfUWt4OXpYUUN0LW5LaXFxUGlsR1BoRklTazVBRi1fTVZrYTd4X2dGcjZYeUR2X0ppb3I2V0w0M2paeWM?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia's hacking crisis a sign of AI future to come - KMVU FOX 26 Medford",
+    "date": "16 Dec 2026, 6:50 PM AEDT",
+    "summary": "Australia's hacking crisis a sign of AI future to come KMVU FOX 26 Medford",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbFJSbTRadDFYM3ZQLWphbjJ1YldOMUIwa3pWUFotU3pJLS1oNWtrQlVfQm16cWU1a2daWEZMSVpqcTh4VkxjOWtIdTBDUi1NcXNna0RhMHEzYWs2V3hBbVpvNkdTSDhObXA2QmtxYTdYWVV2NXBtak11X0dJRHB6SE4xOGZuckNBUnJUY0NDdlI1bnVDeTJNMm1TTW1ndXZKV0RWWW92Vk1XeTZHVGxDbWdidFlPZm05YkFNQkFIRlNiRVpGWlNDZGNfZHRlQWtHWGRINnpUUFZGbW1teVBB?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

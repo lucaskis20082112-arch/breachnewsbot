@@ -2866,5 +2866,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-16T19:30:56+11:00",
+  "text": "**Cyberattack leaves shelves empty - The Arkansas Democrat-Gazette**\nGoogle News: AU cyber incident - 16 Dec 2026, 7:09 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHcxVjRIYWJ2VXEzNkFHcXphSVE1bDgtRU15YkphSHBROFZYM3JMSFhKTUtjQVNUajk2RUlFQzJPa3d1TW5leTROaTBVTVlzMWxCVlBYdGJBVjJ6NWxSNDkxM2dmbkhCS09SX19OSVVjb1kwenB3RkZBaldpamt3TzFmZTE1V0hk?oc=5>)\n\n**Kinatico (ASX:KYP) Closes Its Probe Into a Cyber Incident at a Legacy Platform: Explore More - Kalkine Media**\nGoogle News: AU cyber incident - 16 Dec 2026, 7:12 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDhUdTVHUGNTQW1VTFBoRi1TVk1FRGJlc0J2NDl6VGFNdnVGRmx6UG81UmM2SmNZSkFQSFlOWGdiSXVLVVFpNm5STm9vcGVyUXNYWXQ3dTA4N09PeFVOdV9UWFBnVEtiLWFMSzhqSVJoUXRLRTFrSkxNVlhEOTF0X2JnUFd5RWZ2U0tGZmhfRVFSZ081RTYwTXh6ZGM0NF9fbmU5MmFScFdDcmhHbGlnT2NmSjNVWVFPQzNfLVlUbllXTk8yVUlnc0FOODlPZ00?oc=5>)",
+  "items": [
+   {
+    "org": "Cyberattack leaves shelves empty - The Arkansas Democrat-Gazette",
+    "date": "16 Dec 2026, 7:09 PM AEDT",
+    "summary": "Cyberattack leaves shelves empty The Arkansas Democrat-Gazette",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHcxVjRIYWJ2VXEzNkFHcXphSVE1bDgtRU15YkphSHBROFZYM3JMSFhKTUtjQVNUajk2RUlFQzJPa3d1TW5leTROaTBVTVlzMWxCVlBYdGJBVjJ6NWxSNDkxM2dmbkhCS09SX19OSVVjb1kwenB3RkZBaldpamt3TzFmZTE1V0hk?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Kinatico (ASX:KYP) Closes Its Probe Into a Cyber Incident at a Legacy Platform: Explore More - Kalkine Media",
+    "date": "16 Dec 2026, 7:12 PM AEDT",
+    "summary": "Kinatico (ASX:KYP) Closes Its Probe Into a Cyber Incident at a Legacy Platform: Explore More Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDhUdTVHUGNTQW1VTFBoRi1TVk1FRGJlc0J2NDl6VGFNdnVGRmx6UG81UmM2SmNZSkFQSFlOWGdiSXVLVVFpNm5STm9vcGVyUXNYWXQ3dTA4N09PeFVOdV9UWFBnVEtiLWFMSzhqSVJoUXRLRTFrSkxNVlhEOTF0X2JnUFd5RWZ2U0tGZmhfRVFSZ081RTYwTXh6ZGM0NF9fbmU5MmFScFdDcmhHbGlnT2NmSjNVWVFPQzNfLVlUbllXTk8yVUlnc0FOODlPZ00?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

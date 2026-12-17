@@ -3330,5 +3330,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T11:01:08+11:00",
+  "text": "**Op-Ed: The biggest ransomware threat to Australian industry often isn’t on the factory floor - Cyber Daily**\nGoogle News: AU breaches - 17 Dec 2026, 10:53 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMizAFBVV95cUxPWENudTVDQWxtbHpRQkJLQndUbXNCbDQ1dFBKMFJpRDRkVXRNenB3eWxjVFRxUjZ4MFVIR2tnZUNGM2JpdmxSZHBrYVpOeG1uLWRRUFVvVEdETzItTTF1RGVIZlpGMHhrS0lkWEhvb21yc2xaYkp2MWlkVHBjQnNaVXNLSFRJN084RXczVC1pb2Vidllya1MtOXNfMlo1SDF4YVRVb2tzcm1BQmlNd0ZfczN5YzFrN0ZSY29QeVhqS1Fqc3dPWkowbFF6aVc?oc=5>)\n\n**TFG stock in focus after cyber incident hits London division - AD HOC NEWS**\nGoogle News: AU cyber incident - 17 Dec 2026, 10:46 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkdVQURod0ZPbUx3WkNGWkQxOUppd096bFVvSElaVjYxQXZLNUJfaS1vUDFTOENSb0E5ZWtJendBZnBra0szeTRwdllHdW80YzZFMjIwZnhxWWFCRnd3RFlqbUFUZGNpRkx2V25IV1BxLWZMUkhHbUJYTGszNFBidWxxYlI3NmszeVJaWHpoYmEzNV9BSkZrTUhEWDE2ZmlCN2FfT0lFSXYzV19kUmJJUDhPRnIxdlp2cTRv?oc=5>)",
+  "items": [
+   {
+    "org": "Op-Ed: The biggest ransomware threat to Australian industry often isn’t on the factory floor - Cyber Daily",
+    "date": "17 Dec 2026, 10:53 AM AEDT",
+    "summary": "Op-Ed: The biggest ransomware threat to Australian industry often isn’t on the factory floor Cyber Daily",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWENudTVDQWxtbHpRQkJLQndUbXNCbDQ1dFBKMFJpRDRkVXRNenB3eWxjVFRxUjZ4MFVIR2tnZUNGM2JpdmxSZHBrYVpOeG1uLWRRUFVvVEdETzItTTF1RGVIZlpGMHhrS0lkWEhvb21yc2xaYkp2MWlkVHBjQnNaVXNLSFRJN084RXczVC1pb2Vidllya1MtOXNfMlo1SDF4YVRVb2tzcm1BQmlNd0ZfczN5YzFrN0ZSY29QeVhqS1Fqc3dPWkowbFF6aVc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "TFG stock in focus after cyber incident hits London division - AD HOC NEWS",
+    "date": "17 Dec 2026, 10:46 AM AEDT",
+    "summary": "TFG stock in focus after cyber incident hits London division AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkdVQURod0ZPbUx3WkNGWkQxOUppd096bFVvSElaVjYxQXZLNUJfaS1vUDFTOENSb0E5ZWtJendBZnBra0szeTRwdllHdW80YzZFMjIwZnhxWWFCRnd3RFlqbUFUZGNpRkx2V25IV1BxLWZMUkhHbUJYTGszNFBidWxxYlI3NmszeVJaWHpoYmEzNV9BSkZrTUhEWDE2ZmlCN2FfT0lFSXYzV19kUmJJUDhPRnIxdlp2cTRv?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -3724,5 +3724,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T23:01:10+11:00",
+  "text": "🔴 **Australian privacy regulator confirms data breaches affecting government agencies - Intelligent CISO**\nGoogle News: AU breaches - 17 Dec 2026, 10:44 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzk5VGVyT3FlNHc1WVJncnRWRDJpT09iM2VOX09aVG9UNFd5UXhQclpKeHdJTUF1dGpPWTBTWTA4OHFROXJpM3QxR3ZNVEVvUDVjekxWcV9fTDAtMFJQZDBSSjFpczlLemM0T3FRd0lRa0p2RHVfTWphQ3oyTEsxcDRGRU9jMFlqZF9BZW9RaU9mSVZlUUxHc1A5czdOQnE2bGczRlE4UjF5NWtreDMwZ3V1MFB5elVuUV9WQjRMYkotbzA?oc=5>)\n\n**Cyberattack empties Australian supermarket shelves, govt warns against panic buying - India Today**\nGoogle News: AU breaches - 17 Dec 2026, 10:46 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ18za0ZmVUNiRWJVREJkajY5dHFmZ19SWTdKaEdXNmptb2FjNkowNXBiQl92X0MwbWh2NlYtNW9mOWxxaG9mMFB5YVhTa1Qyb2ItX0Z3Vjg4OHp1QkthaHBSZkhIY0RzOTN6SmQxNGhkckh2aUNlRUNfSWhjOHZvUUhVdHBsbjBmSEFKdGpCaVphYUVpZExfTnJmUElMUy15WU9kQjIwTklBM3lFOGUybFVpQm05TkVMd3kzMW43LWcxQdIBxwFBVV95cUxPRXlXSmdqSUVROF80VS1rTDBKZ0xDT1A2VjZiQkFSbkRXRGFFYjVIREVUQ3N2SVJUWWgxOTB3M1MzcGJMMC1jc2ExSGI2cVp3d1pFeXJ3bHRVblYzUkRTSGtMYjh3MXBpdGF6Z0FuU2lpbHRWaU54YWUya183dEZLV2c0bFRiOHdPMy1sc2R6VFE2Y1pHS0xnaDRfWjdoV2pXVkFTSHpfRGJleHpMRERZTTZqVTY4M05vUnYzbVN3dlBXY2R2a3Mw?oc=5>)",
+  "items": [
+   {
+    "org": "Australian privacy regulator confirms data breaches affecting government agencies - Intelligent CISO",
+    "date": "17 Dec 2026, 10:44 PM AEDT",
+    "summary": "Australian privacy regulator confirms data breaches affecting government agencies Intelligent CISO",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzk5VGVyT3FlNHc1WVJncnRWRDJpT09iM2VOX09aVG9UNFd5UXhQclpKeHdJTUF1dGpPWTBTWTA4OHFROXJpM3QxR3ZNVEVvUDVjekxWcV9fTDAtMFJQZDBSSjFpczlLemM0T3FRd0lRa0p2RHVfTWphQ3oyTEsxcDRGRU9jMFlqZF9BZW9RaU9mSVZlUUxHc1A5czdOQnE2bGczRlE4UjF5NWtreDMwZ3V1MFB5elVuUV9WQjRMYkotbzA?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Cyberattack empties Australian supermarket shelves, govt warns against panic buying - India Today",
+    "date": "17 Dec 2026, 10:46 PM AEDT",
+    "summary": "Cyberattack empties Australian supermarket shelves, govt warns against panic buying India Today",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ18za0ZmVUNiRWJVREJkajY5dHFmZ19SWTdKaEdXNmptb2FjNkowNXBiQl92X0MwbWh2NlYtNW9mOWxxaG9mMFB5YVhTa1Qyb2ItX0Z3Vjg4OHp1QkthaHBSZkhIY0RzOTN6SmQxNGhkckh2aUNlRUNfSWhjOHZvUUhVdHBsbjBmSEFKdGpCaVphYUVpZExfTnJmUElMUy15WU9kQjIwTklBM3lFOGUybFVpQm05TkVMd3kzMW43LWcxQdIBxwFBVV95cUxPRXlXSmdqSUVROF80VS1rTDBKZ0xDT1A2VjZiQkFSbkRXRGFFYjVIREVUQ3N2SVJUWWgxOTB3M1MzcGJMMC1jc2ExSGI2cVp3d1pFeXJ3bHRVblYzUkRTSGtMYjh3MXBpdGF6Z0FuU2lpbHRWaU54YWUya183dEZLV2c0bFRiOHdPMy1sc2R6VFE2Y1pHS0xnaDRfWjdoV2pXVkFTSHpfRGJleHpMRERZTTZqVTY4M05vUnYzbVN3dlBXY2R2a3Mw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

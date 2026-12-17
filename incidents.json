@@ -3860,5 +3860,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-18T04:01:05+11:00",
+  "text": "**WA unphased by stockpile warnings amid cyber attack fears - The West Australian**\nGoogle News: AU breaches - 18 Dec 2026, 3:47 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM3Bib3NPcHFMVnhidlV1R3l6NWFIRmpUNXA1VXduT09IQk13ZnQwRDJnQ1k3d0lhdXhXZEZqYlpUbGRNeTBCbDlrbWloSDVjLTNXOUFhalV5NHN2UElNUDJTaVhPY1BIOVhvRnphbTE1Qko3MmdzdmlxcE1YSEpuZmROZFFrMEZYNmFadUoxdjM1U3lmb1FkOWhzdUxJSlFfdEl4eWVuS1k0TjRsNEFSSVp5V2RKNkNYVWhyOHBzRUFxenF3Qlhoc3pkRVV0NHFxS0dSaklmZXdkZHFWMjBFWQ?oc=5>)\n\n**Amazon data breach claim: n0n hackers threaten to leak 102 mn records - Beinsure**\nGoogle News: AU cyber incident - 18 Dec 2026, 3:30 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdTM1NnNKRlBVZkU0WUpWMWpYVWt0ekN1SFNzRHJJWXdEQXo4LU5uTmlrYUZ6NU1yOURUeHBkWnAxNFdqNUlkOS1hN2JrVnQyQnNPdkpXTEtsMmtjamN0S0l0Rk1JNlktdGk3clRobF8?oc=5>)",
+  "items": [
+   {
+    "org": "WA unphased by stockpile warnings amid cyber attack fears - The West Australian",
+    "date": "18 Dec 2026, 3:47 AM AEDT",
+    "summary": "WA unphased by stockpile warnings amid cyber attack fears The West Australian",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM3Bib3NPcHFMVnhidlV1R3l6NWFIRmpUNXA1VXduT09IQk13ZnQwRDJnQ1k3d0lhdXhXZEZqYlpUbGRNeTBCbDlrbWloSDVjLTNXOUFhalV5NHN2UElNUDJTaVhPY1BIOVhvRnphbTE1Qko3MmdzdmlxcE1YSEpuZmROZFFrMEZYNmFadUoxdjM1U3lmb1FkOWhzdUxJSlFfdEl4eWVuS1k0TjRsNEFSSVp5V2RKNkNYVWhyOHBzRUFxenF3Qlhoc3pkRVV0NHFxS0dSaklmZXdkZHFWMjBFWQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Amazon data breach claim: n0n hackers threaten to leak 102 mn records - Beinsure",
+    "date": "18 Dec 2026, 3:30 AM AEDT",
+    "summary": "Amazon data breach claim: n0n hackers threaten to leak 102 mn records Beinsure",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdTM1NnNKRlBVZkU0WUpWMWpYVWt0ekN1SFNzRHJJWXdEQXo4LU5uTmlrYUZ6NU1yOURUeHBkWnAxNFdqNUlkOS1hN2JrVnQyQnNPdkpXTEtsMmtjamN0S0l0Rk1JNlktdGk3clRobF8?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -1716,3 +1716,11 @@
 2026-12-18 05:30:59 AEDT  Fetched 47 items; 3 within 35m (0 older skipped).
 2026-12-18 05:30:59 AEDT  2 look like fresh Australian breach/cyber incidents.
 2026-12-18 05:30:59 AEDT  Review mode: keyword -> 2 new incident(s) to post.
+2026-12-18 06:01:00 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-18 06:01:00 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2026-12-18 06:01:00 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-18 06:01:01 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-18 06:01:01 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2026-12-18 06:01:03 AEDT  Fetched 48 items; 7 within 35m (0 older skipped).
+2026-12-18 06:01:03 AEDT  0 look like fresh Australian breach/cyber incidents.
+2026-12-18 06:01:03 AEDT  Nothing new within time window; staying silent.

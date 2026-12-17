@@ -3606,5 +3606,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T20:05:49+11:00",
+  "text": "**Australians urged to avoid panic buying amid cyber attacks - SBS**\nGoogle News: AU breaches - 17 Dec 2026, 7:36 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWJtbUtVMThwMFpKeVI4MDl3Znczb3p5M2d2WW1HdERmbjBGM21hVkNwcVd0UVMtbnBuTG53RkpubnpzbFRhN0NvMXZsZmFuaUpJRkIwaWhaQU1GdWk4RTJkMXZtczFaVUl3WE5sNTlicTA0RVF0cndoT2NBTThZUDdxTEZBVHZpSlRXM1FNSzRya2k3ZS04ZEFqQTNHVkJGN2ZvOQ?oc=5>)\n\n**Dutch watchdog warns AI driving '500 data breaches per week' - Yahoo Finance UK**\nGoogle News: AU breaches - 17 Dec 2026, 7:35 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3NMSlBDVWZpWEhtZVA3b3ZiR0FZSDJuR1ZTTU85SFpPNHo0TXVsQUJ6ZjlDLU8yTXU3bjFkNWVzOGVJQ3hHZmdLU2tJdUhlMHljYmZKZ0V1LVN2Q3lhSm9jU3MxVThmNXotaTMtNm9Bbm8xRlRJUndfSy1MRktGQmhkYjNOcFE?oc=5>)\n\n**New Zealand cyber attack advice: keep cash, water and food - Techish Kenya**\nGoogle News: AU breaches - 17 Dec 2026, 7:36 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMifEFVX3lxTE42TWJhZFdqUDNPWWd6ZWpERlNCVHJxdnBmZEVwTEJTX3pBb011T195SjVqSmtSQ3ZySnpVVVRJc2F0QnVDSzZidEpnemJadmMxZWZEMDRPQmFaUEJtLUJrWmg0XzBzR0NDdWxNS245Q1BIa2dWSmhMLWhlTkI?oc=5>)",
+  "items": [
+   {
+    "org": "Australians urged to avoid panic buying amid cyber attacks - SBS",
+    "date": "17 Dec 2026, 7:36 PM AEDT",
+    "summary": "Australians urged to avoid panic buying amid cyber attacks SBS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWJtbUtVMThwMFpKeVI4MDl3Znczb3p5M2d2WW1HdERmbjBGM21hVkNwcVd0UVMtbnBuTG53RkpubnpzbFRhN0NvMXZsZmFuaUpJRkIwaWhaQU1GdWk4RTJkMXZtczFaVUl3WE5sNTlicTA0RVF0cndoT2NBTThZUDdxTEZBVHZpSlRXM1FNSzRya2k3ZS04ZEFqQTNHVkJGN2ZvOQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Dutch watchdog warns AI driving '500 data breaches per week' - Yahoo Finance UK",
+    "date": "17 Dec 2026, 7:35 PM AEDT",
+    "summary": "Dutch watchdog warns AI driving '500 data breaches per week' Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3NMSlBDVWZpWEhtZVA3b3ZiR0FZSDJuR1ZTTU85SFpPNHo0TXVsQUJ6ZjlDLU8yTXU3bjFkNWVzOGVJQ3hHZmdLU2tJdUhlMHljYmZKZ0V1LVN2Q3lhSm9jU3MxVThmNXotaTMtNm9Bbm8xRlRJUndfSy1MRktGQmhkYjNOcFE?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "New Zealand cyber attack advice: keep cash, water and food - Techish Kenya",
+    "date": "17 Dec 2026, 7:36 PM AEDT",
+    "summary": "New Zealand cyber attack advice: keep cash, water and food Techish Kenya",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42TWJhZFdqUDNPWWd6ZWpERlNCVHJxdnBmZEVwTEJTX3pBb011T195SjVqSmtSQ3ZySnpVVVRJc2F0QnVDSzZidEpnemJadmMxZWZEMDRPQmFaUEJtLUJrWmg0XzBzR0NDdWxNS245Q1BIa2dWSmhMLWhlTkI?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

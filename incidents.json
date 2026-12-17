@@ -3352,5 +3352,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T11:31:01+11:00",
+  "text": "🔴 **Several Tasmanian government websites go offline**\nABC News (top) - 17 Dec 2026, 11:13 AM AEDT\n[Read article](<https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636>)",
+  "items": [
+   {
+    "org": "Several Tasmanian government websites go offline",
+    "date": "17 Dec 2026, 11:13 AM AEDT",
+    "summary": "The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian bu",
+    "url": "https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

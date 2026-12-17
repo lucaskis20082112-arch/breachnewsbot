@@ -3746,5 +3746,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T23:30:54+11:00",
+  "text": "**Loblaw Faces Two Class Action Lawsuits Over Data Breach - cwibc.co.id**\nGoogle News: AU breaches - 17 Dec 2026, 11:15 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZF9JVnVYaFdFdFdTOTJ2NFplU0kxUGotSnQxMjN4RlkzSWl1MVNMNERQSmsyVXJERXVqZ3U0MmZwZmt6am5SdVJ0R1pueTVOQ252dEIzMVRzeVBDLUQ4?oc=5>)\n\n**Universal Store Breach Exposes Order and Delivery Details - Gridinsoft**\nGoogle News: AU cyber incident - 17 Dec 2026, 11:04 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3M2lNdWxUa3VITjhTQmVBRmVQdU5OV0NQM1lLV2pvOWVzOXdrYlRQSVZVdVItbHhoc0RNU0c1Rmx0OFFEZlZoZEdfOTFEY1k3WVNta01tZUY0ZHlGbnV4S1FlY3lTSG8?oc=5>)",
+  "items": [
+   {
+    "org": "Loblaw Faces Two Class Action Lawsuits Over Data Breach - cwibc.co.id",
+    "date": "17 Dec 2026, 11:15 PM AEDT",
+    "summary": "Loblaw Faces Two Class Action Lawsuits Over Data Breach cwibc.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZF9JVnVYaFdFdFdTOTJ2NFplU0kxUGotSnQxMjN4RlkzSWl1MVNMNERQSmsyVXJERXVqZ3U0MmZwZmt6am5SdVJ0R1pueTVOQ252dEIzMVRzeVBDLUQ4?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Universal Store Breach Exposes Order and Delivery Details - Gridinsoft",
+    "date": "17 Dec 2026, 11:04 PM AEDT",
+    "summary": "Universal Store Breach Exposes Order and Delivery Details Gridinsoft",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3M2lNdWxUa3VITjhTQmVBRmVQdU5OV0NQM1lLV2pvOWVzOXdrYlRQSVZVdVItbHhoc0RNU0c1Rmx0OFFEZlZoZEdfOTFEY1k3WVNta01tZUY0ZHlGbnV4S1FlY3lTSG8?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

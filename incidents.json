@@ -3528,5 +3528,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-17T16:30:54+11:00",
+  "text": "**Woolworths Extends Cyberattack Recovery as Online Services Face Delays - www.suaralandak.co.id**\nGoogle News: AU cyber incident - 17 Dec 2026, 4:02 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZi12Z3ZDV1o0c2hPSEFnV18tblNjZkl4ajZHenhPQU5CbDlkUjBpZHM0c1B2TzJYQU56XzZEak1EdjBQNk56bk42V1BxMWZrSjRubVlaaHJnSHlhMUFUSm1vMFNjVGpZemNBTGNVYjRkNExBSVpnc1VZTQ?oc=5>)\n\n🔴 **Full extent of Victorian health data breaches being investigated**\nABC News (top) - 17 Dec 2026, 4:08 PM AEDT\n[Read article](<https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898>)",
+  "items": [
+   {
+    "org": "Woolworths Extends Cyberattack Recovery as Online Services Face Delays - www.suaralandak.co.id",
+    "date": "17 Dec 2026, 4:02 PM AEDT",
+    "summary": "Woolworths Extends Cyberattack Recovery as Online Services Face Delays www.suaralandak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZi12Z3ZDV1o0c2hPSEFnV18tblNjZkl4ajZHenhPQU5CbDlkUjBpZHM0c1B2TzJYQU56XzZEak1EdjBQNk56bk42V1BxMWZrSjRubVlaaHJnSHlhMUFUSm1vMFNjVGpZemNBTGNVYjRkNExBSVpnc1VZTQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Full extent of Victorian health data breaches being investigated",
+    "date": "17 Dec 2026, 4:08 PM AEDT",
+    "summary": "Cyber experts warn more hacks of health providers are inevitable unless organisations change the way they approach data security.",
+    "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -3896,5 +3896,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-18T05:31:00+11:00",
+  "text": "**Coles' November breach believed to be first known AI-assisted hack - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 18 Dec 2026, 5:00 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5>)\n\n🔴 **Officials say a hacker posing as IT support stole more than 17,000 government and health files - Insurance Business**\nGoogle News: AU breaches - 18 Dec 2026, 5:26 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbV9xVFZDQ1p3Rm5BdUNrMGgtcFVCdlR6cllYbUQwNjdEQ1dBWHhybWpFVV9Da1p2NDVfYzQ2OHhxRllNYXZxNVEyQXJ1N3hlOEx0UUVpMkxEZTNrOENhMDNNZVlrV1ZSV2ZzaEJmem9GXzJnUVA4TW9tMTdMMFUtWnNNOG55OU1ZTFh4M0lnUEg2Wm1HVFExb1BwMzBHSjZoY25PTUJxS0xYZklZVFp6SjlTaEtHTjM2RVdTRDVydUdyc0dYZTlmWHFiWHRRdWlWM1lhZmlId0U4R1R3ZVloRC1JYWs0V2x6QVJSTw?oc=5>)",
+  "items": [
+   {
+    "org": "Coles' November breach believed to be first known AI-assisted hack - ABC News & Headlines – Australian Broadcasting Corporation",
+    "date": "18 Dec 2026, 5:00 AM AEDT",
+    "summary": "Coles' November breach believed to be first known AI-assisted hack ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Officials say a hacker posing as IT support stole more than 17,000 government and health files - Insurance Business",
+    "date": "18 Dec 2026, 5:26 AM AEDT",
+    "summary": "Officials say a hacker posing as IT support stole more than 17,000 government and health files Insurance Business",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbV9xVFZDQ1p3Rm5BdUNrMGgtcFVCdlR6cllYbUQwNjdEQ1dBWHhybWpFVV9Da1p2NDVfYzQ2OHhxRllNYXZxNVEyQXJ1N3hlOEx0UUVpMkxEZTNrOENhMDNNZVlrV1ZSV2ZzaEJmem9GXzJnUVA4TW9tMTdMMFUtWnNNOG55OU1ZTFh4M0lnUEg2Wm1HVFExb1BwMzBHSjZoY25PTUJxS0xYZklZVFp6SjlTaEtHTjM2RVdTRDVydUdyc0dYZTlmWHFiWHRRdWlWM1lhZmlId0U4R1R3ZVloRC1JYWs0V2x6QVJSTw?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

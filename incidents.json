@@ -4434,5 +4434,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-19T07:01:12+11:00",
+  "text": "**AMP stock faces data breach affecting nearly 4,950 people - AD HOC NEWS**\nGoogle News: AU breaches - 19 Dec 2026, 6:36 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMivAFBVV95cUxPVFJ1OExiRjVNTWJMdWExb21LOVV5M2tfSGQxLWV5UzZWWkgwUjhRUEQ2NXJyVEp5emlIQk41VmtEdUQ0YmkweGNYa2JoR0tRX2gxUEp5dGZvSVNWVm5OcTZuOUhjSGpadVdWeXNlSVhXRk0xZDhsWTV3UUs2ak45SUtKczFlT0xsZzRwZTUxeVg3NGQ0dUQxSF9sSHZFZWNiZWhLc1pnMHZVSExDWnVZZlNvTHB4LWFMMkhLVQ?oc=5>)\n\n🔴 **US State Department Takes Systems Offline After Potential Cyber Incident - International Business Times**\nGovt / councils / hospitals - 19 Dec 2026, 6:56 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMib0FVX3lxTE5Sd0t3emN5OG0wbzRnRDVOWlI3N09wNWdLcG5kZXlRN0xRWC1HV05rZE52V3dhdENyMU9DMFRFQVhXRDV1VFBTMlpwZW5hbURRNndNWmw2dFlKZ0ZHTmVhWU1VbHcxYWFCbjFJalhCMA?oc=5>)",
+  "items": [
+   {
+    "org": "AMP stock faces data breach affecting nearly 4,950 people - AD HOC NEWS",
+    "date": "19 Dec 2026, 6:36 AM AEDT",
+    "summary": "AMP stock faces data breach affecting nearly 4,950 people AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVFJ1OExiRjVNTWJMdWExb21LOVV5M2tfSGQxLWV5UzZWWkgwUjhRUEQ2NXJyVEp5emlIQk41VmtEdUQ0YmkweGNYa2JoR0tRX2gxUEp5dGZvSVNWVm5OcTZuOUhjSGpadVdWeXNlSVhXRk0xZDhsWTV3UUs2ak45SUtKczFlT0xsZzRwZTUxeVg3NGQ0dUQxSF9sSHZFZWNiZWhLc1pnMHZVSExDWnVZZlNvTHB4LWFMMkhLVQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "US State Department Takes Systems Offline After Potential Cyber Incident - International Business Times",
+    "date": "19 Dec 2026, 6:56 AM AEDT",
+    "summary": "US State Department Takes Systems Offline After Potential Cyber Incident International Business Times",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Sd0t3emN5OG0wbzRnRDVOWlI3N09wNWdLcG5kZXlRN0xRWC1HV05rZE52V3dhdENyMU9DMFRFQVhXRDV1VFBTMlpwZW5hbURRNndNWmw2dFlKZ0ZHTmVhWU1VbHcxYWFCbjFJalhCMA?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

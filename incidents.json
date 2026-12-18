@@ -4240,5 +4240,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-18T19:31:04+11:00",
+  "text": "🔴 **Breaking: Nearly 5,000 people affected by AMP Bank cyber attack - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 18 Dec 2026, 6:58 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEI4cU9LWG1QcXRYZk1jWkNUZVoybnVocTRWbl9kV3FjTzh5clViSFZXSldYZVpCXzloY0JSNXZtNWdod1FBMWxMbURUN19CeGNjUGluY1k2TjY5SW5jTG1CRWRVRHY2SGxrNzRKZ1M1TDYweHBRMlhET2JhS1dIY2NQZl9nSHhJdkhZRGlqMFQzYW5LbTlyVTlVYUdqaTY4TWNXaDJB?oc=5>)\n\n**Inghams Group (ASX:ING) Withdraws Its Earnings Guidance After a Customer Cyber Incident - Kalkine Media**\nGoogle News: AU cyber incident - 18 Dec 2026, 7:10 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMixwFBVV95cUxPUzJfSEhuZlNmSGlocE5neVVfMnA2MDMxczcyX0h1OWd6SFF5SnZQakhTSlcyWkViSWtzMk5tZUVoTnV5ZGlwVzE4YjRpbWNvQU9xajNxU2t0LUxLTVAwcWZtek9mTTNSaVZ2eTY3SXhva3ZETm03YlBlYndMcXJOMTdwaHhwbUFwcThUVWNvUTZJRzNrenQtYXQ0cFJuS2pidDF4M1J3bVluWE1FSEJFbDlxYk5KUFE3aEVMcExrX0FPeUxHWEpz?oc=5>)\n\n**Sunshine Coast Council cyber breach: Scammer takes 3000 files - The Courier Mail**\nGovt / councils / hospitals - 18 Dec 2026, 7:03 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeTNJdGk0THkxYmtkMGFfZmU0Z3h6c254SHVaalJvZnczd0JLSk5aU0dfYVh2WXJmaVZpdVM5SVRpT1UzdERFTjRvQ3BQdG5adzFoLTgwMFlIRHRldzRpTHN5a3lKQzdBNm9vSm12U1RLbHh1eXQybVc1WWJid1lTQnBDR05lSDFwdVdON3VVa25weWgyTDktMHM1UVVHOVMtdmN6SFpRaDFzeTlELXJPN3o1WEh4ajZ4SjJrcHpkTFNZM21YOGhGNHpSWUc1R2I3TDlxV0NHS043WHkxLTBLVndUbVhPX0xTU1JjSUkxa1Q1VlctYVUtS3VCNWx3cHc?oc=5>)",
+  "items": [
+   {
+    "org": "Breaking: Nearly 5,000 people affected by AMP Bank cyber attack - ABC News & Headlines – Australian Broadcasting Corporation",
+    "date": "18 Dec 2026, 6:58 PM AEDT",
+    "summary": "Breaking: Nearly 5,000 people affected by AMP Bank cyber attack ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEI4cU9LWG1QcXRYZk1jWkNUZVoybnVocTRWbl9kV3FjTzh5clViSFZXSldYZVpCXzloY0JSNXZtNWdod1FBMWxMbURUN19CeGNjUGluY1k2TjY5SW5jTG1CRWRVRHY2SGxrNzRKZ1M1TDYweHBRMlhET2JhS1dIY2NQZl9nSHhJdkhZRGlqMFQzYW5LbTlyVTlVYUdqaTY4TWNXaDJB?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Inghams Group (ASX:ING) Withdraws Its Earnings Guidance After a Customer Cyber Incident - Kalkine Media",
+    "date": "18 Dec 2026, 7:10 PM AEDT",
+    "summary": "Inghams Group (ASX:ING) Withdraws Its Earnings Guidance After a Customer Cyber Incident Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUzJfSEhuZlNmSGlocE5neVVfMnA2MDMxczcyX0h1OWd6SFF5SnZQakhTSlcyWkViSWtzMk5tZUVoTnV5ZGlwVzE4YjRpbWNvQU9xajNxU2t0LUxLTVAwcWZtek9mTTNSaVZ2eTY3SXhva3ZETm03YlBlYndMcXJOMTdwaHhwbUFwcThUVWNvUTZJRzNrenQtYXQ0cFJuS2pidDF4M1J3bVluWE1FSEJFbDlxYk5KUFE3aEVMcExrX0FPeUxHWEpz?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Sunshine Coast Council cyber breach: Scammer takes 3000 files - The Courier Mail",
+    "date": "18 Dec 2026, 7:03 PM AEDT",
+    "summary": "Sunshine Coast Council cyber breach: Scammer takes 3000 files The Courier Mail",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeTNJdGk0THkxYmtkMGFfZmU0Z3h6c254SHVaalJvZnczd0JLSk5aU0dfYVh2WXJmaVZpdVM5SVRpT1UzdERFTjRvQ3BQdG5adzFoLTgwMFlIRHRldzRpTHN5a3lKQzdBNm9vSm12U1RLbHh1eXQybVc1WWJid1lTQnBDR05lSDFwdVdON3VVa25weWgyTDktMHM1UVVHOVMtdmN6SFpRaDFzeTlELXJPN3o1WEh4ajZ4SjJrcHpkTFNZM21YOGhGNHpSWUc1R2I3TDlxV0NHS043WHkxLTBLVndUbVhPX0xTU1JjSUkxa1Q1VlctYVUtS3VCNWx3cHc?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

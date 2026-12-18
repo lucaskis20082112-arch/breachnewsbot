@@ -4140,5 +4140,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-18T16:01:11+11:00",
+  "text": "**Data breach contained: union - Australian Journal of Pharmacy**\nGoogle News: AU breaches - 18 Dec 2026, 3:30 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YSlFoaU1LdS1zOXR4enZ6WjBZREJEQmtfYnktRU1mQ0o4aWJibWJNbUFoTl9xTktoTkxHUzBveWVEN1ZVZlJpMVlRWUhwNXlZTVNrNnZMMHhDdmpVU2ZJdlFn?oc=5>)\n\n**Suppliers scramble as Woolworths cyber attack causes chaos - Fruitnet**\nGoogle News: AU breaches - 18 Dec 2026, 3:49 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ctX0lfYmlfMzc5Y2xNejhKTUlYeTcyeFIyTnVxYk1Ud0FobXJUdExuVTcxZVVWYVF1b29KZG40dlNrZ1JZS3lQUDdkU0pVSm9KT3JLaXY3b3Y3OEZ5anZTMU5ySG02X2hIY0wxY0VFVllWeXRnVkd3cWt1S2dvck5HQnFBMGd0NXZDRUstemNnZHVRNHZBQzlJN2ZVZUU?oc=5>)",
+  "items": [
+   {
+    "org": "Data breach contained: union - Australian Journal of Pharmacy",
+    "date": "18 Dec 2026, 3:30 PM AEDT",
+    "summary": "Data breach contained: union Australian Journal of Pharmacy",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YSlFoaU1LdS1zOXR4enZ6WjBZREJEQmtfYnktRU1mQ0o4aWJibWJNbUFoTl9xTktoTkxHUzBveWVEN1ZVZlJpMVlRWUhwNXlZTVNrNnZMMHhDdmpVU2ZJdlFn?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Suppliers scramble as Woolworths cyber attack causes chaos - Fruitnet",
+    "date": "18 Dec 2026, 3:49 PM AEDT",
+    "summary": "Suppliers scramble as Woolworths cyber attack causes chaos Fruitnet",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ctX0lfYmlfMzc5Y2xNejhKTUlYeTcyeFIyTnVxYk1Ud0FobXJUdExuVTcxZVVWYVF1b29KZG40dlNrZ1JZS3lQUDdkU0pVSm9KT3JLaXY3b3Y3OEZ5anZTMU5ySG02X2hIY0wxY0VFVllWeXRnVkd3cWt1S2dvck5HQnFBMGd0NXZDRUstemNnZHVRNHZBQzlJN2ZVZUU?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

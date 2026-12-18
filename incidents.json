@@ -4126,5 +4126,19 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-18T15:31:02+11:00",
+  "text": "**AMP says third-party breach exposed data of nearly 4,950 individuals - The Mighty 790 KFGO**\nGoogle News: AU cyber incident - 18 Dec 2026, 3:30 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkFMb1RqOFN0VFFoTW81WENXaG5YZFNpSTFKQldnN0RJYmhDOWVHWHRPQnBGUGZNVG90VncwbUdKVjNUYnpxMjZTaERtb2dReVlIeFFqR19renJMYWNoWEgxeHNuaFBGaUdVcFA4WW9Kd09ndDQ3cVJwVWQteGFXQTJDY0xKem9Iamc4SWFhRGh4c1MzUDFCdG5BTlk?oc=5>)",
+  "items": [
+   {
+    "org": "AMP says third-party breach exposed data of nearly 4,950 individuals - The Mighty 790 KFGO",
+    "date": "18 Dec 2026, 3:30 PM AEDT",
+    "summary": "AMP says third-party breach exposed data of nearly 4,950 individuals The Mighty 790 KFGO",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkFMb1RqOFN0VFFoTW81WENXaG5YZFNpSTFKQldnN0RJYmhDOWVHWHRPQnBGUGZNVG90VncwbUdKVjNUYnpxMjZTaERtb2dReVlIeFFqR19renJMYWNoWEgxeHNuaFBGaUdVcFA4WW9Kd09ndDQ3cVJwVWQteGFXQTJDY0xKem9Iamc4SWFhRGh4c1MzUDFCdG5BTlk?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

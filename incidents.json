@@ -4328,5 +4328,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-19T00:01:09+11:00",
+  "text": "🔴 **Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit - www.mltzm.com**\nGoogle News: AU breaches - 18 Dec 2026, 11:33 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE4xUzZRZTJoTy1CcEhLajc3N1A1VXVqSGZ2ZFZuclpqQ29Eck9lOHhsMWR5V3A1MXdtVDBucmJjX0d1TUZE?oc=5>)\n\n🔴 **Alberta government data breach: SIN and health numbers posted online, what residents should do now - www.mltzm.com**\nGoogle News: AU breaches - 18 Dec 2026, 11:30 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE1fencwMXJNcVpLZ1lUcE5jRXluaXFwZmowdGxoSjFGT3Znekt4NG5ZUGR0OS1GZ19DOElfckxkS2dmcVZP?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit - www.mltzm.com",
+    "date": "18 Dec 2026, 11:33 PM AEDT",
+    "summary": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xUzZRZTJoTy1CcEhLajc3N1A1VXVqSGZ2ZFZuclpqQ29Eck9lOHhsMWR5V3A1MXdtVDBucmJjX0d1TUZE?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Alberta government data breach: SIN and health numbers posted online, what residents should do now - www.mltzm.com",
+    "date": "18 Dec 2026, 11:30 PM AEDT",
+    "summary": "Alberta government data breach: SIN and health numbers posted online, what residents should do now www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1fencwMXJNcVpLZ1lUcE5jRXluaXFwZmowdGxoSjFGT3Znekt4NG5ZUGR0OS1GZ19DOElfckxkS2dmcVZP?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

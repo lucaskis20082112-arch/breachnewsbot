@@ -4770,5 +4770,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-19T22:31:00+11:00",
+  "text": "**Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories - International Business Times, Singapore Edition**\nGoogle News: AU breaches - 19 Dec 2026, 10:11 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2VQMWRWRmtWX18xRUE2Y2NPM1g5TllNMUxiOURMdUxRNlJIOW9tdlpFNFl5TUI2cTU0V2NHeVB5RjQzMDdaR0ZERFV4VFU4WmN0QVV5NXVEMlpDM0JyV3Q5QTBVUnB3ZU9UYmZSdTd2VDhkeEtMVkVlZ0VPdzNTdUQ2bXhQQllQRG43VWxjbldleUdRTXhvWHE3bGJXRmFvZWtPWG5qMA?oc=5>)\n\n**Australian retailers Kmart and Aldi hit by cyberattacks - NewsBytes**\nGoogle News: AU breaches - 19 Dec 2026, 9:59 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXNqX3VlakRJcy1aaDFhelZsX3JGbG9SVXk1OTJfcGZiQ2tDLV9vaHhEdnRuWVRxS2ZqT0U5WkhPQ3FFVEJOM0xqRXdDdEdSUmo2RVNCVVJKU014Y2dhbXZEZFlIV2hqaU9ycWYyTzNhWVY0LS1tT2VheGhzX25Ha1hIVk9DMUJrd3kzTkFHY2VVVU1leV9qVkJvT0Z2QW1kcnplcExDN0lGV3A4bnRuUERMVVdCZXU3RENXcmRB?oc=5>)",
+  "items": [
+   {
+    "org": "Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories - International Business Times, Singapore Edition",
+    "date": "19 Dec 2026, 10:11 PM AEDT",
+    "summary": "Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories International Business Times, Singapore Edition",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2VQMWRWRmtWX18xRUE2Y2NPM1g5TllNMUxiOURMdUxRNlJIOW9tdlpFNFl5TUI2cTU0V2NHeVB5RjQzMDdaR0ZERFV4VFU4WmN0QVV5NXVEMlpDM0JyV3Q5QTBVUnB3ZU9UYmZSdTd2VDhkeEtMVkVlZ0VPdzNTdUQ2bXhQQllQRG43VWxjbldleUdRTXhvWHE3bGJXRmFvZWtPWG5qMA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australian retailers Kmart and Aldi hit by cyberattacks - NewsBytes",
+    "date": "19 Dec 2026, 9:59 PM AEDT",
+    "summary": "Australian retailers Kmart and Aldi hit by cyberattacks NewsBytes",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXNqX3VlakRJcy1aaDFhelZsX3JGbG9SVXk1OTJfcGZiQ2tDLV9vaHhEdnRuWVRxS2ZqT0U5WkhPQ3FFVEJOM0xqRXdDdEdSUmo2RVNCVVJKU014Y2dhbXZEZFlIV2hqaU9ycWYyTzNhWVY0LS1tT2VheGhzX25Ha1hIVk9DMUJrd3kzTkFHY2VVVU1leV9qVkJvT0Z2QW1kcnplcExDN0lGV3A4bnRuUERMVVdCZXU3RENXcmRB?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

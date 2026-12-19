@@ -4618,5 +4618,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-19T12:31:04+11:00",
+  "text": "**Sydney Coffee Roaster Pablo & Rusty’s Swept Up In Global Yotpo Data Breach - SMBtech**\nGoogle News: AU breaches - 19 Dec 2026, 12:03 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0Q3TmRzREY1bkRRVGR5NGE5NEJKXzlIa1RUQUdiMmN1QXBYSE55NU5vQk1SczJIZDBKSmNBRXo5NWlCazRsaUJfSWhESVY3bGpiX0VHNW5IUHdPdTMxNHRFdW1yRXlkR0E3RGJSMFFtTTRLcFV3MU1WVEh0UTg0OHBKSGtCS3loNlRqRXZfZkZXcGFsdXhTcTZ3ZVA?oc=5>)\n\n**Kmart and Patagonia latest retailers caught up in Aussie cyberattacks - Daily Mail**\nGoogle News: AU breaches - 19 Dec 2026, 12:08 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMingFBVV95cUxPcDFkbUlWOGg4RWVuOXRWNERYYXhKRmNVSjdKZDJteDVCZ2d6NzZLTWRJQURIa1JGTkR1M1BsV0RaVlZKVVB1MnMtZHBzYnBXRDFlZ0Q3RlE5MU1zdzB6OE9YR1h3WWFxNWZUazNvMzl1ZVdhNlJ4MFhYYUdwdGpuNTREUjMtTUI5VGRxbWUzcFd4VGU5Z2tJcmMtdngydw?oc=5>)",
+  "items": [
+   {
+    "org": "Sydney Coffee Roaster Pablo & Rusty’s Swept Up In Global Yotpo Data Breach - SMBtech",
+    "date": "19 Dec 2026, 12:03 PM AEDT",
+    "summary": "Sydney Coffee Roaster Pablo & Rusty’s Swept Up In Global Yotpo Data Breach SMBtech",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0Q3TmRzREY1bkRRVGR5NGE5NEJKXzlIa1RUQUdiMmN1QXBYSE55NU5vQk1SczJIZDBKSmNBRXo5NWlCazRsaUJfSWhESVY3bGpiX0VHNW5IUHdPdTMxNHRFdW1yRXlkR0E3RGJSMFFtTTRLcFV3MU1WVEh0UTg0OHBKSGtCS3loNlRqRXZfZkZXcGFsdXhTcTZ3ZVA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Kmart and Patagonia latest retailers caught up in Aussie cyberattacks - Daily Mail",
+    "date": "19 Dec 2026, 12:08 PM AEDT",
+    "summary": "Kmart and Patagonia latest retailers caught up in Aussie cyberattacks Daily Mail",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDFkbUlWOGg4RWVuOXRWNERYYXhKRmNVSjdKZDJteDVCZ2d6NzZLTWRJQURIa1JGTkR1M1BsV0RaVlZKVVB1MnMtZHBzYnBXRDFlZ0Q3RlE5MU1zdzB6OE9YR1h3WWFxNWZUazNvMzl1ZVdhNlJ4MFhYYUdwdGpuNTREUjMtTUI5VGRxbWUzcFd4VGU5Z2tJcmMtdngydw?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

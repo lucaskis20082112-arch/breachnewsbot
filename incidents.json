@@ -4748,5 +4748,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-19T21:31:05+11:00",
+  "text": "🔴 **Alberta data breach exposes social insurance and health care numbers of some residents - www.mltzm.com**\nGoogle News: AU breaches - 19 Dec 2026, 9:03 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE1sRGxZMWVPZ2FBMjNTdGo2d2lWWnpxclZ2LXBuLWJnNFl0V1pYWFF0WXo3SDFFOENESEk2TDZ0TGFkdm05?oc=5>)\n\n🔴 **Seedly hit by data breach incident, some users' financial information leaked, Singapore News - AsiaOne.com**\nGoogle News: AU cyber incident - 19 Dec 2026, 9:03 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVlZIZUpWaXRtcWhyMDhhYTlTYURzRjYyYzIwRTlvR2g3SUJwbGk1MXVVcFZrZ2NwQUZ3bkdWaFBxTVFGa0lpaHVFRFg5TkxOTXBuUENPV0tYQUxWdm43c2RtX1ZEd3FtTHN0dEhlMzNDWFhsQUZEcGxiSVZmdw?oc=5>)",
+  "items": [
+   {
+    "org": "Alberta data breach exposes social insurance and health care numbers of some residents - www.mltzm.com",
+    "date": "19 Dec 2026, 9:03 PM AEDT",
+    "summary": "Alberta data breach exposes social insurance and health care numbers of some residents www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sRGxZMWVPZ2FBMjNTdGo2d2lWWnpxclZ2LXBuLWJnNFl0V1pYWFF0WXo3SDFFOENESEk2TDZ0TGFkdm05?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Seedly hit by data breach incident, some users' financial information leaked, Singapore News - AsiaOne.com",
+    "date": "19 Dec 2026, 9:03 PM AEDT",
+    "summary": "Seedly hit by data breach incident, some users' financial information leaked, Singapore News AsiaOne.com",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVlZIZUpWaXRtcWhyMDhhYTlTYURzRjYyYzIwRTlvR2g3SUJwbGk1MXVVcFZrZ2NwQUZ3bkdWaFBxTVFGa0lpaHVFRFg5TkxOTXBuUENPV0tYQUxWdm43c2RtX1ZEd3FtTHN0dEhlMzNDWFhsQUZEcGxiSVZmdw?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

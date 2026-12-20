@@ -5348,5 +5348,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-20T21:01:05+11:00",
+  "text": "🔴 **Australia’s home affairs department hit by cyberattack amid wave of breaches - The Independent**\nGoogle News: AU breaches - 20 Dec 2026, 8:43 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3IzNHlCVFJOZEtSUUwwR2RKLTJ6QWJSTU5SSDJQLXhfU2gtcGx2NmZhNDNKWjduVF9PLThiTkt5cTU1MFlYM0pOZUFXdzVxcFVwWmhTYlR6ZHlJeGdtWjJtUU5wTWotdDBuWVJORlhIdTBYeU1VV05QZjRpN25DM1JPbjRKZHpTNlduRUNPdWR1MW5aemhMekNZMVZwYWRFZzd3UVhaOFZIOUc1RjR0ZTl3?oc=5>)\n\n🔴 **Australia Investigates Cyberattack on Home Affairs Department - www.suaralandak.co.id**\nGoogle News: AU cyber incident - 20 Dec 2026, 8:31 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZXRzSnpQMVRpWVJ5MF9vS01PZE91UHA3SzkxNDkyZmVfcHNnVjdwV3FOZHU3TXBuSTFLU05oWUo1N2JYQ1V6SklGcXhxZTZPaU4tSnRSN0wxY2Rrb1NnZTlOQVRrZXJsTnVNcjU5UGpia0RuZEE?oc=5>)\n\n**Cyber Attacks in Australia: Home Affairs Takes Services Offline After Kmart and Aldi Incidents - Aktualita.co**\nGoogle News: AU cyber incident - 20 Dec 2026, 8:44 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0NYRzBIazc3bTd4S3ZTbmRnaGU0OU5nQWlsV0E3bnlVNDBlR0dHUmdFay1kY3B0dm8yQ0lIV2Q1aG5jbGJrbTNZTW1ycThvQW9UZ1I4X0g1TWFGODdWR09sYmRpV0pONnhfenZmbURVOTBDUFg0eldpd0ltQVNYM1RKTQ?oc=5>)",
+  "items": [
+   {
+    "org": "Australia’s home affairs department hit by cyberattack amid wave of breaches - The Independent",
+    "date": "20 Dec 2026, 8:43 PM AEDT",
+    "summary": "Australia’s home affairs department hit by cyberattack amid wave of breaches The Independent",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3IzNHlCVFJOZEtSUUwwR2RKLTJ6QWJSTU5SSDJQLXhfU2gtcGx2NmZhNDNKWjduVF9PLThiTkt5cTU1MFlYM0pOZUFXdzVxcFVwWmhTYlR6ZHlJeGdtWjJtUU5wTWotdDBuWVJORlhIdTBYeU1VV05QZjRpN25DM1JPbjRKZHpTNlduRUNPdWR1MW5aemhMekNZMVZwYWRFZzd3UVhaOFZIOUc1RjR0ZTl3?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Australia Investigates Cyberattack on Home Affairs Department - www.suaralandak.co.id",
+    "date": "20 Dec 2026, 8:31 PM AEDT",
+    "summary": "Australia Investigates Cyberattack on Home Affairs Department www.suaralandak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZXRzSnpQMVRpWVJ5MF9vS01PZE91UHA3SzkxNDkyZmVfcHNnVjdwV3FOZHU3TXBuSTFLU05oWUo1N2JYQ1V6SklGcXhxZTZPaU4tSnRSN0wxY2Rrb1NnZTlOQVRrZXJsTnVNcjU5UGpia0RuZEE?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Cyber Attacks in Australia: Home Affairs Takes Services Offline After Kmart and Aldi Incidents - Aktualita.co",
+    "date": "20 Dec 2026, 8:44 PM AEDT",
+    "summary": "Cyber Attacks in Australia: Home Affairs Takes Services Offline After Kmart and Aldi Incidents Aktualita.co",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0NYRzBIazc3bTd4S3ZTbmRnaGU0OU5nQWlsV0E3bnlVNDBlR0dHUmdFay1kY3B0dm8yQ0lIV2Q1aG5jbGJrbTNZTW1ycThvQW9UZ1I4X0g1TWFGODdWR09sYmRpV0pONnhfenZmbURVOTBDUFg0eldpd0ltQVNYM1RKTQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

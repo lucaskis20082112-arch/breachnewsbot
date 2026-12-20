@@ -4948,5 +4948,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-20T13:01:15+11:00",
+  "text": "**Australia’s Home Affairs hit by cyber attack on online services - Reuters**\nGoogle News: AU breaches - 20 Dec 2026, 12:39 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5>)\n\n🔴 **Australia’s Home Affairs Department hit by cyber attack - ODT**\nGoogle News: AU breaches - 20 Dec 2026, 12:41 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0dLZkdRMDdJTkk3NjdqTWxjRzRDT2l1X1preXNqZ0hUeFVQaVdvMm1DZ1hFUlBIWlJHTWdqV2p3ZGJOYXo0ckZyRm5mU1ZCUDdCckFOTkd3NEROM0NXekU0VWhrZ1FHaHdBQXdnczZCSDE0V24xaTVIX3ppZUJwdnNhQVFGeGY4QnJjcTRIc1p6a2xoNFhTaWlPUnI?oc=5>)\n\n**Home Affairs takes some online services offline after 'cyber incident' - SBS**\nGoogle News: AU cyber incident - 20 Dec 2026, 12:44 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1U0Y1drRnhJMDN6WkF4QUdHMkZ0Z0d3Ny1BYXU1cFNMam5BOGNrc3lfNFlZR01VZFZSbmpDWWtxelM5NTAwYmpLMXZGTC1sMk53cWh0NlB5SFRmNTdqM211dWoxWFkyTlJEc210a1RDNkd1UXI4Q05ndTRRZzdYbTZQQ1lVLXNjWWx6dkswMmRqZmhrdENGNHVvVFVRclNIbHJKMmxYdl92WVlYRmVkYzVNQU4?oc=5>)",
+  "items": [
+   {
+    "org": "Australia’s Home Affairs hit by cyber attack on online services - Reuters",
+    "date": "20 Dec 2026, 12:39 PM AEDT",
+    "summary": "Australia’s Home Affairs hit by cyber attack on online services Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia’s Home Affairs Department hit by cyber attack - ODT",
+    "date": "20 Dec 2026, 12:41 PM AEDT",
+    "summary": "Australia’s Home Affairs Department hit by cyber attack ODT",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0dLZkdRMDdJTkk3NjdqTWxjRzRDT2l1X1preXNqZ0hUeFVQaVdvMm1DZ1hFUlBIWlJHTWdqV2p3ZGJOYXo0ckZyRm5mU1ZCUDdCckFOTkd3NEROM0NXekU0VWhrZ1FHaHdBQXdnczZCSDE0V24xaTVIX3ppZUJwdnNhQVFGeGY4QnJjcTRIc1p6a2xoNFhTaWlPUnI?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Home Affairs takes some online services offline after 'cyber incident' - SBS",
+    "date": "20 Dec 2026, 12:44 PM AEDT",
+    "summary": "Home Affairs takes some online services offline after 'cyber incident' SBS",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1U0Y1drRnhJMDN6WkF4QUdHMkZ0Z0d3Ny1BYXU1cFNMam5BOGNrc3lfNFlZR01VZFZSbmpDWWtxelM5NTAwYmpLMXZGTC1sMk53cWh0NlB5SFRmNTdqM211dWoxWFkyTlJEc210a1RDNkd1UXI4Q05ndTRRZzdYbTZQQ1lVLXNjWWx6dkswMmRqZmhrdENGNHVvVFVRclNIbHJKMmxYdl92WVlYRmVkYzVNQU4?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

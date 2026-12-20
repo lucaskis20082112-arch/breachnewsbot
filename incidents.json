@@ -5630,5 +5630,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-21T07:55:20+11:00",
+  "text": "**Global Data Breach Snares Some of the World’s Biggest Brands - Inc.com**\nGoogle News: AU breaches - 21 Dec 2026, 7:37 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjJaUFkyaFFFeTR1R0pmZ0Q2UzhzeFJZSUNjMkczRWNnQkVma2pLVkpoWDVyQUJObmJISkM5bmx1QjY3a1pjdzdHdG1BNnZ0dy1aWUJoVVFfa0lVNVpnVldRcEFSRnl4ZUtkc01aNzU0d09VQnJqY1FlZWVLc3dnSDRMQ0VuVjNJamFyYnM1SDItTzJ3SjFmdzNDUm5wYVAzSVlR?oc=5>)\n\n🔴 **Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine**\nGovt / councils / hospitals - 21 Dec 2026, 7:40 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjRzdWRYUFJCbWttVEhxWmRKbS1QYWVhdms0RWxCb0JLOVdsMUh5TklqOC1HeDRydURMdGhqRVBaS0twZUV5WWE5N3AyejFYQnBmdUhYT0VTWUZCQmY4dUpidV9GTlBFR1RyRzhnRnVISlFRYkMtS2E4ZWZ5NmJrY1h5MENZbXpqUDY3OThPTEpxQ2FySkhrT2VHZEU4bTJlbHh3cjRudnNCNjAzVUQ0?oc=5>)",
+  "items": [
+   {
+    "org": "Global Data Breach Snares Some of the World’s Biggest Brands - Inc.com",
+    "date": "21 Dec 2026, 7:37 AM AEDT",
+    "summary": "Global Data Breach Snares Some of the World’s Biggest Brands Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjJaUFkyaFFFeTR1R0pmZ0Q2UzhzeFJZSUNjMkczRWNnQkVma2pLVkpoWDVyQUJObmJISkM5bmx1QjY3a1pjdzdHdG1BNnZ0dy1aWUJoVVFfa0lVNVpnVldRcEFSRnl4ZUtkc01aNzU0d09VQnJqY1FlZWVLc3dnSDRMQ0VuVjNJamFyYnM1SDItTzJ3SjFmdzNDUm5wYVAzSVlR?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine",
+    "date": "21 Dec 2026, 7:40 AM AEDT",
+    "summary": "Home Affairs Cyber Incident Forces Government Services Offline Australian Cyber Security Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjRzdWRYUFJCbWttVEhxWmRKbS1QYWVhdms0RWxCb0JLOVdsMUh5TklqOC1HeDRydURMdGhqRVBaS0twZUV5WWE5N3AyejFYQnBmdUhYT0VTWUZCQmY4dUpidV9GTlBFR1RyRzhnRnVISlFRYkMtS2E4ZWZ5NmJrY1h5MENZbXpqUDY3OThPTEpxQ2FySkhrT2VHZEU4bTJlbHh3cjRudnNCNjAzVUQ0?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

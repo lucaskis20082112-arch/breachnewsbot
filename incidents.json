@@ -5124,5 +5124,35 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-20T17:01:04+11:00",
+  "text": "🔴 **Australia's department for national security hit by cyber attack - Sky News**\nGoogle News: AU breaches - 20 Dec 2026, 4:56 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW93eFJQMzdYZUVsYzE4aXJBeExMVE13cUd5T0tnQm5NSmxUQXJZMnpfM29pYS1WMklqR0lXN0RLQjd2b0pRTVhHNDlwZ2M5eDN5WjVteVBEclMycWJUOUQ4TkM3VXJUY1VSOVVqZ25QQVJPS1JORkRZaDVuamdLU3BwWHFYQm5fNHZEN2tDTU82bERQbXNPVTJBQllsdmNV?oc=5>)\n\n🔴 **Cyber attack hits Australia's Home Affairs department - Times of Malta**\nGoogle News: AU breaches - 20 Dec 2026, 4:35 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUFVMnF1bWRuSGpzNU84M29ySkRjb1RKc043REMzenlIa25sdUZHTlgtM2pRemJXTWRpeTZmck42WG1NWFI4OU9wVkJrWkhsSDA0UVlUVkxsNkdHdlppU24zRmpxUzlpSTlGV3lpd1VPWEJzUXR0X2F5R1RhQ1NHNnJFNVV0U0dhS2VNTm9ibVNRTkktQ3ZF?oc=5>)\n\n🔴 **Australian Government Suspends Online Services Amid Widespread Cyberattacks - The 420.in**\nGoogle News: AU cyber incident - 20 Dec 2026, 4:40 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMia0FVX3lxTE04YVVfSHVtbWJiN3Y2c19UVkVVd0dBaTM5aEpyeXR3bTZDcG1BVTJNSmI3T056OUF2ZFNGQTI1cnQwUGtIcV8xZTJ1MDhxSnA0bVN4QlhlYzE2V19aY09YeEQ3OHk5OG5wZ1Rr?oc=5>)",
+  "items": [
+   {
+    "org": "Australia's department for national security hit by cyber attack - Sky News",
+    "date": "20 Dec 2026, 4:56 PM AEDT",
+    "summary": "Australia's department for national security hit by cyber attack Sky News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW93eFJQMzdYZUVsYzE4aXJBeExMVE13cUd5T0tnQm5NSmxUQXJZMnpfM29pYS1WMklqR0lXN0RLQjd2b0pRTVhHNDlwZ2M5eDN5WjVteVBEclMycWJUOUQ4TkM3VXJUY1VSOVVqZ25QQVJPS1JORkRZaDVuamdLU3BwWHFYQm5fNHZEN2tDTU82bERQbXNPVTJBQllsdmNV?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Cyber attack hits Australia's Home Affairs department - Times of Malta",
+    "date": "20 Dec 2026, 4:35 PM AEDT",
+    "summary": "Cyber attack hits Australia's Home Affairs department Times of Malta",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUFVMnF1bWRuSGpzNU84M29ySkRjb1RKc043REMzenlIa25sdUZHTlgtM2pRemJXTWRpeTZmck42WG1NWFI4OU9wVkJrWkhsSDA0UVlUVkxsNkdHdlppU24zRmpxUzlpSTlGV3lpd1VPWEJzUXR0X2F5R1RhQ1NHNnJFNVV0U0dhS2VNTm9ibVNRTkktQ3ZF?oc=5",
+    "is_priority": true,
+    "is_update": false
+   },
+   {
+    "org": "Australian Government Suspends Online Services Amid Widespread Cyberattacks - The 420.in",
+    "date": "20 Dec 2026, 4:40 PM AEDT",
+    "summary": "Australian Government Suspends Online Services Amid Widespread Cyberattacks The 420.in",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04YVVfSHVtbWJiN3Y2c19UVkVVd0dBaTM5aEpyeXR3bTZDcG1BVTJNSmI3T056OUF2ZFNGQTI1cnQwUGtIcV8xZTJ1MDhxSnA0bVN4QlhlYzE2V19aY09YeEQ3OHk5OG5wZ1Rr?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

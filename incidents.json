@@ -5694,5 +5694,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-21T10:30:56+11:00",
+  "text": "**Woolworths cyber attack leaves shelves empty before Christmas - Ticker News**\nGoogle News: AU breaches - 21 Dec 2026, 10:22 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5>)\n\n**Mark Allen fires up at major organisations’ reactions to cyber attack spike - 3AW**\nGoogle News: AU breaches - 21 Dec 2026, 10:08 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2tGSC1oVUhqdDFJTVVDS0tSY3h2QVJwZ215SFpXUTNUeHN0cmx5MFZBQ3NuOFBKZEs1MUltZ2l5LU5DVUtuMWpEZ19HTDB2RWE1clFESnEtenQ0QllzYjU2ODducTZMZmtCOHoxdnpOcUV5ZE5MOFU4VW1mMnk5eVpDaHh6MW11LWFfSzBfQ3FJYVAweTdDVFJ3YlNXQzg?oc=5>)",
+  "items": [
+   {
+    "org": "Woolworths cyber attack leaves shelves empty before Christmas - Ticker News",
+    "date": "21 Dec 2026, 10:22 AM AEDT",
+    "summary": "Woolworths cyber attack leaves shelves empty before Christmas Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Mark Allen fires up at major organisations’ reactions to cyber attack spike - 3AW",
+    "date": "21 Dec 2026, 10:08 AM AEDT",
+    "summary": "Mark Allen fires up at major organisations’ reactions to cyber attack spike 3AW",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2tGSC1oVUhqdDFJTVVDS0tSY3h2QVJwZ215SFpXUTNUeHN0cmx5MFZBQ3NuOFBKZEs1MUltZ2l5LU5DVUtuMWpEZ19HTDB2RWE1clFESnEtenQ0QllzYjU2ODducTZMZmtCOHoxdnpOcUV5ZE5MOFU4VW1mMnk5eVpDaHh6MW11LWFfSzBfQ3FJYVAweTdDVFJ3YlNXQzg?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

@@ -5102,5 +5102,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-20T16:31:07+11:00",
+  "text": "**Australia's Home Affairs hit by cyber attack affecting online services - ABC News & Headlines – Australian Broadcasting Corporation**\nGovt / councils / hospitals - 20 Dec 2026, 3:59 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzJibk9kOG9uREhqOGJydDJLZEpSVTNRRUgzQzlSV2V5Zks1bmo5YWZ4MVJRMVRwTnRNYk1UN1FkelY5ckJwNnlKSHY1dkJOSDZNRV9aNHlCbXBYS29SckkyN3gtNWZWV2VsdzdqRkhnT05sa253RUZXSGdDaU1uOXRhbEo0azhxb2o2NEJFcmRqNlpjd25DbzIxZ1FDOE9BVnJsbGwxbFRGNmVKX0NMNA?oc=5>)\n\n🔴 **Australia: Home Affairs department hacked in wave of cyberattacks - BBC**\nGovt / councils / hospitals - 20 Dec 2026, 4:26 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NQXJwcndVNXNTdHFSYmh2VDdISlpEdTR0N2lpZ1pDbEJWTHRrTzRFOWtDWjBXZEtMZEs0Z3B0NWRxRThPa1BUTTdFNk0yVUI5c0RGT0xoa2ZMYXZJNWc?oc=5>)",
+  "items": [
+   {
+    "org": "Australia's Home Affairs hit by cyber attack affecting online services - ABC News & Headlines – Australian Broadcasting Corporation",
+    "date": "20 Dec 2026, 3:59 PM AEDT",
+    "summary": "Australia's Home Affairs hit by cyber attack affecting online services ABC News & Headlines – Australian Broadcasting Corporation",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzJibk9kOG9uREhqOGJydDJLZEpSVTNRRUgzQzlSV2V5Zks1bmo5YWZ4MVJRMVRwTnRNYk1UN1FkelY5ckJwNnlKSHY1dkJOSDZNRV9aNHlCbXBYS29SckkyN3gtNWZWV2VsdzdqRkhnT05sa253RUZXSGdDaU1uOXRhbEo0azhxb2o2NEJFcmRqNlpjd25DbzIxZ1FDOE9BVnJsbGwxbFRGNmVKX0NMNA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia: Home Affairs department hacked in wave of cyberattacks - BBC",
+    "date": "20 Dec 2026, 4:26 PM AEDT",
+    "summary": "Australia: Home Affairs department hacked in wave of cyberattacks BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NQXJwcndVNXNTdHFSYmh2VDdISlpEdTR0N2lpZ1pDbEJWTHRrTzRFOWtDWjBXZEtMZEs0Z3B0NWRxRThPa1BUTTdFNk0yVUI5c0RGT0xoa2ZMYXZJNWc?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
  }
 ]

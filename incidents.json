@@ -5544,5 +5544,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-21T05:31:00+11:00",
+  "text": "**Early Settler Yotpo Data Breach: Which Orders Were Affected? - Gridinsoft**\nGoogle News: AU breaches - 21 Dec 2026, 5:27 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMibEFVX3lxTE52eEpPSjh6c2daNGtzZUd1SWhtVFM5M3Z3SG91U0NjZmV6YUFYZDZoYUpTd0lSano3RWNLQ0IzRnVieDI0eEI3VWpEak9TOW5uRjZVZzNTejh3Y0RqbkRRbV9YVGNCR0VMVVh6OA?oc=5>)\n\n**Cyber attacks: The potential 'iceberg' of Australian data breaches we don't know about - SBS**\nGoogle News: AU cyber incident - 21 Dec 2026, 5:28 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMitAFBVV95cUxONlV3TEgxZDFCb0FVMkFhWXJsS0kxcy1LdnR3dy1wS1QxMlRNa0hHVXFaOHJDWlhJNDRGMDJ3VFU4MFBrc2IyT0tKbWtaaWZqWkw5Mm9KQ3NaYjZIRlhweVNmTUxfLU9IdTV6ZW94bzJxMENlZzl4WjdXLXlydEdjNXZYMV9IelFxOXd2dmVDeEluUExxTFhoWGdpdWlyUnlLOWZucDdqaHplZW1rWS1jdHB2RHg?oc=5>)",
+  "items": [
+   {
+    "org": "Early Settler Yotpo Data Breach: Which Orders Were Affected? - Gridinsoft",
+    "date": "21 Dec 2026, 5:27 AM AEDT",
+    "summary": "Early Settler Yotpo Data Breach: Which Orders Were Affected? Gridinsoft",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eEpPSjh6c2daNGtzZUd1SWhtVFM5M3Z3SG91U0NjZmV6YUFYZDZoYUpTd0lSano3RWNLQ0IzRnVieDI0eEI3VWpEak9TOW5uRjZVZzNTejh3Y0RqbkRRbV9YVGNCR0VMVVh6OA?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Cyber attacks: The potential 'iceberg' of Australian data breaches we don't know about - SBS",
+    "date": "21 Dec 2026, 5:28 AM AEDT",
+    "summary": "Cyber attacks: The potential 'iceberg' of Australian data breaches we don't know about SBS",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlV3TEgxZDFCb0FVMkFhWXJsS0kxcy1LdnR3dy1wS1QxMlRNa0hHVXFaOHJDWlhJNDRGMDJ3VFU4MFBrc2IyT0tKbWtaaWZqWkw5Mm9KQ3NaYjZIRlhweVNmTUxfLU9IdTV6ZW94bzJxMENlZzl4WjdXLXlydEdjNXZYMV9IelFxOXd2dmVDeEluUExxTFhoWGdpdWlyUnlLOWZucDdqaHplZW1rWS1jdHB2RHg?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

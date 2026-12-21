@@ -6184,5 +6184,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-22T09:31:04+11:00",
+  "text": "**Stolen data can haunt victims for years after a hack - Ticker News**\nGoogle News: AU breaches - 22 Dec 2026, 9:27 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSTA1N1ZXNUpSZEtkSC1RWmJ3c2hfV3ctWWdIQXBBUF9SZHgxYmxiM3R0ZnZXVlByMFN4VGduSnNCYkFlenFybXN6aGFURUNhMWlJbXNaSzh2bFRMRXpTbExhTjVrY2ExT2Z5NUJLMlNBVW9FWDM2X2ViQVRueTg?oc=5>)\n\n**US banks say AI is fuelling a cyberattack surge - Ticker News**\nGoogle News: AU cyber incident - 22 Dec 2026, 9:14 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiekFVX3lxTFBvVGZBZGpscUdsVDVQRzctUkhoYVJ5NGJ3WUV2RHMtV0N3clhlTkhGekdFWjVBMDRJTkpWVmZxTE9Eck9iZDFKNHhrWUpxYVd5YmhyMGRtRUwwWmtPRzZYdm9PNDd2b2ZLMUhnSmFCWGlRM25xUExqb2l3?oc=5>)",
+  "items": [
+   {
+    "org": "Stolen data can haunt victims for years after a hack - Ticker News",
+    "date": "22 Dec 2026, 9:27 AM AEDT",
+    "summary": "Stolen data can haunt victims for years after a hack Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSTA1N1ZXNUpSZEtkSC1RWmJ3c2hfV3ctWWdIQXBBUF9SZHgxYmxiM3R0ZnZXVlByMFN4VGduSnNCYkFlenFybXN6aGFURUNhMWlJbXNaSzh2bFRMRXpTbExhTjVrY2ExT2Z5NUJLMlNBVW9FWDM2X2ViQVRueTg?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "US banks say AI is fuelling a cyberattack surge - Ticker News",
+    "date": "22 Dec 2026, 9:14 AM AEDT",
+    "summary": "US banks say AI is fuelling a cyberattack surge Ticker News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvVGZBZGpscUdsVDVQRzctUkhoYVJ5NGJ3WUV2RHMtV0N3clhlTkhGekdFWjVBMDRJTkpWVmZxTE9Eck9iZDFKNHhrWUpxYVd5YmhyMGRtRUwwWmtPRzZYdm9PNDd2b2ZLMUhnSmFCWGlRM25xUExqb2l3?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

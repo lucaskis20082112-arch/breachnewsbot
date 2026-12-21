@@ -3188,3 +3188,10 @@
 2026-12-21 19:01:02 AEDT  Fetched 60 items; 5 within 35m (1 older skipped).
 2026-12-21 19:01:02 AEDT  1 look like fresh Australian breach/cyber incidents.
 2026-12-21 19:01:02 AEDT  Review mode: keyword -> 1 new incident(s) to post.
+2026-12-21 19:31:00 AEDT  WARNING: feed 'OAIC / notifiable breaches' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OAIC%20%28%22data%20breach%22%20OR%20%22notifiable%20data%20breach%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-21 19:31:00 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-21 19:31:00 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-21 19:31:00 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2026-12-21 19:31:02 AEDT  Fetched 55 items; 1 within 35m (0 older skipped).
+2026-12-21 19:31:02 AEDT  1 look like fresh Australian breach/cyber incidents.
+2026-12-21 19:31:02 AEDT  Review mode: keyword -> 1 new incident(s) to post.

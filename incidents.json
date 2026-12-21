@@ -5766,5 +5766,27 @@
     "is_update": false
    }
   ]
+ },
+ {
+  "date": "2026-12-21T15:01:05+11:00",
+  "text": "**IKEA data breach impacts customers - https://www.tabla.com.sg/**\nGoogle News: AU breaches - 21 Dec 2026, 2:47 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVJrTGIyRGlVNDlqUVRNUEVNejBjdDBqdmlOWF9GMVJmbzkzdC16R1VxN2tNcllYOTZDM1puNTVPNU1QYnRzaHhCMDk4Y3VOX0ZjcG9YM3JyWGZEcTJRUGROaFJNY29uN3RYc3RQeGZiMTRfQ2Y3RkhYQmcyRHhHMm5FazhkRUxxU1E?oc=5>)\n\n**Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened - Latin Times**\nGoogle News: AU breaches - 21 Dec 2026, 2:31 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkx4d2RGcXZtT0t3dWVreWEzVlVFTnM4UjdPTURDaklRMGFCbnhMZ2c4R0xlenRZSEMzQVBISFluazk2MFV2THFJNF9QVUJEMVBVQUpnMHhTQ2ZMSXduelE3cEtDeFB6VmJ1aVd3SERkWXAxcG56SG82QThNQkFuS1lIdHY5cERTY0F6MQ?oc=5>)",
+  "items": [
+   {
+    "org": "IKEA data breach impacts customers - https://www.tabla.com.sg/",
+    "date": "21 Dec 2026, 2:47 PM AEDT",
+    "summary": "IKEA data breach impacts customers https://www.tabla.com.sg/",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVJrTGIyRGlVNDlqUVRNUEVNejBjdDBqdmlOWF9GMVJmbzkzdC16R1VxN2tNcllYOTZDM1puNTVPNU1QYnRzaHhCMDk4Y3VOX0ZjcG9YM3JyWGZEcTJRUGROaFJNY29uN3RYc3RQeGZiMTRfQ2Y3RkhYQmcyRHhHMm5FazhkRUxxU1E?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened - Latin Times",
+    "date": "21 Dec 2026, 2:31 PM AEDT",
+    "summary": "Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened Latin Times",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkx4d2RGcXZtT0t3dWVreWEzVlVFTnM4UjdPTURDaklRMGFCbnhMZ2c4R0xlenRZSEMzQVBISFluazk2MFV2THFJNF9QVUJEMVBVQUpnMHhTQ2ZMSXduelE3cEtDeFB6VmJ1aVd3SERkWXAxcG56SG82QThNQkFuS1lIdHY5cERTY0F6MQ?oc=5",
+    "is_priority": false,
+    "is_update": false
+   }
+  ]
  }
 ]

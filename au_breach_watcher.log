@@ -3769,3 +3769,11 @@
 2026-12-23 06:01:10 AEDT  Fetched 46 items; 6 within 35m (0 older skipped).
 2026-12-23 06:01:10 AEDT  0 look like fresh Australian breach/cyber incidents.
 2026-12-23 06:01:10 AEDT  Nothing new within time window; staying silent.
+2026-12-23 06:31:03 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2026-12-23 06:31:03 AEDT  WARNING: feed 'Cyber Daily' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyberdaily.au%20%28breach%20OR%20ransomware%20OR%20%22cyber%20attack%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 06:31:04 AEDT  WARNING: feed 'Cyber Security Connect' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acybersecurityconnect.com.au%20%28breach%20OR%20ransomware%20OR%20attack%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 06:31:04 AEDT  WARNING: feed 'cyber.gov.au' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyber.gov.au%20%28alert%20OR%20advisory%20OR%20breach%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 06:31:04 AEDT  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 06:31:06 AEDT  Fetched 63 items; 10 within 35m (2 older skipped).
+2026-12-23 06:31:06 AEDT  7 look like fresh Australian breach/cyber incidents.
+2026-12-23 06:31:06 AEDT  Review mode: keyword -> 7 new incident(s) to post.

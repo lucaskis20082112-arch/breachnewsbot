@@ -3992,3 +3992,13 @@
 2026-12-23 19:01:10 AEDT  Fetched 51 items; 5 within 35m (0 older skipped).
 2026-12-23 19:01:10 AEDT  1 look like fresh Australian breach/cyber incidents.
 2026-12-23 19:01:10 AEDT  Review mode: keyword -> 1 new incident(s) to post.
+2026-12-23 19:31:04 AEDT  WARNING: feed 'Google News: AU breaches' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22data%20breach%22%20OR%20ransomware%20OR%20%22cyber%20attack%22%20OR%20hacked%29%20Australia%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 19:31:05 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 19:31:05 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2026-12-23 19:31:05 AEDT  WARNING: feed 'Cyber Daily' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyberdaily.au%20%28breach%20OR%20ransomware%20OR%20%22cyber%20attack%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 19:31:05 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-23 19:31:06 AEDT  WARNING: feed 'cyber.gov.au' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyber.gov.au%20%28alert%20OR%20advisory%20OR%20breach%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 19:31:06 AEDT  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-23 19:31:07 AEDT  Fetched 45 items; 0 within 35m (0 older skipped).
+2026-12-23 19:31:07 AEDT  0 look like fresh Australian breach/cyber incidents.
+2026-12-23 19:31:07 AEDT  Nothing new within time window; staying silent.

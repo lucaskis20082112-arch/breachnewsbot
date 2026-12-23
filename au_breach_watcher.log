@@ -3952,3 +3952,10 @@
 2026-12-23 16:31:04 AEDT  Fetched 46 items; 1 within 35m (2 older skipped).
 2026-12-23 16:31:04 AEDT  0 look like fresh Australian breach/cyber incidents.
 2026-12-23 16:31:04 AEDT  Nothing new within time window; staying silent.
+2026-12-23 17:01:08 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2026-12-23 17:01:08 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-23 17:01:08 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-23 17:01:09 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2026-12-23 17:01:10 AEDT  Fetched 66 items; 7 within 35m (4 older skipped).
+2026-12-23 17:01:10 AEDT  4 look like fresh Australian breach/cyber incidents.
+2026-12-23 17:01:11 AEDT  Review mode: keyword -> 3 new incident(s) to post.

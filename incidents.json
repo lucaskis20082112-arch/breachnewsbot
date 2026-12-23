@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-14T22:30:56+11:00",
-  "text": "**Australia’s Woolworths investigating cyber attack incident - Retail Customer Experience**\nGoogle News: AU breaches - 14 Dec 2026, 10:00 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmJKVmVfR2RrQUx4dkdJSE1aY19XZkpwdmF2dDFfT0V1TXd5OWRUdHNrSmFNQml1N2x0OVNWT1lvbVd2b08tVVQwLVE4TDcxdExfMHJieUdXUzFURFRLYjRNU2x4Qmdubnl1N2t1RGRtajJ6ZTBqSjN6T0d3bWRacjN3TEtJZVhwUnA2cnZDQjR2TElyWkZfQmR5QnUwZFJYeVJxdkZvaw?oc=5>)",
-  "items": [
-   {
-    "org": "Australia’s Woolworths investigating cyber attack incident - Retail Customer Experience",
-    "date": "14 Dec 2026, 10:00 PM AEDT",
-    "summary": "Australia’s Woolworths investigating cyber attack incident Retail Customer Experience",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmJKVmVfR2RrQUx4dkdJSE1aY19XZkpwdmF2dDFfT0V1TXd5OWRUdHNrSmFNQml1N2x0OVNWT1lvbVd2b08tVVQwLVE4TDcxdExfMHJieUdXUzFURFRLYjRNU2x4Qmdubnl1N2t1RGRtajJ6ZTBqSjN6T0d3bWRacjN3TEtJZVhwUnA2cnZDQjR2TElyWkZfQmR5QnUwZFJYeVJxdkZvaw?oc=5",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-14T23:01:10+11:00",
   "text": "**Bunnings reports another customer data breach in Australia and New Zealand - Crypto Briefing**\nGoogle News: AU breaches - 14 Dec 2026, 10:48 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMifkFVX3lxTE03cnZWWjNXdFlkSGV1dVJDbV9VR3dNWUd3dkFMSzE5R1dCakJRUklHc3duMHUwazZuTW1jaVQ0M2lGdzBOZlMwOEhhM2M0WnFHeFBMemVOLUo4LTV0WkRlTHJfMkVHel9rUEtBZThRb1RkYnRMZDI1cGhlV0RHUQ?oc=5>)\n\n**International Law Enforcement Dismantles Kazu Ransomware Operation - Infosecurity Magazine**\nGoogle News: AU breaches - 14 Dec 2026, 10:35 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUZTSU9XU3llZzdSNkt6LVRqTW1jOExuSTh4cnJrQ3NLRjVCZ0o1M2FEOXk3MEwweVpZR1ZNRnlJc09JLTlINkx4NmwtQTFHSVlkRVFyYjNLZ3JnSmJtUkY5MkdUem1Jc1pKd0RfbW9COG9GdmJJMThBcEF4RHV6VQ?oc=5>)",
   "items": [
@@ -6258,6 +6244,20 @@
     "date": "24 Dec 2026, 1:57 AM AEDT",
     "summary": "Fidelity Confirms Data Breach Affecting 1.2 Million UK Customers BeritaJejaring.co.id",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wR1BmYTNyQ3JGVEZDWFlpdll3djltSkExcVltNzFaaU5iV2xEaXhtVkwyeVQzMk9ySklCNVVpdjNsVzJGSkJQOUlLRURhVm05Nk1IR3ZyZmtJalBkM2psVk9pMjJIcS1rdzJCaDBrN3NIQQ?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24T03:01:15+11:00",
+  "text": "🔴 **HMRC Faces Reprimand Over 8.5 Million Data Breach - cwibc.co.id**\nGoogle News: AU breaches - 24 Dec 2026, 2:34 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc2RLeHBzbXJocjBvYVJCV3ZLWERrM3ExVUlmNjhTQXA1UXZEd2xKSUZJNnBwRkhwYU94dGJLOThzWFU4b1oybXJDbllZcFFjNXJVMGVCRjI1UGRHWVE?oc=5>)",
+  "items": [
+   {
+    "org": "HMRC Faces Reprimand Over 8.5 Million Data Breach - cwibc.co.id",
+    "date": "24 Dec 2026, 2:34 AM AEDT",
+    "summary": "HMRC Faces Reprimand Over 8.5 Million Data Breach cwibc.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc2RLeHBzbXJocjBvYVJCV3ZLWERrM3ExVUlmNjhTQXA1UXZEd2xKSUZJNnBwRkhwYU94dGJLOThzWFU4b1oybXJDbllZcFFjNXJVMGVCRjI1UGRHWVE?oc=5",
     "is_priority": true,
     "is_update": false
    }

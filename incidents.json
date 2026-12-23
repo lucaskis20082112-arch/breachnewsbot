@@ -1,43 +1,5 @@
 [
  {
-  "date": "2026-12-14T19:30:54+11:00",
-  "text": "**OpenAI boss pledges to help Australia amid cyber attack wave - The Nightly**\nGoogle News: AU breaches - 14 Dec 2026, 7:01 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcW1EZEdKbzN5Sml6UGttamJhal94WXR5UnJXMGdLa3hxUktTVEozaUZMZWpTYTZmaTlpZGkzMG1ra0FlME4xSGtnTEFuRXp5blhid0JTc3pUSmlHeVZROUZYWmhmei1Wb2JHSmRHZURTOVFYTjFMUllyRFBXTEs3a2JiMEUyNk9XYVFUUE53alRaci1yR1FQcjBuNm1OZ095a09MUUpkeXI4ZDI3WVBONjlQLVF2NzVMZVh0bEQ3QXRVUkFncDRlU3ZucFI3TEpUWTlQdXozTVExMVlVaEpDYmM3X0gyN1EyenBRSA?oc=5>)\n\n**Cyber attack wipes £91m off Woolworths sales in six days - Retail Gazette**\nGoogle News: AU breaches - 14 Dec 2026, 7:15 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiowFBVV95cUxObzFvcW1IMlFiTzBtV3ZBRkdVaXo2cklycHROVE5kVUw3WkV3WTAybWNCbWwtU2VLQVdFSmJYMVI2NXZSZTFDaDRVbXVfN1p0QWcwTnZ3NHk4NGhsY2NqV3FaVnU5T05QRm1oYXUxdWluRUM0dmNLZU96S2szaWFQd2FZenZ3Q0w1UG53ZkpZZE44cmY2bWFkSVNoSUxWUlZBeXc4?oc=5>)\n\n**UK leader blames Russia for energy sector cyber attack - The Canberra Times**\nGoogle News: AU breaches - 14 Dec 2026, 7:25 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmdpN2U1b0JIbnFtYTVmZVlVN3p2LUtvS0tqcFNKN2E4U2tXMkJZWlFwXzhIZ2VncUYwR0pBcUpyTjFIdk9mR2c3T2RXY2tGMGpMdUpRbVE3VzlJYVVMNUlIQmJMMWQzc2g1YXRDLXl2WnJ5eWd4a0NJZ28zay0xakRSVEhKYnI4N29EZWJDMEwxb0g2VmdxaV95RkJtdGs4d3Jobg?oc=5>)\n\n**Fruit piles up at Perth's biggest market as Woolworths hack bites**\nABC News (top) - 14 Dec 2026, 7:08 PM AEDT\n[Read article](<https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642>)",
-  "items": [
-   {
-    "org": "OpenAI boss pledges to help Australia amid cyber attack wave - The Nightly",
-    "date": "14 Dec 2026, 7:01 PM AEDT",
-    "summary": "OpenAI boss pledges to help Australia amid cyber attack wave The Nightly",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcW1EZEdKbzN5Sml6UGttamJhal94WXR5UnJXMGdLa3hxUktTVEozaUZMZWpTYTZmaTlpZGkzMG1ra0FlME4xSGtnTEFuRXp5blhid0JTc3pUSmlHeVZROUZYWmhmei1Wb2JHSmRHZURTOVFYTjFMUllyRFBXTEs3a2JiMEUyNk9XYVFUUE53alRaci1yR1FQcjBuNm1OZ095a09MUUpkeXI4ZDI3WVBONjlQLVF2NzVMZVh0bEQ3QXRVUkFncDRlU3ZucFI3TEpUWTlQdXozTVExMVlVaEpDYmM3X0gyN1EyenBRSA?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Cyber attack wipes £91m off Woolworths sales in six days - Retail Gazette",
-    "date": "14 Dec 2026, 7:15 PM AEDT",
-    "summary": "Cyber attack wipes £91m off Woolworths sales in six days Retail Gazette",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzFvcW1IMlFiTzBtV3ZBRkdVaXo2cklycHROVE5kVUw3WkV3WTAybWNCbWwtU2VLQVdFSmJYMVI2NXZSZTFDaDRVbXVfN1p0QWcwTnZ3NHk4NGhsY2NqV3FaVnU5T05QRm1oYXUxdWluRUM0dmNLZU96S2szaWFQd2FZenZ3Q0w1UG53ZkpZZE44cmY2bWFkSVNoSUxWUlZBeXc4?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "UK leader blames Russia for energy sector cyber attack - The Canberra Times",
-    "date": "14 Dec 2026, 7:25 PM AEDT",
-    "summary": "UK leader blames Russia for energy sector cyber attack The Canberra Times",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmdpN2U1b0JIbnFtYTVmZVlVN3p2LUtvS0tqcFNKN2E4U2tXMkJZWlFwXzhIZ2VncUYwR0pBcUpyTjFIdk9mR2c3T2RXY2tGMGpMdUpRbVE3VzlJYVVMNUlIQmJMMWQzc2g1YXRDLXl2WnJ5eWd4a0NJZ28zay0xakRSVEhKYnI4N29EZWJDMEwxb0g2VmdxaV95RkJtdGs4d3Jobg?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
-    "date": "14 Dec 2026, 7:08 PM AEDT",
-    "summary": "The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.",
-    "url": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-14T20:01:04+11:00",
   "text": "🔴 **Woolworths Group Loses $117.5 Million in Sales Due to Cyber Attack - Ratopati**\nGoogle News: AU breaches - 14 Dec 2026, 7:33 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGVWclJKWnNhZWFQbGJRRGxtRU5qT19zcEVwRVFzMmk3VHk0WGVSU3lTRzBWRDhvWUpVZjhRMW1sY1ppNkhHWVJiZVlaRzZkNFdkWUhWNEtWUllmYzE0ODVOTVNZeGZmZnRoZEl4NWpIZENHN0lEb3IwblU0TWExNTktWklCTkY5QVNNbWFyNjJhVWdyMnNTMGZKaFljQXBjczFPUEhlMA?oc=5>)",
   "items": [
@@ -6283,6 +6245,28 @@
     "summary": "Indian Bank denies cyber attack; says: Temporary disruption was part of a precautionary security maintenance The Times of India",
     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNb09IR0hhajUzcTVYN2xzOEpMUGF3OUJ0OGVHSzJ3OXN1OGdlYTNocWpWT3g0SE5TVWFraUxuMlhvWWVaaUd6MXR6NXFxaEp3UVFfSmZWaTBpV0wwTkp6RlJrN05QS3JaTXQtd2NSR2Mxd3R2V0xrbVY2NnVQX1dxWWp6UndleDdvNXlTc2VSVmg5TzRPMnBUTE9LX3pqNEtIWURReVNiNnMwVWRidnVDaE9hOVFabXhMb1VWdU95NUZNWWJSYmxsNUdGZWxmWHgtMWJWUVpXYU5yczJxNXRUNktsY1BsbEQyZGNRaDhZYkNGZ2dfaURrNW1lcUl2TDVTeEcxSzFJWU0wRGV4SjFGTjh0SWU3MzVu?oc=5",
     "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23T23:01:13+11:00",
+  "text": "**Coles sales boost from Woolworths cyber attack: what shoppers should expect before Christmas - www.mltzm.com**\nGoogle News: AU breaches - 23 Dec 2026, 10:52 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiREFVX3lxTE9kbldRWWNKQmlrdXVrLTdEMHdRbThMS0E3dVdFUWp5RU5mLWxUQkhEMUJQcTBzUENZVDJsTGp6bGJsel9H?oc=5>)\n\n**Fidelity data breach exposes UK customer details - Computing UK**\nGoogle News: AU cyber incident - 23 Dec 2026, 10:48 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5>)",
+  "items": [
+   {
+    "org": "Coles sales boost from Woolworths cyber attack: what shoppers should expect before Christmas - www.mltzm.com",
+    "date": "23 Dec 2026, 10:52 PM AEDT",
+    "summary": "Coles sales boost from Woolworths cyber attack: what shoppers should expect before Christmas www.mltzm.com",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kbldRWWNKQmlrdXVrLTdEMHdRbThMS0E3dVdFUWp5RU5mLWxUQkhEMUJQcTBzUENZVDJsTGp6bGJsel9H?oc=5",
+    "is_priority": false,
+    "is_update": false
+   },
+   {
+    "org": "Fidelity data breach exposes UK customer details - Computing UK",
+    "date": "23 Dec 2026, 10:48 PM AEDT",
+    "summary": "Fidelity data breach exposes UK customer details Computing UK",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5",
+    "is_priority": false,
     "is_update": false
    }
   ]

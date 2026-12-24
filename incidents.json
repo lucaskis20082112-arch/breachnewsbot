@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-15T05:30:52+11:00",
-  "text": "**Trezor Users Face Phishing Attacks After Third-Party Data Breach - FXDailyReport.Com**\nGoogle News: AU breaches - 15 Dec 2026, 5:22 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhXSTN0U1AxNVVULW1DMmloUkI5QXBhbURickgtVWxXNk1FVmV2THVTU3hhTjdGa1h2Qko2YllDZVFyY2w5YzhrT2tHZUVrR1ZyaTJqM0hPanRBd2J4M1dEQXNCN2FPSm5ZWHZhdU9vV0Z2SU5UajNwZG1JS3dqbGFnX0x2V1pPcVZsN3o4YmJOLXBfN1E?oc=5>)",
-  "items": [
-   {
-    "org": "Trezor Users Face Phishing Attacks After Third-Party Data Breach - FXDailyReport.Com",
-    "date": "15 Dec 2026, 5:22 AM AEDT",
-    "summary": "Trezor Users Face Phishing Attacks After Third-Party Data Breach FXDailyReport.Com",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhXSTN0U1AxNVVULW1DMmloUkI5QXBhbURickgtVWxXNk1FVmV2THVTU3hhTjdGa1h2Qko2YllDZVFyY2w5YzhrT2tHZUVrR1ZyaTJqM0hPanRBd2J4M1dEQXNCN2FPSm5ZWHZhdU9vV0Z2SU5UajNwZG1JS3dqbGFnX0x2V1pPcVZsN3o4YmJOLXBfN1E?oc=5",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-15T06:01:04+11:00",
   "text": "**Factbox-Global finance industry grapples with surge in cyberattacks - WTVB**\nGoogle News: AU breaches - 15 Dec 2026, 5:56 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinwFBVV95cUxNUThtUGw0OTc1UFJIQzlfdFRRaFZOTkk5NTh6bjY3MThrNVNMT0F6RVZpdTlVX1RnMi1ra3lrNEFjTnYzX1Q0d3JLWGZuYW9jZzN2MVRqY0FCQ2I5Sm9lUGpaWDNUSVBuaUxPWXcxY2RCbC14bXh2RUtMWGhmRXNERDliam5odThueDQxX0lFTEV3aVNLdDBlMWVGSDhES3M?oc=5>)",
   "items": [
@@ -6210,6 +6196,20 @@
     "date": "24 Dec 2026, 2:22 PM AEDT",
     "summary": "Dental clinic rocked by internal data breach The Australian",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZXlDT1N1Q1oxQ2JncTB1Q29JbUVBY1NzMlhmMGxXbnBoSkc1dTY5MTJzUGl3bnc1Slg2dzdocFNTYzVTdXNOVkIxaG11Qm9WYzQyLUtIZEo0aW5RTl83RndsaXl1X0xKUHV3MU1oaW8yMnh5Mk5XWjZGRnZOQmxBQ3U0dEFuNVpuQkR3QjF1Z3pxR19tX2p0ak4yeDgteWVLVkhpU2Rfb0dpSTQtQlBMeW5ULVFuSUhRUlFwZmRxbFdkWElxNFZRVUlQemZIandaMl9KazhHVUtFeGtsLVhSYUhoblBOYjlVREhIMEVDOElqOGVsWDZUSEF3ck9BNzR5NEE?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24T15:31:24+11:00",
+  "text": "🔴 **Cyber breach of employment services provider includes jobseekers’ medical data - The Guardian**\nGoogle News: AU breaches - 24 Dec 2026, 3:12 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJRRHg5RHVhRmQ3STgwOGN4NE5seGJjNHlNRUUwcG9sSEUySFR3N0hjcDNrMVdzNzdRQzRIbjlIc1ItNlpHZDB5aXFrVWhqeG4tZzJlWkxncmZUbl96Sm0tS25aSW5Qbms2YXZIOFY4QklWNU9mN2Rxa3NYME5pN3plM0c4YmFKcnY0RzhvTzhpR3preUI3NzhEY3JoSWdQN28tVGVyYk91MTI1VlF5VHNHdExMZFU?oc=5>)",
+  "items": [
+   {
+    "org": "Cyber breach of employment services provider includes jobseekers’ medical data - The Guardian",
+    "date": "24 Dec 2026, 3:12 PM AEDT",
+    "summary": "Cyber breach of employment services provider includes jobseekers’ medical data The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJRRHg5RHVhRmQ3STgwOGN4NE5seGJjNHlNRUUwcG9sSEUySFR3N0hjcDNrMVdzNzdRQzRIbjlIc1ItNlpHZDB5aXFrVWhqeG4tZzJlWkxncmZUbl96Sm0tS25aSW5Qbms2YXZIOFY4QklWNU9mN2Rxa3NYME5pN3plM0c4YmFKcnY0RzhvTzhpR3preUI3NzhEY3JoSWdQN28tVGVyYk91MTI1VlF5VHNHdExMZFU?oc=5",
     "is_priority": true,
     "is_update": false
    }

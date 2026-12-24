@@ -1,51 +1,5 @@
 [
  {
-  "date": "2026-12-15T05:01:03+11:00",
-  "text": "🔴 **RadNet Discloses 3 Cyber Incidents, Patient Data at Risk - Howl.Link**\nGoogle News: AU breaches - 15 Dec 2026, 4:59 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RXzVGVXVPaW95UEdGbW8wUEhfandQUTBqVEllQnFBQk5JM0ZEMnd5ajFNRVhBd21ZTE5n?oc=5>)\n\n🔴 **AI-powered cyberattacks breach NASA, U.S. energy department - Ticker News**\nGoogle News: AU breaches - 15 Dec 2026, 4:57 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9yQnE4bWxsVlhMZU1qNXJoR0JvbzhoV1pKdURzbklIY3RoTHlodlJiN0pyQ0piNEVlSm8weV9DT185T01EQ0EtV2NmR0FWaTRuYkJGdGRqek9YODV6WnZQdmYyMUFfT25ULVFYc0JVOWFmYmdGMV9QNUhYYVNXbDYzWm9uRS1vdjFIU3FR?oc=5>)\n\n**How Russian hackers are targeting UK infrastructure - The Latest - The Guardian**\nGoogle News: AU breaches - 15 Dec 2026, 4:46 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYVk1LWtNTi1WeW1iTkE2ZGxEMklEcTZLdkVRNGp5YzVVZEx3YVE5SW5pY3J0Q0FRMWk3dF9WQ3lkaUdfZDVDUkpUM1NOMm4zUFYtaExOUElNTTBqRHZnc0ZLN1J4NVZqWFRfbVR2UURsZGtXeTl1Zm4zUzc5UFRZR2pEbTlXYm1mYTViSXFmbFl0VnpSS0FVWF81TTFIOUZCWTcwcV90WnRHS2tqM1d5b1BLSGxtSDlMUHdJbFhGakE?oc=5>)\n\n🔴 **Nestlé Employee Sues Over Data Breach of One Million Records - Bloomberg Law News**\nGoogle News: AU breaches - 15 Dec 2026, 4:29 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTZhUzEybTN0MWNIV0JmeDdMRVJHOVhUM2Q2eDl1cURCYlh5WWpvLWpva0ZHQ3RFRGJCbTBSc3pQNUt0ZHNWbzZLcG1KZTE0TkhNQml0cFctVFl2TUdXREt2aF9INGM1Z29xTkluM3lSSU5BMW1lRkRfTl9pZW8zSXltV2JPSlYzYUtiTGFHenpkekYyZXhlOVF4VW1IZFNzdjBldw?oc=5>)\n\n**Akira Ransomware Hit: 12 Countries, 300+ Servers Seized - shattered.io**\nGoogle News: AU cyber incident - 15 Dec 2026, 4:31 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEtmM25TNzZLZzBjY1FadXdFZVZaNkh3N2pRM2pqODYxaDR1b2hCQ3dFOHZIQmxKbVk3Z0hqaFRxM0h3aEVKWHAtdVE2T01qMmFmNEFoM3RwVWZJeUlwLVlqZG9FWFhrTkZWQlVmcVdzMGM2b2kwWjR4ajlLY3I5Z1g4Z3dXTTlqb25Sa1VrUGdOcHM5RTJCNGRn?oc=5>)",
-  "items": [
-   {
-    "org": "RadNet Discloses 3 Cyber Incidents, Patient Data at Risk - Howl.Link",
-    "date": "15 Dec 2026, 4:59 AM AEDT",
-    "summary": "RadNet Discloses 3 Cyber Incidents, Patient Data at Risk Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RXzVGVXVPaW95UEdGbW8wUEhfandQUTBqVEllQnFBQk5JM0ZEMnd5ajFNRVhBd21ZTE5n?oc=5",
-    "is_priority": true,
-    "is_update": false
-   },
-   {
-    "org": "AI-powered cyberattacks breach NASA, U.S. energy department - Ticker News",
-    "date": "15 Dec 2026, 4:57 AM AEDT",
-    "summary": "AI-powered cyberattacks breach NASA, U.S. energy department Ticker News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9yQnE4bWxsVlhMZU1qNXJoR0JvbzhoV1pKdURzbklIY3RoTHlodlJiN0pyQ0piNEVlSm8weV9DT185T01EQ0EtV2NmR0FWaTRuYkJGdGRqek9YODV6WnZQdmYyMUFfT25ULVFYc0JVOWFmYmdGMV9QNUhYYVNXbDYzWm9uRS1vdjFIU3FR?oc=5",
-    "is_priority": true,
-    "is_update": false
-   },
-   {
-    "org": "How Russian hackers are targeting UK infrastructure - The Latest - The Guardian",
-    "date": "15 Dec 2026, 4:46 AM AEDT",
-    "summary": "How Russian hackers are targeting UK infrastructure - The Latest The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYVk1LWtNTi1WeW1iTkE2ZGxEMklEcTZLdkVRNGp5YzVVZEx3YVE5SW5pY3J0Q0FRMWk3dF9WQ3lkaUdfZDVDUkpUM1NOMm4zUFYtaExOUElNTTBqRHZnc0ZLN1J4NVZqWFRfbVR2UURsZGtXeTl1Zm4zUzc5UFRZR2pEbTlXYm1mYTViSXFmbFl0VnpSS0FVWF81TTFIOUZCWTcwcV90WnRHS2tqM1d5b1BLSGxtSDlMUHdJbFhGakE?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Nestlé Employee Sues Over Data Breach of One Million Records - Bloomberg Law News",
-    "date": "15 Dec 2026, 4:29 AM AEDT",
-    "summary": "Nestlé Employee Sues Over Data Breach of One Million Records Bloomberg Law News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTZhUzEybTN0MWNIV0JmeDdMRVJHOVhUM2Q2eDl1cURCYlh5WWpvLWpva0ZHQ3RFRGJCbTBSc3pQNUt0ZHNWbzZLcG1KZTE0TkhNQml0cFctVFl2TUdXREt2aF9INGM1Z29xTkluM3lSSU5BMW1lRkRfTl9pZW8zSXltV2JPSlYzYUtiTGFHenpkekYyZXhlOVF4VW1IZFNzdjBldw?oc=5",
-    "is_priority": true,
-    "is_update": false
-   },
-   {
-    "org": "Akira Ransomware Hit: 12 Countries, 300+ Servers Seized - shattered.io",
-    "date": "15 Dec 2026, 4:31 AM AEDT",
-    "summary": "Akira Ransomware Hit: 12 Countries, 300+ Servers Seized shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEtmM25TNzZLZzBjY1FadXdFZVZaNkh3N2pRM2pqODYxaDR1b2hCQ3dFOHZIQmxKbVk3Z0hqaFRxM0h3aEVKWHAtdVE2T01qMmFmNEFoM3RwVWZJeUlwLVlqZG9FWFhrTkZWQlVmcVdzMGM2b2kwWjR4ajlLY3I5Z1g4Z3dXTTlqb25Sa1VrUGdOcHM5RTJCNGRn?oc=5",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-15T05:30:52+11:00",
   "text": "**Trezor Users Face Phishing Attacks After Third-Party Data Breach - FXDailyReport.Com**\nGoogle News: AU breaches - 15 Dec 2026, 5:22 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhXSTN0U1AxNVVULW1DMmloUkI5QXBhbURickgtVWxXNk1FVmV2THVTU3hhTjdGa1h2Qko2YllDZVFyY2w5YzhrT2tHZUVrR1ZyaTJqM0hPanRBd2J4M1dEQXNCN2FPSm5ZWHZhdU9vV0Z2SU5UajNwZG1JS3dqbGFnX0x2V1pPcVZsN3o4YmJOLXBfN1E?oc=5>)",
   "items": [
@@ -6242,6 +6196,20 @@
     "date": "24 Dec 2026, 1:03 PM AEDT",
     "summary": "The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.",
     "url": "https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24T14:31:38+11:00",
+  "text": "🔴 **Dental clinic rocked by internal data breach - The Australian**\nGoogle News: AU breaches - 24 Dec 2026, 2:22 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiggJBVV95cUxNZXlDT1N1Q1oxQ2JncTB1Q29JbUVBY1NzMlhmMGxXbnBoSkc1dTY5MTJzUGl3bnc1Slg2dzdocFNTYzVTdXNOVkIxaG11Qm9WYzQyLUtIZEo0aW5RTl83RndsaXl1X0xKUHV3MU1oaW8yMnh5Mk5XWjZGRnZOQmxBQ3U0dEFuNVpuQkR3QjF1Z3pxR19tX2p0ak4yeDgteWVLVkhpU2Rfb0dpSTQtQlBMeW5ULVFuSUhRUlFwZmRxbFdkWElxNFZRVUlQemZIandaMl9KazhHVUtFeGtsLVhSYUhoblBOYjlVREhIMEVDOElqOGVsWDZUSEF3ck9BNzR5NEE?oc=5>)",
+  "items": [
+   {
+    "org": "Dental clinic rocked by internal data breach - The Australian",
+    "date": "24 Dec 2026, 2:22 PM AEDT",
+    "summary": "Dental clinic rocked by internal data breach The Australian",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZXlDT1N1Q1oxQ2JncTB1Q29JbUVBY1NzMlhmMGxXbnBoSkc1dTY5MTJzUGl3bnc1Slg2dzdocFNTYzVTdXNOVkIxaG11Qm9WYzQyLUtIZEo0aW5RTl83RndsaXl1X0xKUHV3MU1oaW8yMnh5Mk5XWjZGRnZOQmxBQ3U0dEFuNVpuQkR3QjF1Z3pxR19tX2p0ak4yeDgteWVLVkhpU2Rfb0dpSTQtQlBMeW5ULVFuSUhRUlFwZmRxbFdkWElxNFZRVUlQemZIandaMl9KazhHVUtFeGtsLVhSYUhoblBOYjlVREhIMEVDOElqOGVsWDZUSEF3ck9BNzR5NEE?oc=5",
     "is_priority": true,
     "is_update": false
    }

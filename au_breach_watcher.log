@@ -5015,3 +5015,12 @@
 2026-12-26 03:06:21 AEDT  Fetched 48 items; 0 within 35m (0 older skipped).
 2026-12-26 03:06:21 AEDT  0 look like fresh Australian breach/cyber incidents.
 2026-12-26 03:06:21 AEDT  Nothing new within time window; staying silent.
+2026-12-26 03:31:05 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-26 03:31:05 AEDT  WARNING: feed 'OAIC / notifiable breaches' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OAIC%20%28%22data%20breach%22%20OR%20%22notifiable%20data%20breach%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-26 03:31:05 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-26 03:31:06 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-26 03:31:06 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2026-12-26 03:31:06 AEDT  WARNING: feed 'Govt / councils / hospitals' returned 0 entries (URL changed or empty?)
+2026-12-26 03:31:08 AEDT  Fetched 46 items; 0 within 35m (0 older skipped).
+2026-12-26 03:31:08 AEDT  0 look like fresh Australian breach/cyber incidents.
+2026-12-26 03:31:08 AEDT  Nothing new within time window; staying silent.

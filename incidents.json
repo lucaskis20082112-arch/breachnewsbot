@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-15T21:01:01+11:00",
-  "text": "**VIDEO: Why is Australia so vulnerable to the new wave of cyber attacks? - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 15 Dec 2026, 8:52 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVBacGtEYUlvYldqNmZwSjdJSVBsLTcxQy1aX0hjSHd5V1MxWVRyTE1BSE5KU25kSktiOERzX0RTc0M1OC1wTkZ6NlBtSHdQamcxRmJMRk0ycy1DY29NQzBNM05yM3pGelJsVjF1Zm8zc2xIWkkzRk5JSkFTeUdCZk5VaTFkRERyR1ZkSS0wazVERG1Id3Yta0paUTVlVkwtMVZMaXRlQ3VFbEJPdkh5WUg1NA?oc=5>)\n\n**Labor demands Woolies look after farmers hurt by cyber attacks - The Australian**\nGoogle News: AU breaches - 15 Dec 2026, 8:32 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRnFaSGRzRzdXcU5leEI4a3hwREtLLXhkcnJqeDhsaEI2c0FwX0xWUXI2Q1hQdExQWWE1SUlRZUNXSkdlMGR5X0FMME9KWVZteG1OWE90SUZsVjZuWDh6bl9GRWh3VVFuZ25heWxoYnV6cXZOZnpOWGVXYmxlVW9PdUVlUnRYN1ZtRGZKSUx1OF92UTI0anQ1VE1iRVNJN2ZPZC1FNzU3Z2JzenZXMjZlQzBnbEJZN2V5a1BwR3luekxwVXowTzRMT0NqdVZtTlZ4WjYtVGFMcjhVM0ZPS2U3NFRrWWk0N3BYM1A1R2JpNnI?oc=5>)\n\n**Two Hackers Breach U.S. Nuclear Lab as AI Doom Day Looms - 조선일보**\nGoogle News: AU breaches - 15 Dec 2026, 8:33 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3JDQWFGZkdEWkhMQWpPaHdBNHlZd1dzYkpNdTM3MTBQNFdLVXlwR3pIdTJVVVp1bVNTdDByUk8xMGJRSTBXOUplQW84ZnBBczVJYzNzNDgxcjVXWXc3eHI1Mjh0R181SGlRcmtCX2VDdmI3Mjk1eDZudXVWNDZzSlQyaU04dXlO?oc=5>)",
-  "items": [
-   {
-    "org": "VIDEO: Why is Australia so vulnerable to the new wave of cyber attacks? - ABC News & Headlines – Australian Broadcasting Corporation",
-    "date": "15 Dec 2026, 8:52 PM AEDT",
-    "summary": "VIDEO: Why is Australia so vulnerable to the new wave of cyber attacks? ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVBacGtEYUlvYldqNmZwSjdJSVBsLTcxQy1aX0hjSHd5V1MxWVRyTE1BSE5KU25kSktiOERzX0RTc0M1OC1wTkZ6NlBtSHdQamcxRmJMRk0ycy1DY29NQzBNM05yM3pGelJsVjF1Zm8zc2xIWkkzRk5JSkFTeUdCZk5VaTFkRERyR1ZkSS0wazVERG1Id3Yta0paUTVlVkwtMVZMaXRlQ3VFbEJPdkh5WUg1NA?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Labor demands Woolies look after farmers hurt by cyber attacks - The Australian",
-    "date": "15 Dec 2026, 8:32 PM AEDT",
-    "summary": "Labor demands Woolies look after farmers hurt by cyber attacks The Australian",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRnFaSGRzRzdXcU5leEI4a3hwREtLLXhkcnJqeDhsaEI2c0FwX0xWUXI2Q1hQdExQWWE1SUlRZUNXSkdlMGR5X0FMME9KWVZteG1OWE90SUZsVjZuWDh6bl9GRWh3VVFuZ25heWxoYnV6cXZOZnpOWGVXYmxlVW9PdUVlUnRYN1ZtRGZKSUx1OF92UTI0anQ1VE1iRVNJN2ZPZC1FNzU3Z2JzenZXMjZlQzBnbEJZN2V5a1BwR3luekxwVXowTzRMT0NqdVZtTlZ4WjYtVGFMcjhVM0ZPS2U3NFRrWWk0N3BYM1A1R2JpNnI?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Two Hackers Breach U.S. Nuclear Lab as AI Doom Day Looms - 조선일보",
-    "date": "15 Dec 2026, 8:33 PM AEDT",
-    "summary": "Two Hackers Breach U.S. Nuclear Lab as AI Doom Day Looms 조선일보",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3JDQWFGZkdEWkhMQWpPaHdBNHlZd1dzYkpNdTM3MTBQNFdLVXlwR3pIdTJVVVp1bVNTdDByUk8xMGJRSTBXOUplQW84ZnBBczVJYzNzNDgxcjVXWXc3eHI1Mjh0R181SGlRcmtCX2VDdmI3Mjk1eDZudXVWNDZzSlQyaU04dXlO?oc=5",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-15T21:13:13+11:00",
   "text": "🔴 **The financial industry is reeling from a wave of AI-powered cyberattacks. - Vietnam.vn**\nGoogle News: AU breaches - 15 Dec 2026, 9:08 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxPclVoWmJ6OERnZU1fd2llSUtDRzJwTXdCbktIN01lNExaSXNLR0xub21xVWJHLS1NZHctUDFFLU9fbnVWTUFEWVl3dFVHREQ2YTJWRVRpcmpVRDZ4Z0JUaElCLXpnOHg0ejlrRDA3TmtzZHdwUjUzQWtQbW1YX1BzSEc1S3NQWi1kNnB2RVh1Mmc0MV8wNTZVWXJ5MU8?oc=5>)\n\n**Almost half of Singapore businesses experienced cyber incident past year, AI making attacks difficult to spot - QBE survey - TNGlobal**\nGoogle News: AU cyber incident - 15 Dec 2026, 8:50 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYTdVR2dENWthMWtIbEZvQkREYXVjXzNJRmdFTDhyMGZvY0tBZ1N3Y3cyVnNabWZzbjhTSnhLUFkwa3NWRExPLWxUdE52c3BBVjFfU3NyMlV1N1BKZDlEbkNDV2Y3YXhmVFdDN01YeG5tTzF6a2Zqb0l3TGNfZFRJY3Myd05Vb2VmekVScEFWOVhHNHRWQWVrQXp5RTdVV0l1YmZ0TjhpMVc1MDg4NC1IUVUzQjlZMWV5OW5hbHJOdExSTlA3QkFLTzAyellMQlJyZjU4WVdoTE5YcXVHWTIzTzFFa3BtZl81b3VV?oc=5>)",
   "items": [
@@ -6059,6 +6029,20 @@
     "summary": "NHG Health Data Breach Exposes NRIC Numbers of About 1.1 Million People in Singapore openclassactions.com",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYm5DQXdQeXpRTEY5UmVUT3NjV0JydzV0X0xSenFKdTJZWVgzLV9JQ2hkY0JZQnZtZ2tUQ1dsVmNPS1hncEc3dk5EMDJ2ZHY0MDNxUWNyZmVpMDBFWUxOQlhFU2tZaVdfUDE3M0llblVNZUw0T3VCaW5kSC1sLTVQQXNPalFQS2F2U1dGNGdJYkxuVVk?oc=5",
     "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25T19:31:03+11:00",
+  "text": "**South Korea Investigates Cyberattack Exposing 860000 Travellers - Limapagi**\nGoogle News: AU breaches - 25 Dec 2026, 7:26 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiakFVX3lxTE5nbVFmSGtWVWZsei1iY3RLQlpSYkd0Y2s2MTRHSHhpQnRWbVRhdmI2R251SS1uMkJpTFFLdkNfb3dRbVEzTHp1SXA5V241cXRMV3hMU2xJcWFLbzQ1RmZRRnNCV2JCUEdXMUE?oc=5>)",
+  "items": [
+   {
+    "org": "South Korea Investigates Cyberattack Exposing 860000 Travellers - Limapagi",
+    "date": "25 Dec 2026, 7:26 PM AEDT",
+    "summary": "South Korea Investigates Cyberattack Exposing 860000 Travellers Limapagi",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nbVFmSGtWVWZsei1iY3RLQlpSYkd0Y2s2MTRHSHhpQnRWbVRhdmI2R251SS1uMkJpTFFLdkNfb3dRbVEzTHp1SXA5V241cXRMV3hMU2xJcWFLbzQ1RmZRRnNCV2JCUEdXMUE?oc=5",
+    "is_priority": false,
     "is_update": false
    }
   ]

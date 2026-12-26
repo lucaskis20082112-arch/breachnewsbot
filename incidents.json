@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-16T13:30:56+11:00",
-  "text": "**Universal Store confirms data breach involving customers and employees - SmartCompany**\nGoogle News: AU breaches - 16 Dec 2026, 1:01 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE1RRnJCYWpJUlBwc3ZnbVFtX202V1VzNjdQRTVDTUtiOERFU3FaZlJTMGxicmNuSW1HNi1JcUVMSTZna3k0RGRtR0hnZGVHcnZlMk9oQ2xONl9BU1ViNWtYaVZybG5tT2s5UXJ6LTVDcnVUSEFFNXE5YVhvR3RleVQ3ZXVNRmRlUkxwLWtOM01Dd1JKNDRLcmJUdWNxcWZCUWFVV0h5bkx0NFl4RFZZ?oc=5>)\n\n🔴 **NSW Police takes online services offline following suspected third-party data breach - Australian Cyber Security Magazine**\nGoogle News: AU breaches - 16 Dec 2026, 1:04 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5>)\n\n**ASX Slips as Corporate Cyberattacks Hit Major Australian Firms - Sharecafe**\nGoogle News: AU breaches - 16 Dec 2026, 1:14 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipgFBVV95cUxNYU56MEFOTGFPRHdFU2FRc1N3c0JFOGpoRWlZN1NnT2NXY1hZMmJ5dnpHcks4OG00aE0xT3pYWi1DdC1JNEtuazVEeGxRU1p5VmxLbmFLZlRjV3Z3VjZvQ0ZVRndnaFF1QmVDem9sNXhTdTdBZjhWUkZaV1p5a1VXQVF2cTNaaURqU2x3Y2djNWZXWUhCZnFlTjZxZjI3T1RLX2hHbTR3?oc=5>)",
-  "items": [
-   {
-    "org": "Universal Store confirms data breach involving customers and employees - SmartCompany",
-    "date": "16 Dec 2026, 1:01 PM AEDT",
-    "summary": "Universal Store confirms data breach involving customers and employees SmartCompany",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE1RRnJCYWpJUlBwc3ZnbVFtX202V1VzNjdQRTVDTUtiOERFU3FaZlJTMGxicmNuSW1HNi1JcUVMSTZna3k0RGRtR0hnZGVHcnZlMk9oQ2xONl9BU1ViNWtYaVZybG5tT2s5UXJ6LTVDcnVUSEFFNXE5YVhvR3RleVQ3ZXVNRmRlUkxwLWtOM01Dd1JKNDRLcmJUdWNxcWZCUWFVV0h5bkx0NFl4RFZZ?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "NSW Police takes online services offline following suspected third-party data breach - Australian Cyber Security Magazine",
-    "date": "16 Dec 2026, 1:04 PM AEDT",
-    "summary": "NSW Police takes online services offline following suspected third-party data breach Australian Cyber Security Magazine",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5",
-    "is_priority": true,
-    "is_update": false
-   },
-   {
-    "org": "ASX Slips as Corporate Cyberattacks Hit Major Australian Firms - Sharecafe",
-    "date": "16 Dec 2026, 1:14 PM AEDT",
-    "summary": "ASX Slips as Corporate Cyberattacks Hit Major Australian Firms Sharecafe",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYU56MEFOTGFPRHdFU2FRc1N3c0JFOGpoRWlZN1NnT2NXY1hZMmJ5dnpHcks4OG00aE0xT3pYWi1DdC1JNEtuazVEeGxRU1p5VmxLbmFLZlRjV3Z3VjZvQ0ZVRndnaFF1QmVDem9sNXhTdTdBZjhWUkZaV1p5a1VXQVF2cTNaaURqU2x3Y2djNWZXWUhCZnFlTjZxZjI3T1RLX2hHbTR3?oc=5",
-    "is_priority": false,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-16T14:01:02+11:00",
   "text": "🔴 **Police blame 'unsophisticated' hackers for spate of NSW attacks - ABC News & Headlines – Australian Broadcasting Corporation**\nGoogle News: AU breaches - 16 Dec 2026, 1:26 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0Zybzg4SDBvUmEtVnVuWFRhNm1pM3NGc01WZ0xWYk55OGhtV3ZmTTAyaUZ6T1hIN29BTnRZUkRMY3JzejVLMXBGUWg1MDNudmJHWGtCMDRBS1U0cFNCVnpmcFFuUWdnaC1hTE1XLTJiazJZNzNZX0xsQ2psaDlTUEx5SS1xdWJveWJkeFlGOFA3YlN0ckkxdm51SF8?oc=5>)\n\n🔴 **Exclusive: Cabrini Health investigating cyber incident following 2027 Dataleaks hack claims - Cyber Daily**\nGoogle News: AU cyber incident - 16 Dec 2026, 1:42 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiywFBVV95cUxQSkRwMnYxRFY1dm84M2M3RGVkT0liZkwxUUxveURmWTY4el95Wl9SeDNCU243b2VFRUhOZ2x5amtKUVNXbEZfejlBazFJQ3RfMFAzai1DM1RsRWlpR0o4MkdveXJxM1FxeTg3TlFzXzA5MVJFNWlfejA4WGw5dUpEYml0X1VKNmZEYXpOUXNTWExLRE9qb1NfMTY0X3R1S3lMTmJlMXlXWTF4dTNyakU3SmI0M25RQ2tEaW9HWUZpMDZVTW1YRllQM1FhSQ?oc=5>)",
   "items": [
@@ -5875,6 +5845,20 @@
     "summary": "Iberia confirms data breach, ticket numbers and routes exposed Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlFZNS1VY0RpTERyMEJkbGZneW9GZC1EZEVjVlNraUVCVlBfVnpxWkMyVDA0VUZRZy10UEZyVGVpUWg1Y3dXM08xTEJBVVZwMVF1VkEwa29yQ1V1a3VENWFWRVpxeThTRXRQMVc0dVFFTUlyLVBxN1ItTGpTaVZvOEliVTJ3NXM5TzBtVA?oc=5",
     "is_priority": false,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27T06:13:26+11:00",
+  "text": "🔴 **Nexi Data Breach Affects Card Data From 42,000 Payments - Gridinsoft**\nGoogle News: AU breaches - 27 Dec 2026, 6:00 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc2tCbHBhQi1uZ25qXzRZY1pMMXEzUGJLdFgwaTAxVmdZRlVWeFVEc2ZwWmVURU9oeVY4QXQwQ3RfN1M0cS1wTnFveGttMFV4VENFN09yeXpJWXBFOTBXc0FMaVZyQ1hYQkN0akNFNA?oc=5>)",
+  "items": [
+   {
+    "org": "Nexi Data Breach Affects Card Data From 42,000 Payments - Gridinsoft",
+    "date": "27 Dec 2026, 6:00 AM AEDT",
+    "summary": "Nexi Data Breach Affects Card Data From 42,000 Payments Gridinsoft",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc2tCbHBhQi1uZ25qXzRZY1pMMXEzUGJLdFgwaTAxVmdZRlVWeFVEc2ZwWmVURU9oeVY4QXQwQ3RfN1M0cS1wTnFveGttMFV4VENFN09yeXpJWXBFOTBXc0FMaVZyQ1hYQkN0akNFNA?oc=5",
+    "is_priority": true,
     "is_update": false
    }
   ]

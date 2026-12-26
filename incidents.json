@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-16T12:01:04+11:00",
-  "text": "🔴 **NSW Police shut down sex assault, firearm portals amid cyberattacks - SMH.com.au**\nGoogle News: AU breaches - 16 Dec 2026, 11:36 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2duZzRFVDZNSUdYQUEtY3pYa3pEYVdoYWZzVVREdEVSMGdtLU8tMXc5MlJvdTUtTW5kYkpiTmNQRkZRcmpnWW9IX00xQXdCYWhZU0tNMklKd0xYdVhwVEMwMEg0anhMRkcza0N1Q3BOU1RKUk5jR0V2cjRRWTNKQ2tpSXI5d3FoMkRjXzVKWjVFWDJzblpzVkVLS3BBU2h1d0hRWWF3eHoyQVdPQjVRNXpzR1dHaWZnSDFFMG9TbDE?oc=5>)\n\n**Finance Minister grilled over who will cover losses as cyberattacks wreak havoc on supply chains - 7NEWS**\nGoogle News: AU breaches - 16 Dec 2026, 11:39 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdFFBaldMT0szamlyaGlsOXhkd3VRM01UTmZSTGpSejV3Z3p5WnRoeWZPYXFsNG40a1V0ZmNpNnZpNlJmWjVNZDdBd19JbUZHMzF6ZDVrVDI4cWxPU01pQWZETmxhTFdwenpWTExMNm50WGxUemJYaU1wQndYZjJIa2ZwWmx0RE5YTzd5aHJuTk9qT1FCUUw0Yk9LU05NbTZBU3BVRHg4RTJnaGdSWURUZ1RVVHVfckhuN1p4MnpaZzZJR0hnZGd3YXlXSmhnNGZvZTNfblIxQ3pCclBJVDRj0gHkAUFVX3lxTE5nX21SSVJzaFRkUnhHNTA1YXhubWMzVVo0OUc1ZjFmenc4ZTd1WVRqSVlpTUdtb0lSS2lQWC0tWUswbHpwd1NfTTM5RFlLXzdDVmZ3U2FLNGwyS1BZRTNpS1F0aEZUX1IxM2FPQWN6VjlIYWxsYVJuRWhjcmdIZmxIb09EbmpkamowWndhZFNnYmVfTHFFZXRrRmxqUlVhQkIzU3hFcXdYMGlUVFpOYXBqRWlrdXdTNllZNzRIdGVNWW91QVRMTnhudFV3ei1odl9LUjZzd1VmZHBHOEM1RmxQa2dmNA?oc=5>)\n\n🔴 **Cyber attacks at 'unprecedented level' in NSW due to AI, police say**\nABC News (top) - 16 Dec 2026, 11:57 AM AEDT\n[Read article](<https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080>)",
-  "items": [
-   {
-    "org": "NSW Police shut down sex assault, firearm portals amid cyberattacks - SMH.com.au",
-    "date": "16 Dec 2026, 11:36 AM AEDT",
-    "summary": "NSW Police shut down sex assault, firearm portals amid cyberattacks SMH.com.au",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2duZzRFVDZNSUdYQUEtY3pYa3pEYVdoYWZzVVREdEVSMGdtLU8tMXc5MlJvdTUtTW5kYkpiTmNQRkZRcmpnWW9IX00xQXdCYWhZU0tNMklKd0xYdVhwVEMwMEg0anhMRkcza0N1Q3BOU1RKUk5jR0V2cjRRWTNKQ2tpSXI5d3FoMkRjXzVKWjVFWDJzblpzVkVLS3BBU2h1d0hRWWF3eHoyQVdPQjVRNXpzR1dHaWZnSDFFMG9TbDE?oc=5",
-    "is_priority": true,
-    "is_update": false
-   },
-   {
-    "org": "Finance Minister grilled over who will cover losses as cyberattacks wreak havoc on supply chains - 7NEWS",
-    "date": "16 Dec 2026, 11:39 AM AEDT",
-    "summary": "Finance Minister grilled over who will cover losses as cyberattacks wreak havoc on supply chains 7NEWS",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdFFBaldMT0szamlyaGlsOXhkd3VRM01UTmZSTGpSejV3Z3p5WnRoeWZPYXFsNG40a1V0ZmNpNnZpNlJmWjVNZDdBd19JbUZHMzF6ZDVrVDI4cWxPU01pQWZETmxhTFdwenpWTExMNm50WGxUemJYaU1wQndYZjJIa2ZwWmx0RE5YTzd5aHJuTk9qT1FCUUw0Yk9LU05NbTZBU3BVRHg4RTJnaGdSWURUZ1RVVHVfckhuN1p4MnpaZzZJR0hnZGd3YXlXSmhnNGZvZTNfblIxQ3pCclBJVDRj0gHkAUFVX3lxTE5nX21SSVJzaFRkUnhHNTA1YXhubWMzVVo0OUc1ZjFmenc4ZTd1WVRqSVlpTUdtb0lSS2lQWC0tWUswbHpwd1NfTTM5RFlLXzdDVmZ3U2FLNGwyS1BZRTNpS1F0aEZUX1IxM2FPQWN6VjlIYWxsYVJuRWhjcmdIZmxIb09EbmpkamowWndhZFNnYmVfTHFFZXRrRmxqUlVhQkIzU3hFcXdYMGlUVFpOYXBqRWlrdXdTNllZNzRIdGVNWW91QVRMTnhudFV3ei1odl9LUjZzd1VmZHBHOEM1RmxQa2dmNA?oc=5",
-    "is_priority": false,
-    "is_update": false
-   },
-   {
-    "org": "Cyber attacks at 'unprecedented level' in NSW due to AI, police say",
-    "date": "16 Dec 2026, 11:57 AM AEDT",
-    "summary": "Authorities have warned due to AI the frequency and scale of data breaches by cyber attackers had significantly increased in NSW and across the country.",
-    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
-    "is_priority": true,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-16T12:30:56+11:00",
   "text": "**Criminal gang links probed in Woolworths data breach - Retailbiz**\nGoogle News: AU breaches - 16 Dec 2026, 12:07 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3dMT0ZBdTIwMEpiY3JjSzhjek5qYW9lZFpmZDFmRXlVQTNINDNRTzNsaGtMNU9xSFlPWVdWOHkwYXhPaGVKOTE3UkRnT3FEbWxiSWN0b3JwbGFxRVVDOFVWUGw1STR0UTZOMmVtdjRRU0hsTjh2ZW9LeG5sWUFjWlhPajRnYmhUN21WY2FVSE5XWjh5QjhMOFF3?oc=5>)\n\n🔴 **NSW Police confirms third-party data breach impacting “insurance matters” - Cyber Daily**\nCyber Daily - 16 Dec 2026, 12:16 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFJoaHV6OU9VNU1QY0N4STNaR0RMbVZuVXJnWE1MVkdtMXBoXzVuYWdDcGtGcjFXYVM4VWxjdW9NaGNDOHJyQjNxQnAzTk1sWGd3SWU0cHpvMFd3cjJ6WE00U2Z1dnVTQXpRdzdYc21jUHdocHkxT1ktMmhIX2ludnJoZ21sRFFNN1NZX3E1Vy0xVzlWaU1wZXJGNzJ1SlhYVFlNRkxYZjlPVTdEVHc2SndB?oc=5>)",
   "items": [
@@ -5891,6 +5861,20 @@
     "summary": "Italy’s Nexi Says Hackers Stole Payment Data Linked To 42,000 Transactions Forbes Middle East",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTzI3SGQtR2dNcS1Xa3E2QmdBSTBMQ0RoZHdfLV91UGNuRTB1dWp0V2NyZGZlV1RDMUhLYTJ0WDBBSTJ1RmN0cTBCV1kzbkd3aGdvYnhoTkFlNlM3UWpETWFYX1hJeGk4N3FUVW9zR2dvUWE0Z0tlbkMybUJOV1pyV1ZwQWotMXlVRG9mNzZGT2JxZ09nMVhTb3FaNU1BY3RQZUdza0VFNFh0YmNFakxsUGU1U05kU0s0UXE2MktPQnM3WUt1bGprSmJB?oc=5",
     "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27T03:01:10+11:00",
+  "text": "**Was HelloFresh hacked? Yes: names, addresses and order details exposed, but not passwords or full card numbers - Nacionale**\nGoogle News: AU breaches - 27 Dec 2026, 2:32 AM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGctcV9zcGo5Qjk4V2lRZ2tNdFJQOWlwREpIdWRIem1tYUEyOUNHLVFaNnMwck5IWWpXek1kRXhLYXdyNk1rZUVlS0JCbkhLeHZjR2ZWbXpjR3B5cEhHeWw5MGhYRnlBTGFqekZYaUZ6bGIyVzZzQWhKdlJOUk9sbHRpWG1MUDc2bDZfeHp5blNNMHJRUHlGc1NsYm05eTVnMG5YeA?oc=5>)",
+  "items": [
+   {
+    "org": "Was HelloFresh hacked? Yes: names, addresses and order details exposed, but not passwords or full card numbers - Nacionale",
+    "date": "27 Dec 2026, 2:32 AM AEDT",
+    "summary": "Was HelloFresh hacked? Yes: names, addresses and order details exposed, but not passwords or full card numbers Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGctcV9zcGo5Qjk4V2lRZ2tNdFJQOWlwREpIdWRIem1tYUEyOUNHLVFaNnMwck5IWWpXek1kRXhLYXdyNk1rZUVlS0JCbkhLeHZjR2ZWbXpjR3B5cEhHeWw5MGhYRnlBTGFqekZYaUZ6bGIyVzZzQWhKdlJOUk9sbHRpWG1MUDc2bDZfeHp5blNNMHJRUHlGc1NsYm05eTVnMG5YeA?oc=5",
+    "is_priority": false,
     "is_update": false
    }
   ]

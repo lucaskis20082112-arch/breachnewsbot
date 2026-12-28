@@ -6206,3 +6206,13 @@
 2026-12-28 18:07:39 AEDT  Fetched 53 items; 1 within 35m (3 older skipped).
 2026-12-28 18:07:39 AEDT  1 look like fresh Australian breach/cyber incidents.
 2026-12-28 18:07:39 AEDT  Review mode: keyword -> 1 new incident(s) to post.
+2026-12-28 18:31:13 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-28 18:31:14 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2026-12-28 18:31:14 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2026-12-28 18:31:14 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2026-12-28 18:31:14 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2026-12-28 18:31:15 AEDT  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2026-12-28 18:31:35 AEDT  WARNING: feed 'ITnews' failed to download: HTTPSConnectionPool(host='www.itnews.com.au', port=443): Max retries exceeded with url: /RSS/rss.ashx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.itnews.com.au', port=443) at 0x7f9049428f20>, 'Connection to www.itnews.com.au timed out. (connect timeout=20)'))
+2026-12-28 18:31:35 AEDT  Fetched 28 items; 1 within 35m (0 older skipped).
+2026-12-28 18:31:35 AEDT  0 look like fresh Australian breach/cyber incidents.
+2026-12-28 18:31:35 AEDT  Nothing new within time window; staying silent.

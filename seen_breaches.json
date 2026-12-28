@@ -1,14 +1,4 @@
 [
- "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcko0bWpPN3ljWU9tSTYtVlQ0ZWV3cjhJajN1NU5jQ0FxQU9zMFFCR1U3eE1VeEphMUJoWERWRjBKLVhvMnN1TGhFaE13NmIzZUdNMTdyRXlXUFdBUlVqZk1uYzFHdHJ0YWduV180cFoxNUIzWWtUaVAyc1BmY0FwQVRUVW1fNDIzXzRnUFNod1JuQ1RoZ2M5NzRmOTNTZENkOURSZ0gzc1JkdUNHbjh1NXF6UnVXcV9wYzBBUWdSc0FlT2xWd2RFR29EU1UzTHIzWVVBZHNHQl9FMFk?oc=5",
- "t:shoppers urged not to panic buy as toilet paper is once again targeted",
- "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMkNtOWk0NUQzRThYVUpkTjl0d2J3eUg3Z01COU9VZHBqeXRheEhIdi04WXl1eHl2czZHNkJScU4xbk1MWWZmZGREZGZHZXNtTk9Pc25DN3N3VXhJYlNRT3pWRUJ1c2hJZUxMYy0wak40NHk4czdKRFpFV1FWZ3l3aw?oc=5",
- "t:woolworths hack halts brands digital ads before christmas",
- "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU1RSQWFsQjNGV1J5MHNRTk1wMW1tbXJram43MEoxMzJnUmFHaDMtNlk4ejlHaU43aUItQUVvQVdzM2lvcU16b2N5TExyS1RHT3JlTmpGV3ZzZm9OYU8yczFFVUxWYU1VeElWRm9vZEhJY3lzb2N2X2g5OTROVHpSdzg2ZTFuTkFYZGRVZTNXLTV0TDB4eURPRzczLTZhaUFwRm1vbzhSeDlEQmo5dV80UTNfTXpRVkFwNG9NLUdIS2JReDJXZlAtWmU3ZWQ1U0xsaTQ5eFRNd1hOSkpLYkHSAeMBQVVfeXFMTTFIZzByY3UtcU1aaDh4VEIzYVktOHc4eUVRY2haQS1QWmpHMUxJYTEzVnlZcmlrVVgxQXBVMXI3bHVrSkgtaklLSFlRX0tYLVItNkhhcjVtQmFxekpNZlh4RVFGZ3RQc0hiNEFlOG12Mno3Mm83b3JReUZnZTI5SjZCc2NqLXpfOGl5blUtems3UmR3b1VtTU1jVmlnYzd3YkpBbkU0V2VDcWtIVlVaZUJoN2ZmWGUxX3pLLWZZd3ZsRzJqVzRxa2pYVEY3WVR2U1JMbGhOVXcwYjM1NDZQczdFM1E?oc=5",
- "t:deloitte hacked how cyberattack exposed sensitive employee records at global consulting giant",
- "https://www.abc.net.au/news/2026-12-14/lee-majors-six-million-dollar-man-dies-aged-87/107495308",
- "t:lee majors star of six million dollar man dies aged 87",
- "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
- "t:regional australia bank investigates cyberattack and potential data breach",
  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkJCMkdMT2EwbUljRU8zaVMtWnkyd1FKcHM1V3U3RHRxVm1abDBkazhaN0hXSUNIT29DNXFlQ1FiWHBxTHRLR0JRLVc3SmRIb1NUUHBSUUdZNzJkckJaSXNWbHFzcURFZ0NWbWJXMkMtLWVQeWVEXy1Kd3FsTVZSd3hWLXhIQ3pGWkZtTg?oc=5",
  "t:woolworths cyber attack forces emergency rule changes to stop pre christmas shortages",
  "https://www.abc.net.au/news/2026-12-14/what-is-castle-law-and-what-would-it-change-in-the-nt/107486128",
@@ -5998,5 +5988,15 @@
  "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
  "t:fastest sydney hobart yachts cross the finish line after long race",
  "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
- "t:live black caps looking to ram home advantage as day four begins"
+ "t:live black caps looking to ram home advantage as day four begins",
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTJzdi10VWhPd2lzMGNSeXpOTW1rNUtDRkNKWjJuY284ZnpMMEt4NXFnZUhMalBCYlNKMzloZHE4ZDkxTWw2dVNTX2s5NUhqeHVpTkpQVzZPekp5UnU1all2OGxyeDJfVTN2WEEzSE1fcjBrLTI2TmZRSTRjRU5WSXhOVnducFVTZTFZUk5xcjJSV2RxWjE4ejBHbkJhMnMzcE9Mb2d2SDhKam9KRDBvMktrZDVUQ3hKVkZvTERZTUtERWFnRzlyOVRqT3B4QVFuaXAxTUZUWdIBWkFVX3lxTE1WTkJaSjJNU2xXUnh1Z1ZYRDI0M1dEYVZhQml6LVNlWHd4dGRwRlRQTnIzOVV4M29rRkE2LXFnV2NKY1k1ZG92VnljV0ZPeTZmZld2cVdQRFdqUQ?oc=5",
+ "t:western australia s data breach reporting mandate to take effect from jan 1",
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1RNS2dTdkF5OEFLd2FvS1FISUEtaTRELVdFcC1QMENXZ2dZc0wzdk9OMDNFdVZZZDI3cjc1OWdKTTUtbV85NUFFdWlwd0o0YWdkZ2dfeElpVnZxVm5kU3MzaU1LdWpyWDFidWxDZTJjLVdZdExZQnN1SXhlOGFMbElSSnJtOEpNVGkwMkVzWVhvWmVWVkIxeGhmMWRWMVdvcVBpb1hibmlmYWM4?oc=5",
+ "t:iga store s cheeky swipe at woolworths after cyber attack refreshing",
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHprZEdnWkE2MklSdW9HRDFBcUVrUy1qZDViQU03V2FINWFIdTNJTTJkbWQwSGRkeDh0YzBxQkc0V2xPelpnYWNNVlctMnRyeXVidVJEX2FnZmNQVWlXMWZLVW5KTGJOSUZKblNKN3ViLVRzSmJjdHk5dGNuUzFoMFJn?oc=5",
+ "t:australia weather alerts 4 regions 300mm",
+ "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
+ "t:breaking jarman impey named as afl player missing in murray river boating accident",
+ "https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844",
+ "t:are you caught in a relationship comparison trap"
 ]

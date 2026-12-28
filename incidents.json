@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-17T11:31:01+11:00",
-  "text": "🔴 **Several Tasmanian government websites go offline**\nABC News (top) - 17 Dec 2026, 11:13 AM AEDT\n[Read article](<https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636>)",
-  "items": [
-   {
-    "org": "Several Tasmanian government websites go offline",
-    "date": "17 Dec 2026, 11:13 AM AEDT",
-    "summary": "The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian bu",
-    "url": "https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636",
-    "is_priority": true,
-    "is_update": false
-   }
-  ]
- },
- {
   "date": "2026-12-17T12:30:59+11:00",
   "text": "**'Completely hopeless': Privacy Commissioner wants tougher fines for data breaches as reports rise tenfold - NZ Herald**\nGoogle News: AU cyber incident - 17 Dec 2026, 12:07 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGs4Tlp1bWdBZ0ljSWhzSURTR2NZTGVTRlhTSm1fbldoUHEwR3FXaFlqSDhnUkdvb25mNzZGS2YwU0VlWC1fZWtvWWZFM3BTTHdBSXlyN2V1N3NCZ0ZHZ2FwQVN1cldBOHUyNnFQV3NUZTd1UXg0WUpzYVBJbjdJT183cWlibTVQYlZWQjBzeHM1ZlBFYTRlYm5HOF9QRE5aWklLcS03SFA4RTVKcjlWNGVEbExsRXNGeXRIckRB?oc=5>)",
   "items": [
@@ -5594,6 +5580,20 @@
     "date": "28 Dec 2026, 4:50 PM AEDT",
     "summary": "Vodafone Cyber Attack: Are Your Bank Details at Risk? Finance Monthly",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRVZHekFrZFg4YlNiNjNZejZjQlczamdra0xGN0Rxam5RSjRWUExYenVyV0ZDNjBqS3I3anlIbWhrLVh0dDRNY09wMUZ3dFVZN3ZpbDdXLUFEbTluUExsOFhBYjIxOS1qOUFyRl9SQzU?oc=5",
+    "is_priority": true,
+    "is_update": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28T18:07:40+11:00",
+  "text": "🔴 **Bunnings Warns Every Online Shopper After December Hack As Electrolux Card Breach Hits 18,000 — And Customers Are Told To Check Statements - www.mcgoo.com.au**\nGoogle News: AU breaches - 28 Dec 2026, 6:00 PM AEDT\n[Read article](<https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTENLTjNSMVZBbHFRdk9vVl9LbTU5clEtd21ZRDg1NEcyX2JhNnVGc3hUd3g1VVFrZEpQSjFBZ1oyVkhObWVnNjQ0SE03djNGdk1hZUlqUFpUcE5IMW5tamwxcU9abXVrTXFRaUlmRnRURV9CaFpQMWh0cjU4TXh1eDQ0ZEpEeDhDMVliaEJQUWpQOHNWdTEtSjJpZVAxQkNkRVo3bV83aXRpM2NHbzJvdnVrd1Zac2paYTRYWWw0NHRBdnhGdHpJNnlCUUpIRGdmUG5YTDA3SklZcklDd2cxSjNqUHc4SXN6a05KN01Wc3NGNU0?oc=5>)",
+  "items": [
+   {
+    "org": "Bunnings Warns Every Online Shopper After December Hack As Electrolux Card Breach Hits 18,000 — And Customers Are Told To Check Statements - www.mcgoo.com.au",
+    "date": "28 Dec 2026, 6:00 PM AEDT",
+    "summary": "Bunnings Warns Every Online Shopper After December Hack As Electrolux Card Breach Hits 18,000 — And Customers Are Told To Check Statements www.mcgoo.com.au",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTENLTjNSMVZBbHFRdk9vVl9LbTU5clEtd21ZRDg1NEcyX2JhNnVGc3hUd3g1VVFrZEpQSjFBZ1oyVkhObWVnNjQ0SE03djNGdk1hZUlqUFpUcE5IMW5tamwxcU9abXVrTXFRaUlmRnRURV9CaFpQMWh0cjU4TXh1eDQ0ZEpEeDhDMVliaEJQUWpQOHNWdTEtSjJpZVAxQkNkRVo3bV83aXRpM2NHbzJvdnVrd1Zac2paYTRYWWw0NHRBdnhGdHpJNnlCUUpIRGdmUG5YTDA3SklZcklDd2cxSjNqUHc4SXN6a05KN01Wc3NGNU0?oc=5",
     "is_priority": true,
     "is_update": false
    }

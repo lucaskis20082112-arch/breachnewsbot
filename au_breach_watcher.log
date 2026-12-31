@@ -7825,3 +7825,11 @@
 2027-01-01 09:30:55 AEDT  Fetched 49 items; 2 within 35m (1 older skipped).
 2027-01-01 09:30:55 AEDT  2 look like fresh Australian breach/cyber incidents.
 2027-01-01 09:30:55 AEDT  Review mode: keyword -> 2 new incident(s) to post.
+2027-01-01 10:00:58 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 10:00:58 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2027-01-01 10:00:58 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2027-01-01 10:00:58 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2027-01-01 10:00:59 AEDT  WARNING: feed 'cyber.gov.au' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyber.gov.au%20%28alert%20OR%20advisory%20OR%20breach%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 10:01:01 AEDT  Fetched 51 items; 1 within 35m (0 older skipped).
+2027-01-01 10:01:01 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-01 10:01:01 AEDT  Nothing new within time window; staying silent.

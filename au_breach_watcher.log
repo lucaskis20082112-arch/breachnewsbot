@@ -7760,3 +7760,11 @@
 2027-01-01 06:01:05 AEDT  Fetched 47 items; 5 within 35m (0 older skipped).
 2027-01-01 06:01:05 AEDT  0 look like fresh Australian breach/cyber incidents.
 2027-01-01 06:01:05 AEDT  Nothing new within time window; staying silent.
+2027-01-01 06:30:48 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2027-01-01 06:30:48 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2027-01-01 06:30:48 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2027-01-01 06:30:49 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2027-01-01 06:30:49 AEDT  WARNING: feed 'Govt / councils / hospitals' returned 0 entries (URL changed or empty?)
+2027-01-01 06:30:50 AEDT  Fetched 51 items; 6 within 35m (1 older skipped).
+2027-01-01 06:30:50 AEDT  1 look like fresh Australian breach/cyber incidents.
+2027-01-01 06:30:50 AEDT  Review mode: keyword -> 1 new incident(s) to post.

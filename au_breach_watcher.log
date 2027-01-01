@@ -7984,3 +7984,14 @@
 2027-01-01 19:01:01 AEDT  Fetched 57 items; 3 within 35m (2 older skipped).
 2027-01-01 19:01:01 AEDT  1 look like fresh Australian breach/cyber incidents.
 2027-01-01 19:01:01 AEDT  Review mode: keyword -> 1 new incident(s) to post.
+2027-01-01 19:31:11 AEDT  WARNING: feed 'Google News: AU breaches' failed to download: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22data%20breach%22%20OR%20ransomware%20OR%20%22cyber%20attack%22%20OR%20hacked%29%20Australia%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:17 AEDT  WARNING: feed 'Google News: AU cyber incident' failed to download: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Australian%20company%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22ransomware%22%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:26 AEDT  WARNING: feed 'OAIC / notifiable breaches' failed to download: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OAIC%20%28%22data%20breach%22%20OR%20%22notifiable%20data%20breach%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:27 AEDT  WARNING: feed 'Cyber Daily' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyberdaily.au%20%28breach%20OR%20ransomware%20OR%20%22cyber%20attack%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:32 AEDT  WARNING: feed 'Cyber Security Connect' failed to download: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acybersecurityconnect.com.au%20%28breach%20OR%20ransomware%20OR%20attack%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:32 AEDT  WARNING: feed 'cyber.gov.au' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyber.gov.au%20%28alert%20OR%20advisory%20OR%20breach%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:33 AEDT  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-01 19:31:53 AEDT  WARNING: feed 'ITnews' failed to download: HTTPSConnectionPool(host='www.itnews.com.au', port=443): Max retries exceeded with url: /RSS/rss.ashx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.itnews.com.au', port=443) at 0x7fb98a228110>, 'Connection to www.itnews.com.au timed out. (connect timeout=20)'))
+2027-01-01 19:31:53 AEDT  Fetched 25 items; 1 within 35m (0 older skipped).
+2027-01-01 19:31:53 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-01 19:31:53 AEDT  Nothing new within time window; staying silent.

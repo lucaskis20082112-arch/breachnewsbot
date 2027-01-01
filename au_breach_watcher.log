@@ -8074,3 +8074,11 @@
 2027-01-02 00:01:20 AEDT  Fetched 46 items; 0 within 35m (0 older skipped).
 2027-01-02 00:01:20 AEDT  0 look like fresh Australian breach/cyber incidents.
 2027-01-02 00:01:20 AEDT  Nothing new within time window; staying silent.
+2027-01-02 00:30:53 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2027-01-02 00:30:53 AEDT  WARNING: feed 'Cyber Daily' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyberdaily.au%20%28breach%20OR%20ransomware%20OR%20%22cyber%20attack%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-02 00:30:53 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2027-01-02 00:30:53 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2027-01-02 00:30:54 AEDT  WARNING: feed 'Govt / councils / hospitals' returned 0 entries (URL changed or empty?)
+2027-01-02 00:30:55 AEDT  Fetched 49 items; 1 within 35m (0 older skipped).
+2027-01-02 00:30:55 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-02 00:30:55 AEDT  Nothing new within time window; staying silent.

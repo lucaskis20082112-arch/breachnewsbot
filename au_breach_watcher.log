@@ -8082,3 +8082,10 @@
 2027-01-02 00:30:55 AEDT  Fetched 49 items; 1 within 35m (0 older skipped).
 2027-01-02 00:30:55 AEDT  0 look like fresh Australian breach/cyber incidents.
 2027-01-02 00:30:55 AEDT  Nothing new within time window; staying silent.
+2027-01-02 01:00:59 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2027-01-02 01:00:59 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2027-01-02 01:00:59 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2027-01-02 01:01:00 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2027-01-02 01:01:01 AEDT  Fetched 54 items; 0 within 35m (0 older skipped).
+2027-01-02 01:01:01 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-02 01:01:01 AEDT  Nothing new within time window; staying silent.

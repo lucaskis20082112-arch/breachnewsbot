@@ -8526,3 +8526,13 @@
 2027-01-02 23:31:21 AEDT  Fetched 46 items; 0 within 35m (1 older skipped).
 2027-01-02 23:31:21 AEDT  0 look like fresh Australian breach/cyber incidents.
 2027-01-02 23:31:21 AEDT  Nothing new within time window; staying silent.
+2027-01-03 00:01:01 AEDT  WARNING: feed 'Google News: AU breaches' returned 0 entries (URL changed or empty?)
+2027-01-03 00:01:01 AEDT  WARNING: feed 'Google News: AU cyber incident' returned 0 entries (URL changed or empty?)
+2027-01-03 00:01:01 AEDT  WARNING: feed 'OAIC / notifiable breaches' returned 0 entries (URL changed or empty?)
+2027-01-03 00:01:01 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2027-01-03 00:01:01 AEDT  WARNING: feed 'Cyber Security Connect' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acybersecurityconnect.com.au%20%28breach%20OR%20ransomware%20OR%20attack%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-03 00:01:02 AEDT  WARNING: feed 'cyber.gov.au' returned 0 entries (URL changed or empty?)
+2027-01-03 00:01:02 AEDT  WARNING: feed 'Govt / councils / hospitals' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28council%20OR%20%22state%20government%22%20OR%20department%20OR%20hospital%20OR%20university%29%20Australia%20%28%22data%20breach%22%20OR%20%22cyber%20incident%22%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-03 00:01:03 AEDT  Fetched 45 items; 0 within 35m (0 older skipped).
+2027-01-03 00:01:03 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-03 00:01:03 AEDT  Nothing new within time window; staying silent.

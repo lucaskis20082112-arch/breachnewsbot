@@ -8564,3 +8564,12 @@
 2027-01-03 01:30:55 AEDT  Fetched 46 items; 1 within 35m (0 older skipped).
 2027-01-03 01:30:55 AEDT  1 look like fresh Australian breach/cyber incidents.
 2027-01-03 01:30:55 AEDT  Review mode: keyword -> 1 new incident(s) to post.
+2027-01-03 02:00:59 AEDT  WARNING: feed 'Google News: AU breaches' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22data%20breach%22%20OR%20ransomware%20OR%20%22cyber%20attack%22%20OR%20hacked%29%20Australia%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-03 02:01:00 AEDT  WARNING: feed 'OAIC / notifiable breaches' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OAIC%20%28%22data%20breach%22%20OR%20%22notifiable%20data%20breach%22%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-03 02:01:00 AEDT  WARNING: feed 'Cyber Daily' returned 0 entries (URL changed or empty?)
+2027-01-03 02:01:00 AEDT  WARNING: feed 'Cyber Security Connect' returned 0 entries (URL changed or empty?)
+2027-01-03 02:01:00 AEDT  WARNING: feed 'cyber.gov.au' failed to download: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acyber.gov.au%20%28alert%20OR%20advisory%20OR%20breach%20OR%20ransomware%29%20when%3A1h&hl=en-AU&gl=AU&ceid=AU:en
+2027-01-03 02:01:01 AEDT  WARNING: feed 'Govt / councils / hospitals' returned 0 entries (URL changed or empty?)
+2027-01-03 02:01:02 AEDT  Fetched 46 items; 0 within 35m (0 older skipped).
+2027-01-03 02:01:02 AEDT  0 look like fresh Australian breach/cyber incidents.
+2027-01-03 02:01:02 AEDT  Nothing new within time window; staying silent.
